@@ -1,9 +1,9 @@
 # Meeting prep data: MINTEDVR
-Updated 09 November 2026. Public data only; verify before sharing with the client.
+Updated 30 November 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Leisure & Education
-- Directory listing: https://franchise.co.nz/franchise-directory/1737-mintedvr (updated 2026-10-04)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1737-mintedvr (updated 2026-10-04)
 - Website: not found
 - About: The thinking about safe driving VR-based coaching franchise, ideal for owner/operators in both smaller regional and larger urban centres. NZ-designed to help sharpen driving skills and enable learners to prepare for and pass practical driving tests. Some teaching or coaching experience required – make a difference in your community! Complete the form below to receive more detailed information from
 - Auckland stores found on Google: 0

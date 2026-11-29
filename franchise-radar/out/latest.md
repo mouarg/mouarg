@@ -1,11 +1,8 @@
-# Franchise Radar - 2026-11-26
+# Franchise Radar - 2026-11-29
 
-4 new signals.
+3 new signals.
 
-## Hot (2)
-- Urban Homes wins awards and expands franchise network - Waterford Press (Google News - NZ franchise expansion, Wed, 25 Nov 2026 19:01:51 GMT) https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0hlY29ZRkdJY2JEZEpXNkFVMlR0RFZPRDlRWDBra3l2RVN3aTR0S21aSmd6dy1Nd2VhWEd4aFJNbndaWkl1a0RRTjlOV0htalkwa0s1enpwX2g3ZGl2OVBqQVlzRjlQUGVZMkdCUW52Z3l1cjU3Rk1OaUxDeXlVV0JJS3dWYURLMGFUR3FVV3A?oc=5
-- Chemist Warehouse opens first UK pharmacy in Harrow, four more planned - L’Express Franchise (Google News - NZ franchise openings, Mon, 23 Nov 2026 14:34:02 GMT) https://news.google.com/rss/articles/CBMifkFVX3lxTE5oSHFsSzdHYXc2RWtYTGxrYURoUDMzYmJYTmN5SlVIRGdFTEY1bjB2cWFURWdEMk52UE54SDlpVlIxS3J4VkJOMy12R3I5bHRqdFBUS3haclp6MkNDbmtXcmxnZThWVXRQXzJNUWVKcEdQdllrUjkyOGk5WnBKQQ?oc=5
-
-## Warm (2)
-- Precure Franchise Announces FUNtasic Precure! Anime - Anime News Network (Google News - NZ franchise openings, Thu, 26 Nov 2026 00:28:33 GMT) https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMXlUd0pRcG1GMjN6eDZ0TGF1UUgtbkc4NHZDcW9EYUQ3RVhOREtMUGk4dEFoWlQ1dDdUVDhfZ3h3TjI0eEFsLU10cWdMUFlkMjlqZjJTcUFYbWVRMnJGSEhOZ1FzWFo2TzJHTTBtU25uR0ViY19DNUxkTHlxRC1aR2x6VXB5aGxLUS03TDBidFRRXy1jZ1pwN1BhTVNKOVdWS3M3T0xvTFJBazA?oc=5
-- Precure Franchise Announces FUNtastic Precure! Anime - Howl.Link (Google News - NZ franchise openings, Thu, 26 Nov 2026 00:28:33 GMT) https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kZnM5WUxnaUNiSjNJZGczOGRKeHEzTER3T2RlWlRXTkczNzVDaXctY21QNnNjb3MwWDFR?oc=5
+## Warm (3)
+- PSL 12: Quetta Gladiators owners break silence on franchise sale rumours - Geo Super (Google News - NZ franchise openings, Fri, 27 Nov 2026 10:01:00 GMT) https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUtjWWZxOFpNRGJIaUQtNm1PMjZ3U1ZGcWl1aGNRbzdfNEtpWjVIeV9yZThVTGdDeTdUWEF1RDNpQ2dpNHc3ZnFWMUM5QklnZ0E3UFkyb3VoV05HZHFjdjZEQlB4UkhnRUZ4NHRJUHFTRjZMNFlEMl9VNl9wQ21RNVRUT1p0SjQ2cFM3RGtVaGFqRzlwWHZkUnhoX3lKU2pidFJJMHJoN2drMWhD0gGoAUFVX3lxTFBuZ2NQTFpQTkRMeFZfOWJiQ0tXUExhRUZDa3NvWDhadkFCNmpjX29CRkRVbFJhUnBvRlJDWFFuM2FNX2tMMlFTTXdjNmJaNkJ1akpFM0pnNW95SWFjWk9nVDZGdHUxWFBReDVBYjNNaUFzT3h5LUNJeDVaN1gxOEhkdTVXX2NKbnNvc2ZKWGxIV2hfNGFweWFIaThyNWF4YnpaY3lqaDdlUQ?oc=5
+- Quetta Gladiators Owners Clear the Air on Franchise Sale - Tapmad (Google News - NZ franchise openings, Fri, 27 Nov 2026 23:58:46 GMT) https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXV2TVFyb05lLTdmWDI2eXRNV1VSMGowT1ZEcGhmdmVTcFFwU0ZaZjNNclNkLWhXT2hGQXdCYjg4SDBWX0VraW95MEZKYXhjTU1qaVpoaFZGZ01ndFJIMFdoY0V5TWl4ZzhxUVliZ0pLV2lBTFVvbG05NHFCX0RnUWVCTks3LXhwS1htYy0tRC0?oc=5
+- Quetta Gladiators Owners Respond to Franchise Sale Rumors Ahead of PSL 12 - ProPakistani (Google News - NZ franchise openings, Sat, 28 Nov 2026 11:32:37 GMT) https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEMwaVY0OVJ4ZHMyN2NTQXZaYm1LT3N0Y0xTMlJDdWgtNnNCdHpWOFppVlN3ckx2UFBKMDMwbGpuVXBza3NTaEY4OHhsZEoyM25OaUlTaDBvMXIxVHJxbGlHY0xtZ2lYM0puRnpuNDlIYXpmLV9yb2h3OERuWVpqR3FMaWJaVE5kOUdfZklVU2JWQWo0UWMzMFlKLTZ2bVNNTThmOFZsLVJ0VHl1aEHSAbMBQVVfeXFMTXhjeVQxM2RIMzhiVGZzTGVFX0VSMVJpVGdjVXBVM241VGlLUlRPdjFFd1poWmdvSm5WcXo3STZuYlBOSkhxN2pLbEpQelc2VmFQZUJQQ2tJWVlIQ05CZFFMdEowMnczbUZyOG83eGZRZXpDN1JHSGdKdlZVaHlNU2xiRlcxRjRGTkluZExQN3QtcUp2VHJCLW1yS0xVMVExZFhZX2pCVnFObmtNNEJYRzZTc2M?oc=5

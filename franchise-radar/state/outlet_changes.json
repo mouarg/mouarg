@@ -89,5 +89,21 @@
   "lat": -37.0464832,
   "lng": 174.92426419999998,
   "area": "South"
+ },
+ {
+  "date": "2026-11-29",
+  "brand": "Latitude Homes",
+  "change": "opened",
+  "name": "Latitude Homes - Clevedon Showhome (COMING SOON)",
+  "address": "10 Tamariki Road, Clevedon 2582",
+  "phone": "021 280 0084",
+  "website": "https://latitudehomes.co.nz/",
+  "rating": null,
+  "reviews": 0,
+  "has_hours": false,
+  "maps": "https://maps.google.com/?cid=8742063966764086002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": -37.003637999999995,
+  "lng": 175.03637849999998,
+  "area": "South"
  }
 ]

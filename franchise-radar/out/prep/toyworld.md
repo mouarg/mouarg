@@ -1,9 +1,9 @@
 # Meeting prep data: Toyworld
-Updated 09 November 2026. Public data only; verify before sharing with the client.
+Updated 30 November 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail
-- Directory listing: https://franchise.co.nz/franchise-directory/1042-toyworld (updated 2026-09-28)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1042-toyworld (updated 2026-09-28)
 - Website: https://toyworld.co.nz/
 - About: New Zealand’s largest independent toy retailing group has been in operation since 1976. Get in touch: Contact: Toyworld FANZ Member: No
 - Auckland stores found on Google: 11

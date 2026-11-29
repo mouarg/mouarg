@@ -1,9 +1,9 @@
 # Meeting prep data: Altitude Pole & Fitness
-Updated 09 November 2026. Public data only; verify before sharing with the client.
+Updated 30 November 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Fitness, Health & Beauty
-- Directory listing: https://franchise.co.nz/franchise-directory/1618-altitude-pole-fitness (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1618-altitude-pole-fitness (updated 2024-12-17)
 - Website: not found
 - About: Altitude Pole offers pole dance and fitness based classes in studios nationwide. Get in touch: Contact: Altitude Pole & Fitness FANZ Member: No
 - Auckland stores found on Google: 0

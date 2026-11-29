@@ -1,9 +1,9 @@
 # Meeting prep data: Kokodak
-Updated 09 November 2026. Public data only; verify before sharing with the client.
+Updated 30 November 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/1774-kokodak (updated 2026-09-15)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1774-kokodak (updated 2026-09-15)
 - Website: https://kokodaknz.com/
 - About: Your chance to be part of one of New Zealand’s growing Korean fried chicken franchises. With more than 12 years of hospitality experience and 19+ stores nationwide, Kokodak is inviting new franchise partners to join our growing network and build a successful business with us. Complete the form below to receive more detailed information from Kokodak
 - Auckland stores found on Google: 11

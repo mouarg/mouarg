@@ -1,9 +1,9 @@
 # Meeting prep data: Pro Waterblasting
-Updated 09 November 2026. Public data only; verify before sharing with the client.
+Updated 30 November 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home Services
-- Directory listing: https://franchise.co.nz/franchise-directory/1706-pro-waterblasting (updated 2026-09-30)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1706-pro-waterblasting (updated 2026-09-30)
 - Website: https://prowaterblasting.co.nz/
 - About: Other Pro Waterblasting gives motivated owner-operators a proven pathway into the high-demand exterior cleaning sector. With exclusive territories, practical training, marketing support, admin systems and online quoting, franchisees can launch with confidence, build repeat income, and grow from one vehicle into a scalable local business of their own. Complete the form below to
 - Auckland stores found on Google: 1

@@ -1,9 +1,9 @@
 # Meeting prep data: V.I.P. Home Services
-Updated 09 November 2026. Public data only; verify before sharing with the client.
+Updated 30 November 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home Services
-- Directory listing: https://franchise.co.nz/franchise-directory/139-v-i-p-home-services (updated 2026-09-16)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/139-v-i-p-home-services (updated 2026-09-16)
 - Website: not found
 - About: Professional home services franchise providing flexible, multi-serviced businesses for 43+ years. Either Lawns and Gardening, or Cleaning. Exclusive territories, paid training, established customers, income guarantee. Opportunities nationwide. Actively seeking motivated franchisees wanting to succeed. Multi-award winning systems, ongoing support and business mentoring provided. Complete the form b
 - Auckland stores found on Google: 0
