@@ -649,6 +649,26 @@
     "tiktok_pixel": false,
     "online_booking": false
    }
+  },
+  "https://petsinthecity.co.nz/": {
+   "ts": 1796073959.0259845,
+   "value": {
+    "google_tag": false,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": true
+   }
+  },
+  "https://premiumclean.co.nz/": {
+   "ts": 1796073976.1115975,
+   "value": {
+    "google_tag": true,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": false
+   }
   }
  },
  "pagespeed": {
@@ -919,6 +939,14 @@
   "https://provender.co.nz/": {
    "ts": 1795717574.4860837,
    "value": 60
+  },
+  "https://petsinthecity.co.nz/": {
+   "ts": 1796073973.4333704,
+   "value": 57
+  },
+  "https://premiumclean.co.nz/": {
+   "ts": 1796074006.6720889,
+   "value": 43
   }
  }
 }

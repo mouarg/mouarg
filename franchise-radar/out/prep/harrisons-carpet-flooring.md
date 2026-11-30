@@ -1,9 +1,9 @@
 # Meeting prep data: Harrisons Carpet & Flooring
-Updated 10 November 2026. Public data only; verify before sharing with the client.
+Updated 01 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/634-harrisons-carpet-and-flooring (updated 2026-09-23)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/634-harrisons-carpet-and-flooring (updated 2026-09-23)
 - Website: not found
 - About: Retail Secure your financial future with a proven, award-winning franchise business. Harrisons provides strong income potential, training and support. With territories across NZ available, plus the wider Harrisons Group, now’s your chance to build a lifestyle-friendly business backed by marketing and a supportive franchisee community. Complete the form below to
 - Auckland stores found on Google: 0

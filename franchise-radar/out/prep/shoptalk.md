@@ -1,9 +1,9 @@
 # Meeting prep data: Shoptalk
-Updated 10 November 2026. Public data only; verify before sharing with the client.
+Updated 01 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Business & Commercial
-- Directory listing: https://franchise.co.nz/franchise-directory/1140-shoptalk (updated 2026-08-18)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1140-shoptalk (updated 2026-08-18)
 - Website: not found
 - About: Shoptalk boasts over 1,200 locations with over 1,000,000 people past our screens every week. Get in touch: Contact: Shoptalk FANZ Member: No
 - Auckland stores found on Google: 0

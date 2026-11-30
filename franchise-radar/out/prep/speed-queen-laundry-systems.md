@@ -1,9 +1,9 @@
 # Meeting prep data: Speed Queen Laundry Systems
-Updated 10 November 2026. Public data only; verify before sharing with the client.
+Updated 01 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail
-- Directory listing: https://franchise.co.nz/franchise-directory/1507-speed-queen-laundry-systems (updated 2026-09-15)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1507-speed-queen-laundry-systems (updated 2026-09-15)
 - Website: https://speedqueen.co.nz/
 - About: Enjoy semi‑passive income with your own Speed Queen self‑serve laundromat. With our expert support you’ll be operating a profitable business in no time, backed by the world’s oldest and largest manufacturer of commercial laundry equipment. Complete the form below to receive more detailed information from Speed Queen Laundry Systems
 - Auckland stores found on Google: 1

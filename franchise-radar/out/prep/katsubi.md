@@ -1,9 +1,9 @@
 # Meeting prep data: Katsubi
-Updated 10 November 2026. Public data only; verify before sharing with the client.
+Updated 01 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/1642-katsubi (updated 2026-09-28)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1642-katsubi (updated 2026-09-28)
 - Website: https://katsubi.co.nz/
 - About: Your chance to be a part of one of the most successful New Zealand local hospitality franchises. With more than 20 years of experience in the food chain industry, Katsubi is now inviting our potential partners to build your dreams and succeed with us. Complete the form below to receive more detailed information from Katsubi
 - Auckland stores found on Google: 18

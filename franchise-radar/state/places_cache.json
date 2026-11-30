@@ -1861,7 +1861,7 @@
   ]
  },
  "Majestic": {
-  "ts": 1792009388.8556788,
+  "ts": 1796073957.744298,
   "outlets": [
    {
     "name": "Majestic at Manawa Bay",
@@ -1869,23 +1869,12 @@
     "phone": "027 526 3226",
     "website": "https://www.majesticstores.com/",
     "rating": 4.3,
-    "reviews": 196,
+    "reviews": 198,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=17484093007614201207&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.9955883,
     "lng": 174.80140889999998,
     "area": "South"
-   },
-   {
-    "name": "Majestic Coffee - Botany Town Centre",
-    "address": "588 Chapel Road, East Tāmaki, Auckland 2016",
-    "phone": "",
-    "website": "https://www.majesticteabar.co.nz/stores/botanydowns/",
-    "rating": 4.3,
-    "reviews": 28,
-    "maps": "https://maps.google.com/?cid=9136455254303998341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.93283040000001,
-    "lng": 174.91283729999998,
-    "area": "East"
    },
    {
     "name": "Majestic Cafe - Howick Village",
@@ -1893,35 +1882,25 @@
     "phone": "09 532 9959",
     "website": "http://www.majesticstores.com/",
     "rating": 4.3,
-    "reviews": 134,
+    "reviews": 135,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=12718135303148864977&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.893861900000005,
     "lng": 174.93166739999998,
     "area": "East"
    },
    {
-    "name": "Majestic Beds NZ Ltd",
-    "address": "609 Great South Road, Manukau City Centre, Auckland 2104",
-    "phone": "0210 299 1291",
-    "website": "http://www.majesticbeds.co.nz/",
-    "rating": 5,
-    "reviews": 2,
-    "maps": "https://maps.google.com/?cid=13674336992029564718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.986092299999996,
-    "lng": 174.87943869999998,
-    "area": "South"
-   },
-   {
-    "name": "Majestic Cafe - Whangaparaoa",
-    "address": "Coast Plaza 719 Whangaparaoa Road, Stanmore Bay, Whangaparāoa 0930",
-    "phone": "09 424 0919",
-    "website": "https://www.majesticteabar.co.nz/stores/whangaparaoa/",
-    "rating": 4.5,
-    "reviews": 173,
-    "maps": "https://maps.google.com/?cid=872516567881080618&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.6362969,
-    "lng": 174.7467905,
-    "area": "North Shore"
+    "name": "Majestic Coffee - Botany Town Centre",
+    "address": "588 Chapel Road, East Tāmaki, Auckland 2016",
+    "phone": "",
+    "website": "https://www.majesticteabar.co.nz/stores/botanydowns/",
+    "rating": 4.1,
+    "reviews": 32,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=9136455254303998341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.93283040000001,
+    "lng": 174.91283729999998,
+    "area": "East"
    },
    {
     "name": "Majestic Cafe - Newmarket",
@@ -1930,10 +1909,24 @@
     "website": "https://www.majesticteabar.co.nz/stores/newmarket/",
     "rating": 3.9,
     "reviews": 310,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=5163495892873768397&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.8708747,
     "lng": 174.77575339999999,
     "area": "Central"
+   },
+   {
+    "name": "Majestic Cafe - Whangaparaoa",
+    "address": "Coast Plaza 719 Whangaparaoa Road, Stanmore Bay, Whangaparāoa 0930",
+    "phone": "09 424 0919",
+    "website": "https://www.majesticteabar.co.nz/stores/whangaparaoa/",
+    "rating": 4.5,
+    "reviews": 176,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=872516567881080618&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.6362969,
+    "lng": 174.7467905,
+    "area": "North Shore"
    },
    {
     "name": "Majestic Cuts Barbershop",
@@ -1941,23 +1934,12 @@
     "phone": "028 8516 0332",
     "website": "https://beacons.ai/majestic_cuts",
     "rating": 5,
-    "reviews": 206,
+    "reviews": 212,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=8985546408569405415&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.86578490000001,
     "lng": 174.7587659,
     "area": "Central"
-   },
-   {
-    "name": "Majestic at Takanini",
-    "address": "Centre Shop 5.5/30 Walters Road, Takanini, Auckland 2112",
-    "phone": "09 298 8858",
-    "website": "https://www.majesticteabar.co.nz/stores/takanini",
-    "rating": 4.6,
-    "reviews": 531,
-    "maps": "https://maps.google.com/?cid=10463882712482614053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -37.046925900000005,
-    "lng": 174.9312147,
-    "area": "South"
    },
    {
     "name": "Majestic Coffee - NorthWest",
@@ -1966,22 +1948,24 @@
     "website": "https://www.majesticteabar.co.nz/stores/northwest/",
     "rating": 3.8,
     "reviews": 175,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=13112899946874594755&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.818019199999995,
     "lng": 174.61108339999998,
     "area": "West"
    },
    {
-    "name": "Majestic Kitchen & Cabinet",
-    "address": "117 Neilson Street, Onehunga, Auckland 1061",
-    "phone": "09 636 3628",
-    "website": "http://majestickitchen.net/",
-    "rating": 4.4,
-    "reviews": 9,
-    "maps": "https://maps.google.com/?cid=2201986600299791577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.9274479,
-    "lng": 174.7904978,
-    "area": "Central"
+    "name": "Majestic Beds NZ Ltd",
+    "address": "609 Great South Road, Manukau City Centre, Auckland 2104",
+    "phone": "0210 299 1291",
+    "website": "http://www.majesticbeds.co.nz/",
+    "rating": 5,
+    "reviews": 5,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=13674336992029564718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.986092299999996,
+    "lng": 174.87943869999998,
+    "area": "South"
    },
    {
     "name": "Majestic Global (NZ)",
@@ -1990,22 +1974,37 @@
     "website": "https://majesticelectronics.co.nz/",
     "rating": 3,
     "reviews": 1,
+    "has_hours": false,
     "maps": "https://maps.google.com/?cid=9521754505269974638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.748445000000004,
     "lng": 174.69985269999998,
     "area": "North Shore"
    },
    {
-    "name": "Majestic Textiles",
-    "address": "32, Unit 32E/38 Patiki Road, Avondale, Auckland 1026",
-    "phone": "09 818 3255",
-    "website": "https://www.majestic.co.nz/",
+    "name": "Majestic at Takanini",
+    "address": "Centre Shop 5.5/30 Walters Road, Takanini, Auckland 2112",
+    "phone": "09 298 8858",
+    "website": "https://www.majesticteabar.co.nz/stores/takanini",
     "rating": 4.6,
-    "reviews": 5,
-    "maps": "https://maps.google.com/?cid=8430086602148695502&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.870737,
-    "lng": 174.66647039999998,
-    "area": "West"
+    "reviews": 539,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=10463882712482614053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -37.046925900000005,
+    "lng": 174.9312147,
+    "area": "South"
+   },
+   {
+    "name": "Majestic Kitchen & Cabinet",
+    "address": "117 Neilson Street, Onehunga, Auckland 1061",
+    "phone": "09 636 3628",
+    "website": "http://majestickitchen.net/",
+    "rating": 4.4,
+    "reviews": 9,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=2201986600299791577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.9274479,
+    "lng": 174.7904978,
+    "area": "Central"
    },
    {
     "name": "Majestic Luxury Portable Toilets",
@@ -2014,9 +2013,23 @@
     "website": "https://www.portablerestrooms.co.nz/",
     "rating": 5,
     "reviews": 8,
+    "has_hours": false,
     "maps": "https://maps.google.com/?cid=3347089773211006380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.8959714,
     "lng": 174.6014648,
+    "area": "West"
+   },
+   {
+    "name": "Majestic Textiles",
+    "address": "32, Unit 32E/38 Patiki Road, Avondale, Auckland 1026",
+    "phone": "09 818 3255",
+    "website": "https://www.majestic.co.nz/",
+    "rating": 4.6,
+    "reviews": 5,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=8430086602148695502&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.870737,
+    "lng": 174.66647039999998,
     "area": "West"
    },
    {
@@ -2026,6 +2039,7 @@
     "website": "https://www.majesticteabar.co.nz/stores/shorecity/",
     "rating": 4.3,
     "reviews": 249,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=16751568269201205882&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.78780390000001,
     "lng": 174.7700992,
@@ -2038,34 +2052,11 @@
     "website": "",
     "rating": null,
     "reviews": 0,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=9158505903642785155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.9867638,
     "lng": 174.8779241,
     "area": "South"
-   },
-   {
-    "name": "Majestic Metropolis l 2bed Apt Amazing City View",
-    "address": "Auckland CBD, Auckland 1010",
-    "phone": "",
-    "website": "https://www.booking.com/hotel/nz/majestic-metropolis-l-2bed-apt-amazing-city-view-auckland.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-15238125&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-15238125_grp-1_gendate-20261011",
-    "rating": null,
-    "reviews": 0,
-    "maps": "https://maps.google.com/?cid=12249573054101364533&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.8480606,
-    "lng": 174.7671356,
-    "area": "Central"
-   },
-   {
-    "name": "Majestic Jewelers",
-    "address": "252 Oteha Valley Road, Albany, Auckland 0632",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "maps": "https://maps.google.com/?cid=5344717046230731537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.720427799999996,
-    "lng": 174.7104526,
-    "area": "North Shore"
    },
    {
     "name": "Majestic Horse Floats LP",
@@ -2074,10 +2065,24 @@
     "website": "http://www.majesticfloats.co.nz/",
     "rating": 4.6,
     "reviews": 19,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=1114065975916238757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -37.169267999999995,
     "lng": 174.9861254,
     "area": "South"
+   },
+   {
+    "name": "Majestic Jewelers",
+    "address": "252 Oteha Valley Road, Albany, Auckland 0632",
+    "phone": "",
+    "website": "",
+    "rating": null,
+    "reviews": 0,
+    "has_hours": false,
+    "maps": "https://maps.google.com/?cid=5344717046230731537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.720427799999996,
+    "lng": 174.7104526,
+    "area": "North Shore"
    },
    {
     "name": "Majestic Pools",
@@ -2086,6 +2091,7 @@
     "website": "https://www.majesticpools.co.nz/",
     "rating": 5,
     "reviews": 4,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=14102319188715322924&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -37.2143771,
     "lng": 175.055575,
@@ -7751,6 +7757,94 @@
     "lat": -36.919565999999996,
     "lng": 174.933361,
     "area": "East"
+   }
+  ]
+ },
+ "Premium Clean": {
+  "ts": 1796073957.1260529,
+  "outlets": [
+   {
+    "name": "Premium Clean",
+    "address": "4/37 Wilkinson Road, Ellerslie, Auckland 1060",
+    "phone": "0800 786 780",
+    "website": "https://www.premiumclean.co.nz/",
+    "rating": 3.8,
+    "reviews": 1334,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=1202600927182644213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.9023514,
+    "lng": 174.8128978,
+    "area": "Central"
+   }
+  ]
+ },
+ "Pets In The City": {
+  "ts": 1796073957.458193,
+  "outlets": [
+   {
+    "name": "Pets In The City Mt Wellington",
+    "address": "6 Tiri Place, Mount Wellington, Auckland 1060",
+    "phone": "09 259 4666",
+    "website": "https://petsinthecity.co.nz/",
+    "rating": 4.6,
+    "reviews": 240,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=5589046872608286592&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.9224509,
+    "lng": 174.8566852,
+    "area": "East"
+   },
+   {
+    "name": "Pets In The City Central Bark Dog Daycare & Pet Hotel",
+    "address": "99 Saint Georges Bay Road, Parnell, Auckland 1052",
+    "phone": "09 302 2002",
+    "website": "https://petsinthecity.co.nz/auckland-central-doggy-daycare-and-dog-hotel-pets-in-the-city",
+    "rating": 4.5,
+    "reviews": 136,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=1989812525322062000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.8518738,
+    "lng": 174.7827522,
+    "area": "Central"
+   },
+   {
+    "name": "Pets In The City Wairau Park Dog Daycare & Hotel",
+    "address": "76 Ellice Road, Wairau Valley, Auckland 0629",
+    "phone": "09 558 5100",
+    "website": "http://petsinthecity.co.nz/",
+    "rating": 4.8,
+    "reviews": 268,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=12797878687408453436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.7660951,
+    "lng": 174.73174419999998,
+    "area": "North Shore"
+   },
+   {
+    "name": "Pets In The City Westgate",
+    "address": "2C/12 Kawakawa Place, Whenuapai, Auckland 0814",
+    "phone": "09 869 3835",
+    "website": "https://petsinthecity.co.nz/westgate",
+    "rating": 5,
+    "reviews": 49,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=5649176242426163723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.8065146,
+    "lng": 174.60133729999998,
+    "area": "West"
+   },
+   {
+    "name": "Pets In The City Silverdale Dog Daycare & Hotel",
+    "address": "32 Anvil Road, Silverdale 0932",
+    "phone": "09 869 6956",
+    "website": "http://petsinthecity.co.nz/",
+    "rating": 4.9,
+    "reviews": 172,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=16227977324531645243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.623526,
+    "lng": 174.6776693,
+    "area": "North Shore"
    }
   ]
  }
