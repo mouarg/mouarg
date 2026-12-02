@@ -1,9 +1,9 @@
 # Meeting prep data: Landmark Homes
-Updated 12 November 2026. Public data only; verify before sharing with the client.
+Updated 03 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/1120-landmark-homes (updated 2026-03-05)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1120-landmark-homes (updated 2026-03-05)
 - Website: https://landmarkhomes.co.nz/
 - About: Landmark Homes is recognised as an industry leader in top quality, new home design and construction. We are searching for highly driven and motivated people (preferably with building industry knowledge) to join our growing franchise network throughout New Zealand. Complete the form below to receive more detailed information from Landmark Homes
 - Auckland stores found on Google: 5
@@ -36,7 +36,7 @@ Updated 12 November 2026. Public data only; verify before sharing with the clien
 | Area | Address | Phone | Rating | Reviews | Map |
 |---|---|---|---|---|---|
 | Central | Level 1/60 Grafton Road, Grafton, Auckland 1010 | 09 972 1730 | 4.8 | 9 | https://maps.google.com/?cid=1200819585596339847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| Central | 9 Saint Michaels Avenue, Point Chevalier, Auckland 1022 | 09 972 1730 | 5 | 2 | https://maps.google.com/?cid=12553619722206050267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 9 Saint Michaels Avenue, Point Chevalier, Auckland 1022 | 09 972 1730 | 5 | 3 | https://maps.google.com/?cid=12553619722206050267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | North Shore | B1/63 Apollo Drive, Rosedale, Auckland 0632 | 09 478 9924 | 4.3 | 6 | https://maps.google.com/?cid=6384904988849180503&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | South | 22 West Street, Pukekohe 2580 | 0800 628 859 | 4.4 | 8 | https://maps.google.com/?cid=10033571104040164731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | South | 10 Kakano Street, Auckland, Clevedon 2582 | 021 374 004 | - | 0 | https://maps.google.com/?cid=130803580693283706&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |

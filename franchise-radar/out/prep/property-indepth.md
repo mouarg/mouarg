@@ -1,9 +1,9 @@
 # Meeting prep data: Property InDepth
-Updated 11 November 2026. Public data only; verify before sharing with the client.
+Updated 03 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/517-property-indepth (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/517-property-indepth (updated 2024-12-17)
 - Website: https://propertyindepth.co.nz/
 - About: Residential valuation franchise, customised technology, fantastic business systems, awesome nationwide team. Get in touch: Contact: Property InDepth FANZ Member: No
 - Auckland stores found on Google: 3

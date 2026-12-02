@@ -1,9 +1,9 @@
 # Meeting prep data: Flex Fitness
-Updated 12 November 2026. Public data only; verify before sharing with the client.
+Updated 03 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Fitness, Health & Beauty
-- Directory listing: https://franchise.co.nz/franchise-directory/1284-flex-fitness (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1284-flex-fitness (updated 2024-12-17)
 - Website: not found
 - About: Flex Fitness is a New Zealand owned and operated 24-hour gym franchise. Get in touch: Contact: Flex Fitness FANZ Member: No
 - Auckland stores found on Google: 0

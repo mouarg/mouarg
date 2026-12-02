@@ -1,9 +1,9 @@
 # Meeting prep data: Fully Promoted
-Updated 11 November 2026. Public data only; verify before sharing with the client.
+Updated 03 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Business & Commercial
-- Directory listing: https://franchise.co.nz/franchise-directory/608-fully-promoted (updated 2026-08-10)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/608-fully-promoted (updated 2026-08-10)
 - Website: not found
 - About: Fully Promoted leads New Zealand’s uniform and promotional products sector, supplying branded solutions to business clients nationwide. Suits owners with strong commercial acumen who enjoy building relationships, leading small teams and driving growth. Low inventory, minimal staffing and steady repeat work provide a professional, weekday-focused operating model. Complete the form below to receive 
 - Auckland stores found on Google: 0

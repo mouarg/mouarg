@@ -6100,5 +6100,41 @@
   "lastmod": "2026-11-29",
   "first_seen": "2026-11-30",
   "supplier": false
+ },
+ "https://franchise.co.nz/franchise-directory/100-paramount-cleaning": {
+  "name": "Paramount Cleaning",
+  "category": "Business & Commercial",
+  "blurb": "Home Services Be your own boss with a Paramount Cleaning franchise, backed by an established brand, a structured support system, extensive training and efficient bookkeeping to maximise your chances of success. Complete the form below to",
+  "url": "https://franchise.co.nz/franchise-directory/100-paramount-cleaning",
+  "lastmod": "2026-12-01",
+  "first_seen": "2026-12-02",
+  "supplier": false
+ },
+ "https://franchise.co.nz/franchise-directory/1518-paramount-gardening": {
+  "name": "Paramount Gardening",
+  "category": "Business & Commercial",
+  "blurb": "Home Services Be your own boss with a Paramount Gardening property care franchise, backed by an established brand, ongoing support, simplified management, efficient bookkeeping and extensive training. Complete the form below to",
+  "url": "https://franchise.co.nz/franchise-directory/1518-paramount-gardening",
+  "lastmod": "2026-12-01",
+  "first_seen": "2026-12-02",
+  "supplier": false
+ },
+ "https://franchise.co.nz/franchise-directory/1723-xero": {
+  "name": "Xero",
+  "category": "Service Providers",
+  "blurb": "Xero is cloud accounting built for small business. Bank transactions flow in and reconcile in a few clicks. Send invoices, get paid faster, run payroll, and see your cash position live. Connect your accountant and 1,000+ apps, so you spend less time on admin. Complete the form below to receive more detailed information from Xero",
+  "url": "https://franchise.co.nz/franchise-directory/1723-xero",
+  "lastmod": "2026-12-01",
+  "first_seen": "2026-12-02",
+  "supplier": true
+ },
+ "https://franchise.co.nz/franchise-directory/1782-pioneer-equity-partners": {
+  "name": "Pioneer Equity Partners",
+  "category": "Service Providers",
+  "blurb": "Pioneer Equity Partners is an investment firm built exclusively for franchising. We partner with founders of emerging franchise brands through a Learn, Solidify, Grow approach: keeping teams in place, strengthening people and systems, and expanding responsibly to build long-term category leaders. Complete the form below to receive more detailed information from Pioneer Equity Partners",
+  "url": "https://franchise.co.nz/franchise-directory/1782-pioneer-equity-partners",
+  "lastmod": "2026-11-30",
+  "first_seen": "2026-12-02",
+  "supplier": true
  }
 }

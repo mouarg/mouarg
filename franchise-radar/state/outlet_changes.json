@@ -105,5 +105,21 @@
   "lat": -37.003637999999995,
   "lng": 175.03637849999998,
   "area": "South"
+ },
+ {
+  "date": "2026-12-02",
+  "brand": "LJ's",
+  "change": "gone",
+  "name": "LJ Smits",
+  "address": "243 Archers Road, Wairau Valley, Auckland 0627",
+  "phone": "09 444 9135",
+  "website": "https://smitsgroup.co.nz/articles/404/lj-smits-ltd?srsltid=AfmBOorkXvJvj0xM-VZl9pQcnP_5QPRCWXiUuPNlfbZ696vpaOJLBLkd",
+  "rating": 4.8,
+  "reviews": 17,
+  "has_hours": true,
+  "maps": "https://maps.google.com/?cid=4843845682447609755&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": -36.7782531,
+  "lng": 174.7431566,
+  "area": "North Shore"
  }
 ]

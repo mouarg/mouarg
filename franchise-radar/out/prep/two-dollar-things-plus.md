@@ -1,9 +1,9 @@
 # Meeting prep data: Two Dollar Things Plus
-Updated 11 November 2026. Public data only; verify before sharing with the client.
+Updated 03 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail
-- Directory listing: https://franchise.co.nz/franchise-directory/1696-two-dollar-things-plus (updated 2025-12-01)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1696-two-dollar-things-plus (updated 2025-12-01)
 - Website: https://twodollarthings.co.nz/
 - About: Seize the opportunity to be part of New Zealand’s biggest discount store brand where quality meets affordability. Having established 34 thriving stores across NZ and Fiji in just 13 years, Two Dollar Things Plus has proven systems and the know-how. Are you ready? Complete the form below to receive more detailed information from Two Dollar Things Plus
 - Auckland stores found on Google: 10
@@ -39,11 +39,11 @@ Updated 11 November 2026. Public data only; verify before sharing with the clien
 ## Auckland stores
 | Area | Address | Phone | Rating | Reviews | Map |
 |---|---|---|---|---|---|
-| Central | 191/193 Onehunga Mall, Onehunga, Auckland 1061 | - | 3.9 | 24 | https://maps.google.com/?cid=12831849429719815084&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 191/193 Onehunga Mall, Onehunga, Auckland 1061 | - | 3.9 | 25 | https://maps.google.com/?cid=12831849429719815084&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | Central | Ste 2 of 3rd Floor/100 Parnell Road, Parnell, Auckland 1052 | - | - | 0 | https://maps.google.com/?cid=11884729928357186896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | East | 268 Great South Road, Ōtāhuhu, Auckland 1062 | - | 4.7 | 6 | https://maps.google.com/?cid=8618200110012248265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| North Shore | 1/33 Anzac Road, Browns Bay, Auckland 0630 | - | 3.7 | 28 | https://maps.google.com/?cid=3036098391024124256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| North Shore | S301/385 Glenfield Road, Glenfield, Auckland 0629 | - | 2.8 | 22 | https://maps.google.com/?cid=1310163714073786592&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| North Shore | 1/33 Anzac Road, Browns Bay, Auckland 0630 | - | 3.6 | 30 | https://maps.google.com/?cid=3036098391024124256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| North Shore | S301/385 Glenfield Road, Glenfield, Auckland 0629 | - | 2.7 | 23 | https://maps.google.com/?cid=1310163714073786592&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | South | Shop 8/18 Mangere Town Square, Māngere, Auckland 2022 | - | 4.3 | 7 | https://maps.google.com/?cid=14522175870153636997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | South | 193 Great South Road, Papakura, Auckland 2110 | - | 4.7 | 6 | https://maps.google.com/?cid=6227462101691259623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | South | 17/185 Great South Road, Manurewa, Auckland 2102 | - | 5 | 1 | https://maps.google.com/?cid=7087594737871395894&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
