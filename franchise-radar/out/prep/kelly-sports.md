@@ -1,9 +1,9 @@
 # Meeting prep data: Kelly Sports
-Updated 12 November 2026. Public data only; verify before sharing with the client.
+Updated 04 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Leisure & Education
-- Directory listing: https://franchise.co.nz/franchise-directory/1070-kelly-sports (updated 2025-04-22)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1070-kelly-sports (updated 2025-04-22)
 - Website: not found
 - About: Leading provider of sports programmes for children, Kelly Sports is seeking enthusiastic franchisees. Get in touch: Contact: Kelly Sports FANZ Member: No
 - Auckland stores found on Google: 0

@@ -1,9 +1,9 @@
 # Meeting prep data: Driving Miss Daisy New Zealand
-Updated 11 November 2026. Public data only; verify before sharing with the client.
+Updated 04 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home Services
-- Directory listing: https://franchise.co.nz/franchise-directory/952-driving-miss-daisy-new-zealand (updated 2025-10-13)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/952-driving-miss-daisy-new-zealand (updated 2025-10-13)
 - Website: not found
 - About: Driving Miss Daisy is NZ's No.1 companion driving service. Currently we have 80 territories in operation. If you are interested in becoming the next Daisy in this growth industry, call us today. Our NZ franchises are an extremely affordable small business option. Complete the form below to receive more detailed information from Driving Miss Daisy New Zealand
 - Auckland stores found on Google: 0

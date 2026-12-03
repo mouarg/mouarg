@@ -642,7 +642,7 @@
   ]
  },
  "Fowler Homes": {
-  "ts": 1791928352.0402043,
+  "ts": 1796292927.6319757,
   "outlets": [
    {
     "name": "Fowler Homes Auckland - North, West & Rodney",
@@ -651,6 +651,7 @@
     "website": "https://www.fowlerhomes.co.nz/locations/auckland-north-west-rodney/",
     "rating": 5,
     "reviews": 12,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=8768311234378255558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.588624599999996,
     "lng": 174.6943867,
@@ -2527,7 +2528,7 @@
   "outlets": []
  },
  "Think Water": {
-  "ts": 1792341338.05458,
+  "ts": 1796292927.978013,
   "outlets": [
    {
     "name": "Think Water Auckland South",
@@ -2535,7 +2536,8 @@
     "phone": "09 238 9588",
     "website": "https://www.thinkwater.co.nz/aucklandsouth/",
     "rating": 4.8,
-    "reviews": 50,
+    "reviews": 53,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=14236861420204956544&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -37.207767800000006,
     "lng": 174.9098439,
@@ -6161,7 +6163,7 @@
   ]
  },
  "Generation Homes": {
-  "ts": 1793643746.8285873,
+  "ts": 1796292926.9185245,
   "outlets": [
    {
     "name": "Generation Homes Milldale",
@@ -7880,6 +7882,14 @@
  },
  "Health Shuttle Companion Driving Services": {
   "ts": 1796190476.982198,
+  "outlets": []
+ },
+ "Laser Plumbing and Electrical Group": {
+  "ts": 1796292927.3089485,
+  "outlets": []
+ },
+ "Driving Miss Daisy New Zealand": {
+  "ts": 1796292928.299384,
   "outlets": []
  }
 }

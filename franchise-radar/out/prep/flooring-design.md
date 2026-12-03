@@ -1,9 +1,9 @@
 # Meeting prep data: Flooring Design
-Updated 11 November 2026. Public data only; verify before sharing with the client.
+Updated 04 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/1233-flooring-design (updated 2025-05-27)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1233-flooring-design (updated 2025-05-27)
 - Website: https://flooringdesign.co.nz/
 - About: Retail Flooring Design is continually growing across New Zealand, Flooring Design has exciting franchise opportunities available in key locations. As a trusted and well-established flooring brand, we’re expanding our network and seeking driven business owners to join our successful and supportive group. Complete the form below to
 - Auckland stores found on Google: 2

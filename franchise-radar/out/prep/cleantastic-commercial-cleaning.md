@@ -1,9 +1,9 @@
 # Meeting prep data: Cleantastic Commercial Cleaning
-Updated 12 November 2026. Public data only; verify before sharing with the client.
+Updated 04 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Business & Commercial
-- Directory listing: https://franchise.co.nz/franchise-directory/268-cleantastic-commercial-cleaning (updated 2026-02-08)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/268-cleantastic-commercial-cleaning (updated 2026-02-08)
 - Website: not found
 - About: An established, award-winning franchise with nearly 300 franchisees operating throughout NZ. This cleaning franchise offers quality cleaning at competitive prices. Franchisees utilise the well-developed systems and technical expertise to become successful business owners. Comprehensive training, equipment, uniforms and business cards are provided. Complete the form below to receive more detailed i
 - Auckland stores found on Google: 0
