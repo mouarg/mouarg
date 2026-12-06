@@ -121,5 +121,37 @@
   "lat": -36.7782531,
   "lng": 174.7431566,
   "area": "North Shore"
+ },
+ {
+  "date": "2026-12-06",
+  "brand": "Highmark Homes",
+  "change": "gone",
+  "name": "Highmark Homes Rodney",
+  "address": "56 Forge Road, Silverdale 0932",
+  "phone": "09 426 1694",
+  "website": "https://www.highmarkhomes.co.nz/agent/rodney/",
+  "rating": null,
+  "reviews": 0,
+  "has_hours": true,
+  "maps": "https://maps.google.com/?cid=8993438815599470622&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": -36.625296299999995,
+  "lng": 174.6765418,
+  "area": "North Shore"
+ },
+ {
+  "date": "2026-12-06",
+  "brand": "Refresh Renovations",
+  "change": "opened",
+  "name": "Refresh Renovations North Shore- Jake Larkin & Sian Larkin",
+  "address": "Vandeleur Avenue, Birkdale, Auckland 0626",
+  "phone": "0800 741 620",
+  "website": "https://www.refreshrenovations.co.nz/people/jake-larkin-sian-larkin",
+  "rating": 4.8,
+  "reviews": 6,
+  "has_hours": true,
+  "maps": "https://maps.google.com/?cid=4229274962570185175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": -36.7973145,
+  "lng": 174.7110616,
+  "area": "North Shore"
  }
 ]

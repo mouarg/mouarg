@@ -1,9 +1,9 @@
 # Meeting prep data: Stonewood Homes NZ
-Updated 12 November 2026. Public data only; verify before sharing with the client.
+Updated 07 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/1295-stonewood-homes (updated 2025-05-02)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1295-stonewood-homes (updated 2025-05-02)
 - Website: https://stonewood.co.nz/
 - About: We are now expanding and seeking builders and construction entrepreneurs throughout the regions. Get in touch: Contact: Stonewood Homes NZ FANZ Member: No
 - Auckland stores found on Google: 4

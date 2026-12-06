@@ -1,15 +1,15 @@
 # Meeting prep data: Lone Star
-Updated 12 November 2026. Public data only; verify before sharing with the client.
+Updated 07 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/1116-lone-star (updated 2026-08-07)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1116-lone-star (updated 2026-08-07)
 - Website: https://lonestar.co.nz/
 - About: Lone Star is New Zealand's largest and most trusted Family Restaurant group. Get in touch: Contact: Lone Star FANZ Member: No
 - Auckland stores found on Google: 7
 
 ## Local presence (Google listings, Auckland)
-- Average rating 4.1 stars; reviews per store from 0 to 3214 (median 1465)
+- Average rating 4.1 stars; reviews per store from 0 to 3227 (median 1483)
 - Stores under 4 stars: 2 | under 20 reviews: 1
 - Listings missing phone: 0, website: 1, opening hours: 0
 
@@ -21,7 +21,7 @@ Updated 12 November 2026. Public data only; verify before sharing with the clien
 - Google PageSpeed mobile score: 44/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
-- Uneven stores: Google reviews range from 0 to 3214 across 7 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
+- Uneven stores: Google reviews range from 0 to 3227 across 7 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
 - 2 of 7 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
 - 1 of 7 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
 - Google listings incomplete: 1 without a website link -> quick win to raise in Consulting/strategy chat (fix before spending on ads).
@@ -41,10 +41,10 @@ Updated 12 November 2026. Public data only; verify before sharing with the clien
 ## Auckland stores
 | Area | Address | Phone | Rating | Reviews | Map |
 |---|---|---|---|---|---|
-| Central | 223 Green Lane West, Epsom, Auckland 1051 | 09 869 6999 | 3.9 | 820 | https://maps.google.com/?cid=706109215482883687&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| Central | 500 Queen Street, Auckland CBD, Auckland 1010 | 09 281 6363 | 4.2 | 549 | https://maps.google.com/?cid=4806605909295804565&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 223 Green Lane West, Epsom, Auckland 1051 | 09 869 6999 | 3.9 | 821 | https://maps.google.com/?cid=706109215482883687&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 500 Queen Street, Auckland CBD, Auckland 1010 | 09 281 6363 | 4.2 | 566 | https://maps.google.com/?cid=4806605909295804565&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | Central | Lunn Avenue, Mount Wellington, Auckland 1072 | 09 579 6699 | - | 0 | https://maps.google.com/?cid=11951929539490528686&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| East | Botany Town Centre 588 Chapel Road, East Tāmaki, Auckland 2013 | 09 271 2456 | 4 | 1594 | https://maps.google.com/?cid=9400051515612857033&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| North Shore | 1/270 Oteha Valley Road, Albany, Auckland 0632 | 09 414 4569 | 3.9 | 1695 | https://maps.google.com/?cid=13291028229392271456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| South | 792 Great South Road, Wiri, Auckland 2104 | 09 985 0590 | 4.2 | 1465 | https://maps.google.com/?cid=18036230321300951047&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| West | 575 Don Buck Road, Massey, Auckland 0614 | 09 833 1128 | 4.5 | 3214 | https://maps.google.com/?cid=3200155768808920418&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| East | Botany Town Centre 588 Chapel Road, East Tāmaki, Auckland 2013 | 09 271 2456 | 4 | 1611 | https://maps.google.com/?cid=9400051515612857033&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| North Shore | 1/270 Oteha Valley Road, Albany, Auckland 0632 | 09 414 4569 | 3.9 | 1701 | https://maps.google.com/?cid=13291028229392271456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| South | 792 Great South Road, Wiri, Auckland 2104 | 09 985 0590 | 4.2 | 1483 | https://maps.google.com/?cid=18036230321300951047&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| West | 575 Don Buck Road, Massey, Auckland 0614 | 09 833 1128 | 4.5 | 3227 | https://maps.google.com/?cid=3200155768808920418&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |

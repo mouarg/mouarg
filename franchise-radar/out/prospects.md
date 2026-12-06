@@ -1,253 +1,236 @@
-# Prospect brief - Friday 04 December 2026
+# Prospect brief - Monday 07 December 2026
 
-Shortlist of 15 franchise brands, ranked. Today's walk-in area: **Central**.
+Shortlist of 15 franchise brands, ranked. Today's walk-in area: **North Shore**.
 This is automated research data, not instructions. Verify contacts before use.
 Google Places: on
 Aditi's tracker, last 7 days: 0 calls, 0 meetings booked (weekly target 30 calls, 10 meetings).
 
 | # | Brand | Category | Score | Why it ranked | Core REACH fit |
 |---|---|---|---|---|---|
-| 1 | Mexicali Fresh | Food and Beverage | 50 | multi-site network; 5 Auckland sites (multi-site) | Community Reach |
-| 2 | Paper Plus | Retail | 50 | multi-site network; 16 Auckland sites (multi-site) | Retail package |
-| 3 | Super Liquor | Retail | 50 | multi-site network; 20 Auckland sites (multi-site) | Retail package |
-| 4 | Flooring Design | Home and Building | 40 | multi-site network | Lead Accelerator |
-| 5 | Laser Plumbing and Electrical Group | Home and Building | 35 | listing updated in the last 30 days (actively recruiting) | Lead Accelerator |
-| 6 | New Zealand Natural Ice Cream | Food and Beverage | 35 | listing updated in the last 30 days (actively recruiting) | Community Reach |
-| 7 | Driving Miss Daisy New Zealand | Home Services | 20 | good LSM fit | Lead Accelerator |
-| 8 | MYGuy | Home Services | 15 | good LSM fit | Lead Accelerator |
-| 9 | Bricks 4 Kidz | Leisure & Education | 15 | good LSM fit | Community Reach |
-| 10 | Kelly Sports | Leisure & Education | 15 | good LSM fit | Community Reach |
-| 11 | 9Round | Fitness, Health & Beauty | 15 | good LSM fit | Local Booster |
-| 12 | Snap Fitness | Fitness, Health & Beauty | 15 | good LSM fit | Local Booster |
-| 13 | Cleantastic Commercial Cleaning | Business & Commercial | 10 | multi-site network | Professional Services package |
-| 14 | Crest PropertyCare | Business & Commercial | 5 | good LSM fit | Professional Services package |
-| 15 | Snap-on Tools | Auto & Marine Services | 0 | good LSM fit | Local Booster |
+| 1 | Refresh Renovations | Home and Building | 75 | new Auckland store: Birkdale; 11 Auckland sites (multi-site) | Lead Accelerator |
+| 2 | Stonewood Homes NZ | Home and Building | 45 | 4 Auckland sites (multi-site) | Lead Accelerator |
+| 3 | Lone Star | Food and Beverage | 40 | 7 Auckland sites (multi-site) | Community Reach |
+| 4 | Sierra Boutique Café | Food and Beverage | 25 | listing updated in the last 90 days | Community Reach |
+| 5 | Think Water | Retail | 25 | multi-site network | Retail package |
+| 6 | Storage Box | Retail | 20 | good LSM fit | Retail package |
+| 7 | Ecomist | Home Services | 15 | good LSM fit | Lead Accelerator |
+| 8 | At Your Request Franchise Group | Home Services | 15 | good LSM fit | Lead Accelerator |
+| 9 | sKids | Leisure & Education | 15 | good LSM fit | Community Reach |
+| 10 | Rugbytots NZ | Leisure & Education | 15 | good LSM fit | Community Reach |
+| 11 | HB Laser Skin Clinics | Fitness, Health & Beauty | 15 | good LSM fit | Local Booster |
+| 12 | Transform Clinic | Fitness, Health & Beauty | 15 | good LSM fit | Local Booster |
+| 13 | Ultra-Scan NZ Ltd | Business & Commercial | 5 | good LSM fit | Professional Services package |
+| 14 | Prestige Home Groomers | Business & Commercial | 0 | good LSM fit | Professional Services package |
+| 15 | Midas New Zealand | Auto & Marine Services | 0 | good LSM fit | Local Booster |
 
-## 1. Mexicali Fresh (Food and Beverage)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1125-mexicali-fresh (updated 2026-03-31)
-- About: Mexicali Fresh has led the Cali-style Mexican evolution in NZ since 2005, serving fresh and authentic Cali-style Mexican food in a colourful, casual atmosphere. We seek energetic franchisees with a passion for great food and service to join the Mexicali familia across New Zealand. Complete the form below to receive more detailed information from Mexicali Fresh
-- Website: https://mexicalifresh.co.nz/
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/mexicali-fresh.md
+## 1. Refresh Renovations (Home and Building)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1225-refresh-renovations (updated 2024-12-17)
+- About: Own a thriving business in the $8.2 billion renovation sector. Get in touch: Contact: Refresh Renovations FANZ Member: No
+- Website: https://refreshrenovations.co.nz/
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/refresh-renovations.md
 - Talking points from today's digital and local check:
-  - 3 of 5 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
-  - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
-  - No Google Analytics/Tag Manager found -> they can't measure campaign results: pitch REACH's tracking (QR codes, dashboards) as the proof layer.
-  - Website takes bookings/orders/quotes online -> campaigns can drive straight to a measurable action (Lead Accelerator / Traffic Igniter style digital).
+  - Uneven stores: Google reviews range from 0 to 97 across 11 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
+  - 4 of 11 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
+  - Website scores 28/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
 - Full-funnel REACH plan:
-  - Core: Community Reach (letterbox + Google Display + Meta) for foot traffic around each store; add letterbox sampling for new products
+  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
+  - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
+  - Big network: Inside/Out (adds digital billboards/DOOH) for brand frequency across Auckland
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+- Auckland outlets found: 11 (avg 27 Google reviews)
+  - [North Shore] Chivalry Road, Glenfield, Auckland 0629 | 0800 000 478 | 5 stars, 5 reviews <- fewest reviews, good LSM talking point
+  - [North Shore] Unit I, Suite A/69 Gulf Harbour Drive, Gulf Harbour, Auckland 0930 | 0800 215 216 | 4.8 stars, 25 reviews
+  - [North Shore] Vandeleur Avenue, Birkdale, Auckland 0626 | 0800 741 620 | 4.8 stars, 6 reviews <- fewest reviews, good LSM talking point
+  - [Central] 14/20 Harrison Road, Mount Wellington, Auckland 1060 | 0800 705 289 | 5 stars, 20 reviews
+  - [Central] Onehunga Collective, 195 Onehunga Mall, Onehunga, Auckland 1061 | 0800 956 565 | 4.7 stars, 29 reviews
+  - [Central] 250J Marua Road, Mount Wellington, Auckland 1051 | 021 288 5269 | 4.9 stars, 47 reviews
+  - [Central] 287/289 Parnell Road, Parnell, Auckland 1052 | 0800 336 033 | 4 stars, 97 reviews
+  - [Central] 33 Brighton Road, Parnell, Auckland 1052, Remuera, Auckland 1050 | 0800 336 033 | 4.8 stars, 17 reviews
+  - [Central] Garnet Road, Westmere, Auckland 1022 | 021 270 4490 | 5 stars, 26 reviews
+  - [Central] 191 Onehunga Mall, Onehunga, Auckland 1061 | 0800 005 947 | 4.9 stars, 29 reviews
+  - [Central] Pacific Rise, Mount Wellington, Auckland 1060 | 0800 336 033 | - stars, 0 reviews <- fewest reviews, good LSM talking point
+
+## 2. Stonewood Homes NZ (Home and Building)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1295-stonewood-homes (updated 2025-05-02)
+- About: We are now expanding and seeking builders and construction entrepreneurs throughout the regions. Get in touch: Contact: Stonewood Homes NZ FANZ Member: No
+- Website: https://stonewood.co.nz/
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/stonewood-homes-nz.md
+- Talking points from today's digital and local check:
+  - Uneven stores: Google reviews range from 1 to 20 across 4 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
+  - 1 of 4 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
+  - 3 of 4 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
+  - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
+- Full-funnel REACH plan:
+  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
   - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
   - Digital gap: Google Search not set up -> REACH Digital Marketing
-  - Sampling: product samples or vouchers delivered to letterboxes (REACH Print & Design sampling)
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-- Auckland outlets found: 5 (avg 396 Google reviews)
-  - [Central] 166 Ponsonby Road, Grey Lynn, Auckland 1011 | 09 360 0076 | 3.8 stars, 330 reviews
-  - [Central] 150 Karangahape Road, CBD, Auckland 1010 | 09 374 5938 | 4.2 stars, 356 reviews
-  - [South] 123 Ormiston Road, Flat Bush, Auckland 2019 | 09 265 1911 | 4 stars, 491 reviews
-  - [North Shore] 32 Constellation Drive, Rosedale, Auckland 0632 | 09 971 1042 | 3.8 stars, 589 reviews
-  - [West] 301 Lincoln Road, Henderson, Auckland 0610 | 09 973 5229 | 3.5 stars, 214 reviews
+- Auckland outlets found: 4 (avg 7 Google reviews)
+  - [North Shore] 49 Ara Hill Drive, Orewa, Wainui 0992 | 09 975 9164 | 1 stars, 2 reviews <- fewest reviews, good LSM talking point
+  - [West] Northwest Shopping Centre Level 1, Building 7/48 Maki Street, Westgate, Auckland 0814 | 09 975 9165 | 4.4 stars, 20 reviews
+  - [East] 1/129 Meadowland Drive, Somerville, Auckland 2113 | 021 222 2668 | 4 stars, 4 reviews
+  - [East] 129 Meadowland Drive, Somerville, Auckland 2014 | 021 222 2668 | 5 stars, 1 reviews <- fewest reviews, good LSM talking point
 
-## 2. Paper Plus (Retail)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/97-paper-plus (updated 2024-12-17)
-- About: 100% locally owned and operated, Paper Plus is a co-operative franchise combining the expertise and support of a large, nationally recognised brand, with franchisee entrepreneurial drive and passion for retail. We offer full training and support. Franchise opportunities available nationwide. Complete the form below to receive more detailed information from Paper Plus
-- Website: https://paperplus.co.nz/
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/paper-plus.md
+## 3. Lone Star (Food and Beverage)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1116-lone-star (updated 2026-08-07)
+- About: Lone Star is New Zealand's largest and most trusted Family Restaurant group. Get in touch: Contact: Lone Star FANZ Member: No
+- Website: https://lonestar.co.nz/
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/lone-star.md
 - Talking points from today's digital and local check:
-  - Uneven stores: Google reviews range from 4 to 283 across 16 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
-  - 5 of 16 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
-  - 2 of 16 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
-  - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
-  - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
-  - Website scores 9/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
-- Full-funnel REACH plan:
-  - Core: Retail package: letterbox around each store + retargeting ads, timed to retail events
-  - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
-  - Digital gap: Google Search and Meta retargeting not set up -> REACH Digital Marketing
-  - Big network: Inside/Out (adds digital billboards/DOOH) for brand frequency across Auckland
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-- Auckland outlets found: 16 (avg 84 Google reviews)
-  - [Central] Cnr St. Johns Road &, Gerard Way, Meadowbank, Auckland 1072 | 09 528 3956 | 3.6 stars, 87 reviews
-  - [Central] 332 Ponsonby Road, Ponsonby, Auckland 1011 | 09 376 3905 | 3.9 stars, 96 reviews
-  - [Central] Eastridge Shopping Mall, 16/209 Kepa Road, Mission Bay, Auckland 1071 | 09 521 5402 | 4.2 stars, 64 reviews
-  - [Central] 351 Remuera Road, Remuera, Auckland 1050 | 09 520 8515 | 4 stars, 166 reviews
-  - [Central] Auckland City Hospital Bldg 1/2 Park Road, Grafton, Auckland 1023 | 09 354 4132 | 3.7 stars, 29 reviews <- fewest reviews, good LSM talking point
-  - [Central] Level 1/51 Hugo Johnston Drive, Penrose, Auckland 1061 | 0800 727 377 | 3.3 stars, 15 reviews <- fewest reviews, good LSM talking point
-  - [East] Shop 3/491F Pakuranga Road, Highland Park, Auckland 2014 | 09 534 6190 | 4.4 stars, 113 reviews
-  - [East] 71 Picton Street, Howick, Auckland 2014 | 09 534 8715 | 4.5 stars, 283 reviews
-  - [North Shore] Glenfield Mall Shop 284/306 Glenfield Road, Glenfield, Auckland 0629 | 09 441 7084 | 3.5 stars, 50 reviews
-  - [North Shore] 24-26 Clyde Road, Browns Bay, Auckland 0630 | 09 478 6176 | 4.3 stars, 105 reviews
-  - [North Shore] Shop 4, Highbury Shopping Mall Corner of Birkenhead Ave &, Highbury Bypass, Birkenhead, Auckland 0626 | 09 480 3058 | 4.4 stars, 36 reviews <- fewest reviews, good LSM talking point
-  - [North Shore] Sunnynook Shopping Centre 2/106 Sunnynook Road, Sunnynook, Auckland 0620 | 09 410 8364 | 4.6 stars, 58 reviews
-  - [North Shore] 28 Hurstmere Road, Takapuna, Auckland 0622 | 09 666 8765 | 4.3 stars, 149 reviews
-  - [North Shore] Shop S3.12 Coast Plaza, 719 Whangaparaoa Road, Stanmore Bay, Auckland 0930 | 09 777 6074 | 4.1 stars, 52 reviews
-  - [North Shore] 5/18 Clarence Street, Devonport, Auckland 0624 | 09 446 6642 | 5 stars, 4 reviews <- fewest reviews, good LSM talking point
-  - [North Shore] 145 Ocean View Road, Oneroa, Auckland 1081 | 09 372 7174 | 4.2 stars, 36 reviews <- fewest reviews, good LSM talking point
-
-## 3. Super Liquor (Retail)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1255-super-liquor (updated 2024-12-17)
-- About: Super Liquor provides ‘Super Service’ and a ‘Super Range’ of products in 180+ stores throughout New Zealand. If you are energetic, ready to take on a new challenge (or maybe you are already in the liquor industry), then we want to talk to you. Complete the form below to receive more detailed information from Super Liquor
-- Website: https://superliquor.co.nz/
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/super-liquor.md
-- Talking points from today's digital and local check:
-  - Uneven stores: Google reviews range from 19 to 481 across 20 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
-  - 1 of 20 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
-  - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
-  - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
-  - Website scores 18/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
-- Full-funnel REACH plan:
-  - Core: Retail package: letterbox around each store + retargeting ads, timed to retail events
-  - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
-  - Digital gap: Google Search and Meta retargeting not set up -> REACH Digital Marketing
-  - Big network: Inside/Out (adds digital billboards/DOOH) for brand frequency across Auckland
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-- Auckland outlets found: 20 (avg 132 Google reviews)
-  - [Central] 225 Great South Road, Greenlane, Auckland 1051 | 09 520 3583 | 4.3 stars, 93 reviews
-  - [Central] 360 Onehunga Mall, Onehunga, Auckland 1061 | 09 636 5894 | 4.3 stars, 72 reviews
-  - [Central] 160 Jervois Road, Herne Bay, Auckland 1011 | 09 360 0030 | 4.9 stars, 209 reviews
-  - [Central] 13 Ellis Avenue, Mount Roskill, Auckland 1041 | 09 213 0626 | 4.3 stars, 95 reviews
-  - [Central] 384A New North Road, Kingsland, Auckland 1021 | 09 846 9337 | 4.7 stars, 107 reviews
-  - [Central] Unit E/1104 Great North Road, Point Chevalier, Auckland 1022 | 09 929 4924 | 4.1 stars, 193 reviews
-  - [East] 284 Ti Rakau Drive, Burswood, Manukau 2013 | 09 272 8633 | 4.6 stars, 43 reviews <- fewest reviews, good LSM talking point
-  - [East] 8/345 Chapel Road, Flat Bush, Auckland 2016 | 09 277 9696 | 4.3 stars, 38 reviews <- fewest reviews, good LSM talking point
-  - [East] 430C Ellerslie Panmure Highway, Mount Wellington, Auckland 1060 | 021 572 828 | 4.2 stars, 59 reviews <- fewest reviews, good LSM talking point
-  - [South] Flat 1/1 Savill Drive, Favona, Auckland 2024 | 09 276 7317 | 4.1 stars, 154 reviews
-  - [East] 13 Aviemore Drive, Highland Park, Manukau 2010 | 09 537 0360 | 4.4 stars, 162 reviews
-  - [West] 1/264 Swanson Road, Henderson, Auckland 0610 | 09 838 5314 | 4.2 stars, 481 reviews
-  - [East] 23 Uxbridge Road, Howick, Auckland 2014 | 09 534 4179 | 4.6 stars, 87 reviews
-  - [West] 13B Maki Street, Westgate, Auckland 0814 | 09 832 6940 | 4.2 stars, 209 reviews
-  - [East] 139 Line Road, Glen Innes, Auckland 1072 | 09 528 1655 | 4.1 stars, 19 reviews <- fewest reviews, good LSM talking point
-  - [South] 25 Elliot Street, Papakura, Auckland 2113 | 09 299 9997 | 4.2 stars, 54 reviews <- fewest reviews, good LSM talking point
-  - [West] 2021 Great North Road, Avondale, Auckland 0600 | 09 828 2761 | 4.3 stars, 292 reviews
-  - [North Shore] 30/40 Birkenhead Avenue, Birkenhead, Auckland 0626 | 09 217 9701 | 4.6 stars, 44 reviews <- fewest reviews, good LSM talking point
-  - [West] 3 Red Hills Road, Massey, Auckland 0614 | 09 951 0357 | 4.2 stars, 140 reviews
-  - [North Shore] 1/155 Target Road, Wairau Valley, Auckland 0627 | 09 441 9173 | 4.4 stars, 81 reviews
-
-## 4. Flooring Design (Home and Building)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1233-flooring-design (updated 2025-05-27)
-- About: Retail Flooring Design is continually growing across New Zealand, Flooring Design has exciting franchise opportunities available in key locations. As a trusted and well-established flooring brand, we’re expanding our network and seeking driven business owners to join our successful and supportive group. Complete the form below to
-- Website: https://flooringdesign.co.nz/
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/flooring-design.md
-- Talking points from today's digital and local check:
+  - Uneven stores: Google reviews range from 0 to 3227 across 7 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
+  - 2 of 7 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
+  - 1 of 7 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
+  - Google listings incomplete: 1 without a website link -> quick win to raise in Consulting/strategy chat (fix before spending on ads).
   - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
   - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
   - Website takes bookings/orders/quotes online -> campaigns can drive straight to a measurable action (Lead Accelerator / Traffic Igniter style digital).
-  - Website scores 45/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
+  - Website scores 44/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
 - Full-funnel REACH plan:
-  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
+  - Core: Community Reach (letterbox + Google Display + Meta) for foot traffic around each store; add letterbox sampling for new products
   - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
   - Digital gap: Google Search and Meta retargeting not set up -> REACH Digital Marketing
+  - Sampling: product samples or vouchers delivered to letterboxes (REACH Print & Design sampling)
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-- Auckland outlets found: 2 (avg 108 Google reviews)
-  - [Central] 12 Carr Road, Three Kings, Auckland 1042 | 09 218 6392 | 4.8 stars, 59 reviews
-  - [South] Shop 2/4 Manukau Road, Pukekohe, Auckland 2120 | 09 947 9229 | 5 stars, 157 reviews
+- Auckland outlets found: 7 (avg 1344 Google reviews)
+  - [North Shore] 1/270 Oteha Valley Road, Albany, Auckland 0632 | 09 414 4569 | 3.9 stars, 1701 reviews
+  - [Central] 500 Queen Street, Auckland CBD, Auckland 1010 | 09 281 6363 | 4.2 stars, 566 reviews <- fewest reviews, good LSM talking point
+  - [Central] 223 Green Lane West, Epsom, Auckland 1051 | 09 869 6999 | 3.9 stars, 821 reviews
+  - [East] Botany Town Centre 588 Chapel Road, East Tāmaki, Auckland 2013 | 09 271 2456 | 4 stars, 1611 reviews
+  - [West] 575 Don Buck Road, Massey, Auckland 0614 | 09 833 1128 | 4.5 stars, 3227 reviews
+  - [Central] Lunn Avenue, Mount Wellington, Auckland 1072 | 09 579 6699 | - stars, 0 reviews <- fewest reviews, good LSM talking point
+  - [South] 792 Great South Road, Wiri, Auckland 2104 | 09 985 0590 | 4.2 stars, 1483 reviews
 
-## 5. Laser Plumbing and Electrical Group (Home and Building)
-- Directory listing: https://franchise.co.nz/franchise-directory/537-laser-plumbing-and-electrical-group (updated 2026-11-17)
-- About: Our multi-award-winning business has experienced substantial growth over the past 25 years, with a strong foundation of innovation, strategic planning, robust systems and an unwavering commitment to delivering exceptional customer service. Members benefit from extensive support, proven systems and the strategic advantages of a unique network model. Complete the form below to receive more detailed 
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/laser-plumbing-and-electrical-group.md
-- Full-funnel REACH plan:
-  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-
-## 6. New Zealand Natural Ice Cream (Food and Beverage)
-- Directory listing: https://franchise.co.nz/franchise-directory/93-new-zealand-natural-ice-cream (updated 2026-11-11)
-- About: New Zealand Natural Ice Cream is a global franchise network based out of Auckland, New Zealand. It operates as the franchisor of the New Zealand Natural ice cream, frozen yoghurt, smoothie and juice parlours. Level of investment depending on store location and turnover history. Complete the form below to receive more detailed information from New Zealand Natural Ice Cream
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/new-zealand-natural-ice-cream.md
+## 4. Sierra Boutique Café (Food and Beverage)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/711-sierra-boutique-cafe- (updated 2026-10-14)
+- About: Network of premium cafés specialising in gourmet coffee and freshly prepared food. Get in touch: Contact: Sierra Boutique Café FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/sierra-boutique-caf.md
 - Full-funnel REACH plan:
   - Core: Community Reach (letterbox + Google Display + Meta) for foot traffic around each store; add letterbox sampling for new products
   - Sampling: product samples or vouchers delivered to letterboxes (REACH Print & Design sampling)
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 
-## 7. Driving Miss Daisy New Zealand (Home Services)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/952-driving-miss-daisy-new-zealand (updated 2025-10-13)
-- About: Driving Miss Daisy is NZ's No.1 companion driving service. Currently we have 80 territories in operation. If you are interested in becoming the next Daisy in this growth industry, call us today. Our NZ franchises are an extremely affordable small business option. Complete the form below to receive more detailed information from Driving Miss Daisy New Zealand
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/driving-miss-daisy-new-zealand.md
+## 5. Think Water (Retail)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1241-think-water (updated 2024-12-17)
+- About: Business & Commercial Think Water is Australasia’s leading network of independently owned irrigation water services solutions with over 60 stores. We specialise in the design and implementation of the most water-efficient irrigation and water management programmes for clients. Complete the form below to
+- Website: https://thinkwater.co.nz/
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/think-water.md
+- Talking points from today's digital and local check:
+  - Website scores 35/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
 - Full-funnel REACH plan:
-  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-
-## 8. MYGuy (Home Services)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1608-myguy-ltd (updated 2026-08-25)
-- About: Home and Building Join a thriving property maintenance company built on quality workmanship and exceptional service. MyGuy offers full training, ongoing support and a healthy work/life balance. Our proven franchise model, strong reputation and world class systems give you everything needed to build a successful, rewarding business. Complete the form below to
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/myguy.md
-- Full-funnel REACH plan:
-  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-
-## 9. Bricks 4 Kidz (Leisure & Education)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1590-bricks-4-kidz (updated 2025-07-07)
-- About: Be part of an established and globally award-winning children’s STEAM-based education franchise. Over 15 years Bricks 4 Kidz® has developed a unique and successful business model. Build a fun and fulfilling career as a business owner and make a positive impact throughout New Zealand. Complete the form below to receive more detailed information from Bricks 4 Kidz
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/bricks-4-kidz.md
-- Full-funnel REACH plan:
-  - Core: Community Reach (letterbox + Google Display + Meta) to reach local families around each centre
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-
-## 10. Kelly Sports (Leisure & Education)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1070-kelly-sports (updated 2025-04-22)
-- About: Leading provider of sports programmes for children, Kelly Sports is seeking enthusiastic franchisees. Get in touch: Contact: Kelly Sports FANZ Member: No
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/kelly-sports.md
-- Full-funnel REACH plan:
-  - Core: Community Reach (letterbox + Google Display + Meta) to reach local families around each centre
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-
-## 11. 9Round (Fitness, Health & Beauty)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1509-9round (updated 2024-12-17)
-- About: Total body results in a quick, convenient kickboxing and functional fitness workout. Get in touch: Contact: 9Round FANZ Member: No
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/9round.md
-- Full-funnel REACH plan:
-  - Core: Local Booster (letterbox + Meta + Google Search) for new client bookings from each catchment
-  - Sampling: product samples or vouchers delivered to letterboxes (REACH Print & Design sampling)
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-
-## 12. Snap Fitness (Fitness, Health & Beauty)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1516-snap-fitness (updated 2024-12-17)
-- About: Internationally recognized brand that proves innovation is the key to brand agility. Get in touch: Contact: Snap Fitness FANZ Member: No
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/snap-fitness.md
-- Full-funnel REACH plan:
-  - Core: Local Booster (letterbox + Meta + Google Search) for new client bookings from each catchment
-  - Sampling: product samples or vouchers delivered to letterboxes (REACH Print & Design sampling)
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-
-## 13. Cleantastic Commercial Cleaning (Business & Commercial)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/268-cleantastic-commercial-cleaning (updated 2026-02-08)
-- About: An established, award-winning franchise with nearly 300 franchisees operating throughout NZ. This cleaning franchise offers quality cleaning at competitive prices. Franchisees utilise the well-developed systems and technical expertise to become successful business owners. Comprehensive training, equipment, uniforms and business cards are provided. Complete the form below to receive more detailed i
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/cleantastic-commercial-cleaning.md
-- Full-funnel REACH plan:
-  - Core: Professional Services package: letterbox + retargeting on professional platforms
+  - Core: Retail package: letterbox around each store + retargeting ads, timed to retail events
   - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+- Auckland outlets found: 1 (avg 53 Google reviews)
+  - [South] 148 Manukau Road, Pukekohe 2120 | 09 238 9588 | 4.8 stars, 53 reviews
 
-## 14. Crest PropertyCare (Business & Commercial)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1311-crest-propertycare (updated 2026-07-24)
-- About: Enjoy growing a profitable business while enjoying a flexible workday by becoming a franchisee with Crest PropertyCare. By working side-by-side with CrestClean teams, you’ll provide caretaking and maintenance services for businesses, organisations and schools. Complete the form below to receive more detailed information from Crest PropertyCare
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/crest-propertycare.md
+## 6. Storage Box (Retail)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1105-storage-box (updated 2024-12-17)
+- About: The preferred home and office organisation specialists providing solutions to New Zealand customers. Get in touch: Contact: Storage Box FANZ Member: No
+- Website: https://storagebox.co.nz/
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/storage-box.md
+- Talking points from today's digital and local check:
+  - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
+  - Website scores 42/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
+- Full-funnel REACH plan:
+  - Core: Retail package: letterbox around each store + retargeting ads, timed to retail events
+  - Digital gap: Google Search not set up -> REACH Digital Marketing
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+- Auckland outlets found: 2 (avg 70 Google reviews)
+  - [East] 54 Mt Wgtn Highway, Mount Wellington, Auckland 1060 | 09 527 7323 | 4.1 stars, 68 reviews
+  - [Central] 1 Eden Street, Newmarket, Auckland 1023 | 09 524 2935 | 4.3 stars, 71 reviews
+
+## 7. Ecomist (Home Services)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/854-ecomist (updated 2026-02-12)
+- About: Ecomist is an exciting business opportunity, based on both website and face-to-face sales of automated insect control and odour control fragrancing systems and products, to both commercial and residential customers; accompanied by the provision of residential and commercial pest control services. Complete the form below to receive more detailed information from Ecomist
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/ecomist.md
+- Full-funnel REACH plan:
+  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 8. At Your Request Franchise Group (Home Services)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/261-at-your-request-franchise-group (updated 2024-12-17)
+- About: NZ’s premium home, commercial and lawn service franchise system. Get in touch: Contact: At Your Request Franchise Group FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/at-your-request-franchise-group.md
+- Full-funnel REACH plan:
+  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 9. sKids (Leisure & Education)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/680-skids (updated 2024-12-17)
+- About: Established in 1996 and now in over 100 schools offering before-school, after-school and holiday programmes for primary school children. Would suit people who are looking for a change in lifestyle and who enjoy the company of children. Complete the form below to receive more detailed information from sKids
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/skids.md
+- Full-funnel REACH plan:
+  - Core: Community Reach (letterbox + Google Display + Meta) to reach local families around each centre
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 10. Rugbytots NZ (Leisure & Education)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1132-rugbytots-nz (updated 2024-12-17)
+- About: Rugbytots is the world's favourite rugby play programme for 2 - 7 year olds. Get in touch: Contact: Rugbytots NZ FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/rugbytots-nz.md
+- Full-funnel REACH plan:
+  - Core: Community Reach (letterbox + Google Display + Meta) to reach local families around each centre
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 11. HB Laser Skin Clinics (Fitness, Health & Beauty)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1600-hb-laser-skin-clinics (updated 2024-12-17)
+- About: Opportunity for state-of-the-art therapeutic laser training from leaders in the industry. Get in touch: Contact: HB Laser Skin Clinics FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/hb-laser-skin-clinics.md
+- Full-funnel REACH plan:
+  - Core: Local Booster (letterbox + Meta + Google Search) for new client bookings from each catchment
+  - Sampling: product samples or vouchers delivered to letterboxes (REACH Print & Design sampling)
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 12. Transform Clinic (Fitness, Health & Beauty)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1622-transform-clinic (updated 2024-12-17)
+- About: Transform Clinic is a well-established, successful appearance medicine, laser and beauty franchise. Get in touch: Contact: Transform Clinic FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/transform-clinic.md
+- Full-funnel REACH plan:
+  - Core: Local Booster (letterbox + Meta + Google Search) for new client bookings from each catchment
+  - Sampling: product samples or vouchers delivered to letterboxes (REACH Print & Design sampling)
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 13. Ultra-Scan NZ Ltd (Business & Commercial)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/213-ultra-scan (updated 2025-04-30)
+- About: Own territory franchise business offering cow scanning and disbudding with proven growth Get in touch: Contact: Ultra-Scan NZ Ltd FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/ultra-scan-nz-ltd.md
 - Full-funnel REACH plan:
   - Core: Professional Services package: letterbox + retargeting on professional platforms
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 
-## 15. Snap-on Tools (Auto & Marine Services)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/119-snap-on-tools (updated 2026-01-21)
-- About: A unique opportunity to own your own business, built on a sound foundation of 105+ years of experience. Snap-on franchisees are independent business people, controlling all aspects of their franchise and working flexible hours as needed to accomplish their personal goals. Complete the form below to receive more detailed information from Snap-on Tools
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/snap-on-tools.md
+## 14. Prestige Home Groomers (Business & Commercial)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1245-prestige-home-groomers (updated 2026-08-11)
+- About: PHG  specialises in cleaning new homes and premises. We are proud of the quality of service that we deliver to builders and construction companies and the also the reputation that we have established amongst clients who have trusted our service for many years. Complete the form below to receive more detailed information from Prestige Home Groomers
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/prestige-home-groomers.md
+- Full-funnel REACH plan:
+  - Core: Professional Services package: letterbox + retargeting on professional platforms
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 15. Midas New Zealand (Auto & Marine Services)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/393-midas-car-care (updated 2025-07-23)
+- About: We are looking for franchisees who are ‘drivers’ and truly love helping people. Get in touch: Contact: Midas New Zealand FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/midas-new-zealand.md
 - Full-funnel REACH plan:
   - Core: Local Booster (letterbox + Meta + Google Search) for service bookings near each workshop
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 
-## Road trip: Central
+## Road trip: North Shore
 Local franchisee walk-ins, in visit order. Drive times from Google Routes (no traffic).
-1. Snap Fitness: 22 Stoddard Road, Wesley, Auckland 1041 | 027 576 2705 | 4.4 stars, 219 reviews https://maps.google.com/?cid=15512661623437384092&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2. Flooring Design: 12 Carr Road, Three Kings, Auckland 1042 | 09 218 6392 | 4.8 stars, 59 reviews (~6 min drive) https://maps.google.com/?cid=10981543186376966962&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-3. Super Liquor: 225 Great South Road, Greenlane, Auckland 1051 | 09 520 3583 | 4.3 stars, 93 reviews (~11 min drive) https://maps.google.com/?cid=5816967505925070429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-4. Paper Plus: Auckland City Hospital Bldg 1/2 Park Road, Grafton, Auckland 1023 | 09 354 4132 | 3.7 stars, 29 reviews <- few Google reviews: easy opener (~9 min drive) https://maps.google.com/?cid=14624326124032258679&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-5. Jamaica Blue: 2 Park Road, Grafton, Auckland 1023 | 09 366 1875 | 3.1 stars, 163 reviews <- rated under 4 stars: easy opener (~5 min drive) https://maps.google.com/?cid=12739828653131423179&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-6. Landmark Homes: 9 Saint Michaels Avenue, Point Chevalier, Auckland 1022 | 09 972 1730 | 5 stars, 3 reviews <- few Google reviews: easy opener (~13 min drive) https://maps.google.com/?cid=12553619722206050267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+1. Refresh Renovations: Vandeleur Avenue, Birkdale, Auckland 0626 | 0800 741 620 | 4.8 stars, 6 reviews <- new store, opened recently: easy opener https://maps.google.com/?cid=4229274962570185175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2. Caci: 40 Hurstmere Road, Takapuna, Auckland 0622 | 09 486 2213 | 4.5 stars, 32 reviews (~15 min drive) https://maps.google.com/?cid=14201826294134075712&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+3. Crewcut: 1 Des Swann Drive, Takapuna, Auckland 0622 | 0800 800 286 | 4 stars, 62 reviews (~4 min drive) https://maps.google.com/?cid=9463572315505838252&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+4. Majestic: 252 Oteha Valley Road, Albany, Auckland 0632 | no phone | - stars, 0 reviews <- few Google reviews: easy opener (~11 min drive) https://maps.google.com/?cid=5344717046230731537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+5. Two Dollar Things Plus: 1/33 Anzac Road, Browns Bay, Auckland 0630 | no phone | 3.6 stars, 30 reviews <- rated under 4 stars: easy opener (~10 min drive) https://maps.google.com/?cid=3036098391024124256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+6. Katsubi: 11-19 Clyde Road, Browns Bay, Auckland 0630 | 09 200 0330 | 3.6 stars, 169 reviews <- rated under 4 stars: easy opener (~3 min drive) https://maps.google.com/?cid=8704575722206972767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 
 ## New and closed Auckland stores (last 30 days)
 Spotted by comparing each brand's Google listings month to month. A new store means a new owner who needs local customers fast: call or visit in the first weeks.
 - NEW: Carpet Court: 13/19 Belgium Street, Ostend, Waiheke Island 1081 | 09 372 3455 (seen 2026-11-22) https://maps.google.com/?cid=14177573577134425099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 - NEW: Latitude Homes: 10 Tamariki Road, Clevedon 2582 | 021 280 0084 (seen 2026-11-29) https://maps.google.com/?cid=8742063966764086002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+- NEW: Refresh Renovations: Vandeleur Avenue, Birkdale, Auckland 0626 | 0800 741 620 (seen 2026-12-06) https://maps.google.com/?cid=4229274962570185175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 - GONE (closed, moved or renamed; check): Crewcut: 2 Des Swann Drive, Takapuna, Auckland 0622 (seen 2026-11-15)
 - GONE (closed, moved or renamed; check): FreshChoice: 55 Nga Pona Toru Road, Flat Bush, Auckland 2019 (seen 2026-11-16)
 - GONE (closed, moved or renamed; check): Paper Plus: 3 Moana Avenue, Orewa 0931 (seen 2026-11-17)
 - GONE (closed, moved or renamed; check): PACK & SEND: 1/8 Kingdon Street, Newmarket, Auckland 1023 (seen 2026-11-23)
 - GONE (closed, moved or renamed; check): PACK & SEND: 212 Great South Road, Takanini, Auckland 2112 (seen 2026-11-23)
 - GONE (closed, moved or renamed; check): LJ's: 243 Archers Road, Wairau Valley, Auckland 0627 (seen 2026-12-02)
+- GONE (closed, moved or renamed; check): Highmark Homes: 56 Forge Road, Silverdale 0932 (seen 2026-12-06)

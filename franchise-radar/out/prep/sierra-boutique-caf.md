@@ -1,9 +1,9 @@
 # Meeting prep data: Sierra Boutique Café
-Updated 16 November 2026. Public data only; verify before sharing with the client.
+Updated 07 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/711-sierra-boutique-cafe- (updated 2026-10-14)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/711-sierra-boutique-cafe- (updated 2026-10-14)
 - Website: not found
 - About: Network of premium cafés specialising in gourmet coffee and freshly prepared food. Get in touch: Contact: Sierra Boutique Café FANZ Member: No
 - Auckland stores found on Google: 0
