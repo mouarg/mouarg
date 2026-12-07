@@ -6686,7 +6686,7 @@
   ]
  },
  "Coffix": {
-  "ts": 1793809183.8404264,
+  "ts": 1796680430.4357574,
   "outlets": [
    {
     "name": "Coffix Albert Street",
@@ -6694,7 +6694,7 @@
     "phone": "",
     "website": "http://www.coffix.co.nz/",
     "rating": 4.6,
-    "reviews": 47,
+    "reviews": 48,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=12503887991913270448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.8460993,
@@ -6707,7 +6707,7 @@
     "phone": "0210 831 9248",
     "website": "http://www.coffix.co.nz/",
     "rating": 4.7,
-    "reviews": 78,
+    "reviews": 79,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=9665097184520965939&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.857973799999996,
@@ -6733,7 +6733,7 @@
     "phone": "027 366 0887",
     "website": "http://www.coffix.co.nz/",
     "rating": 4.7,
-    "reviews": 113,
+    "reviews": 111,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=11475795712121881376&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.788515,
@@ -6761,7 +6761,7 @@
   ]
  },
  "Wash Rite": {
-  "ts": 1793896137.5731037,
+  "ts": 1796680430.8450148,
   "outlets": [
    {
     "name": "Wash Rite East Auckland",
@@ -6769,7 +6769,7 @@
     "phone": "0210 581 266",
     "website": "https://www.washrite.co.nz/franchise/east-auckland",
     "rating": 5,
-    "reviews": 129,
+    "reviews": 130,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=16850177857029514378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.86219,
@@ -6781,8 +6781,8 @@
     "address": "83 Weymouth Road, Manurewa, Auckland 2102",
     "phone": "0210 284 9821",
     "website": "http://www.washrite.co.nz/franchise/auckland-central",
-    "rating": 4.7,
-    "reviews": 25,
+    "rating": 4.8,
+    "reviews": 35,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=5031653082250455657&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -37.0270462,
@@ -6795,12 +6795,25 @@
     "phone": "021 337 777",
     "website": "https://www.washrite.co.nz/wash-rite-upper-north-shore",
     "rating": 5,
-    "reviews": 129,
+    "reviews": 138,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=10373641934633591636&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.7200588,
     "lng": 174.74976750000002,
     "area": "North Shore"
+   },
+   {
+    "name": "Wash Rite Pukekohe - Franklin",
+    "address": "152B Manukau Road, Pukekohe 2120",
+    "phone": "0274 678 626",
+    "website": "https://www.washrite.co.nz/franchise/pukekohe",
+    "rating": 4.9,
+    "reviews": 70,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=750229848848172547&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -37.2080115,
+    "lng": 174.91038709999998,
+    "area": "South"
    }
   ]
  },

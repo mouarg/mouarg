@@ -1,9 +1,9 @@
 # Meeting prep data: Select Home Services
-Updated 13 November 2026. Public data only; verify before sharing with the client.
+Updated 08 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home Services
-- Directory listing: https://franchise.co.nz/franchise-directory/593-select-home-services (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/593-select-home-services (updated 2024-12-17)
 - Website: not found
 - About: Select Home Services offers you the opportunity to be your own boss. Get in touch: Contact: Select Home Services FANZ Member: No
 - Auckland stores found on Google: 0

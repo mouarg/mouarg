@@ -1,9 +1,9 @@
 # Meeting prep data: Para Rubber
-Updated 17 November 2026. Public data only; verify before sharing with the client.
+Updated 08 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail
-- Directory listing: https://franchise.co.nz/franchise-directory/882-para-rubber (updated 2026-07-24)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/882-para-rubber (updated 2026-07-24)
 - Website: https://pararubber.co.nz/
 - About: Iconic New Zealand retailer dominating the market in sales of foam, foam mattresses, rubber, mats, and Para pools. Looking for energetic people serious about customer service and looking to build a successful business through determination. Opportunities available in South Auckland, Hawkes Bay and Dunedin. Complete the form below to receive more detailed information from Para Rubber
 - Auckland stores found on Google: 2

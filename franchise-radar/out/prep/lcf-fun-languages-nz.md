@@ -1,9 +1,9 @@
 # Meeting prep data: LCF Fun Languages NZ
-Updated 16 November 2026. Public data only; verify before sharing with the client.
+Updated 08 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Leisure & Education
-- Directory listing: https://franchise.co.nz/franchise-directory/1290-lcf-fun-languages-nz (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1290-lcf-fun-languages-nz (updated 2024-12-17)
 - Website: not found
 - About: We offer language clubs for children in childcare centres and schools. Get in touch: Contact: LCF Fun Languages NZ FANZ Member: No
 - Auckland stores found on Google: 0

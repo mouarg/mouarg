@@ -1,9 +1,9 @@
 # Meeting prep data: Fowler Homes
-Updated 13 November 2026. Public data only; verify before sharing with the client.
+Updated 08 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/1745-fowler-homes (updated 2026-04-28)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1745-fowler-homes (updated 2026-04-28)
 - Website: https://fowlerhomes.co.nz/
 - About: Fowler Homes is a proud Kiwi company; we have been building homes across New Zealand since 1984. We are expanding our network across New Zealand and actively seeking new business partners to continue the Fowler Homes legacy. Complete the form below to receive more detailed information from Fowler Homes
 - Auckland stores found on Google: 1
