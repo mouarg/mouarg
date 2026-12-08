@@ -1,9 +1,9 @@
 # Meeting prep data: Novus
-Updated 17 November 2026. Public data only; verify before sharing with the client.
+Updated 09 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Auto & Marine Services
-- Directory listing: https://franchise.co.nz/franchise-directory/1204-novus (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1204-novus (updated 2024-12-17)
 - Website: not found
 - About: Auto glass opportunity offers a proven business model with a nationally recognised brand. Get in touch: Contact: Novus FANZ Member: No
 - Auckland stores found on Google: 0

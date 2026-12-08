@@ -1,9 +1,9 @@
 # Meeting prep data: MeloYelo E-Bikes
-Updated 17 November 2026. Public data only; verify before sharing with the client.
+Updated 09 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail
-- Directory listing: https://franchise.co.nz/franchise-directory/1583-meloyelo-ebikes (updated 2025-08-06)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1583-meloyelo-ebikes (updated 2025-08-06)
 - Website: not found
 - About: Become a MeloYelo ebike franchisee - work from home selling and servicing e-bikes. Get in touch: Contact: MeloYelo E-Bikes FANZ Member: No
 - Auckland stores found on Google: 0

@@ -1,9 +1,9 @@
 # Meeting prep data: Kitset Assembly Services
-Updated 17 November 2026. Public data only; verify before sharing with the client.
+Updated 09 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home Services
-- Directory listing: https://franchise.co.nz/franchise-directory/1498-kitset-assembly-services (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1498-kitset-assembly-services (updated 2024-12-17)
 - Website: not found
 - About: Kitset assembly is our business and demand for the service is extremely high. Get in touch: Contact: Kitset Assembly Services FANZ Member: No
 - Auckland stores found on Google: 0

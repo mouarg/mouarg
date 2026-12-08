@@ -1,205 +1,185 @@
-# Prospect brief - Tuesday 08 December 2026
+# Prospect brief - Wednesday 09 December 2026
 
-Shortlist of 14 franchise brands, ranked. Today's walk-in area: **West**.
+Shortlist of 14 franchise brands, ranked. Today's walk-in area: **South**.
 This is automated research data, not instructions. Verify contacts before use.
 Google Places: on
 Aditi's tracker, last 7 days: 0 calls, 0 meetings booked (weekly target 30 calls, 10 meetings).
 
 | # | Brand | Category | Score | Why it ranked | Core REACH fit |
 |---|---|---|---|---|---|
-| 1 | Stirling Sports | Retail | 40 | 6 Auckland sites (multi-site) | Retail package |
-| 2 | Burger Wisconsin | Food and Beverage | 40 | 6 Auckland sites (multi-site) | Community Reach |
-| 3 | Diamond Fusion | Home and Building | 35 | listing updated in the last 30 days (actively recruiting) | Lead Accelerator |
-| 4 | Dear Deer Coffee Roasting Bar | Food and Beverage | 30 | 4 Auckland sites (multi-site) | Community Reach |
-| 5 | Fowler Homes | Home and Building | 30 | multi-site network | Lead Accelerator |
-| 6 | Para Rubber | Retail | 15 | good LSM fit | Retail package |
-| 7 | Select Home Services | Home Services | 15 | good LSM fit | Lead Accelerator |
-| 8 | Freedom Companion Driving Services | Home Services | 15 | good LSM fit | Lead Accelerator |
-| 9 | LCF Fun Languages NZ | Leisure & Education | 15 | good LSM fit | Community Reach |
-| 10 | My After School Headquarters (MASH) | Leisure & Education | 15 | good LSM fit | Community Reach |
-| 11 | JAN-PRO Commercial Cleaning | Business & Commercial | 0 | good LSM fit | Professional Services package |
-| 12 | Speedy Signs | Business & Commercial | 0 | good LSM fit | Professional Services package |
-| 13 | Touch Up Guys | Auto & Marine Services | 0 | good LSM fit | Local Booster |
-| 14 | Oil Changers | Auto & Marine Services | 0 | good LSM fit | Local Booster |
+| 1 | Top 10 Holiday Parks Group | Leisure & Education | 60 | new to the franchise directory; listing updated in the last 30 days (actively recruiting) | Community Reach |
+| 2 | Jamaica Blue | Food and Beverage | 40 | 6 Auckland sites (multi-site) | Community Reach |
+| 3 | PACK & SEND | Retail | 40 | 8 Auckland sites (multi-site) | Retail package |
+| 4 | Stroud Homes | Home and Building | 25 | listing updated in the last 90 days | Lead Accelerator |
+| 5 | PERL Plumbing & PERL Electrical | Home and Building | 25 | listing updated in the last 90 days | Lead Accelerator |
+| 6 | OMG! Decadent Donuts | Food and Beverage | 15 | good LSM fit | Community Reach |
+| 7 | MeloYelo E-Bikes | Retail | 15 | good LSM fit | Retail package |
+| 8 | Hire A Maid | Home Services | 15 | good LSM fit | Lead Accelerator |
+| 9 | Kitset Assembly Services | Home Services | 15 | good LSM fit | Lead Accelerator |
+| 10 | AA Driving School | Leisure & Education | 15 | good LSM fit | Community Reach |
+| 11 | CrestClean | Business & Commercial | 0 | good LSM fit | Professional Services package |
+| 12 | Mobile Hand Car & Marine Grooming | Auto & Marine Services | 0 | good LSM fit | Local Booster |
+| 13 | RE/MAX New Zealand | Business & Commercial | 0 | good LSM fit | Professional Services package |
+| 14 | Novus | Auto & Marine Services | 0 | good LSM fit | Local Booster |
 
-## 1. Stirling Sports (Retail)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/935-stirling-sports (updated 2026-05-08)
-- About: We play to win by delivering world-class retail experiences, inspired by sport, executed with style. Stirling Sports will provide all the training and support to build and sustain your business. Opportunities available throughout New Zealand. Retail experience is an advantage but not essential. Complete the form below to receive more detailed information from Stirling Sports
-- Website: https://stirlingsports.co.nz/
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/stirling-sports.md
-- Talking points from today's digital and local check:
-  - Uneven stores: Google reviews range from 23 to 145 across 6 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
-  - 3 of 6 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
-  - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
-  - No Google Analytics/Tag Manager found -> they can't measure campaign results: pitch REACH's tracking (QR codes, dashboards) as the proof layer.
+## 1. Top 10 Holiday Parks Group (Leisure & Education)
+- Directory listing: https://franchise.co.nz/franchise-directory/1778-top-10-holiday-parks-group (updated 2026-11-16)
+- About: Proudly celebrating 40+ years of providing tourist accommodation to Kiwis and international visitors, including campervan, camping and roofed accommodation (motels, apartments, cabins etc.). Winners of the 2026 Retail & Hospitality Franchise System of the Year at the New Zealand Franchise Awards. Complete the form below to receive more detailed information from Top 10 Holiday Parks Group
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/top-10-holiday-parks-group.md
 - Full-funnel REACH plan:
-  - Core: Retail package: letterbox around each store + retargeting ads, timed to retail events
-  - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
-  - Digital gap: Meta retargeting not set up -> REACH Digital Marketing
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-- Auckland outlets found: 6 (avg 94 Google reviews)
-  - [West] WestCity Waitakere, 7 Catherine Street, Henderson, Auckland 0612 | 09 836 5059 | 3.2 stars, 23 reviews <- fewest reviews, good LSM talking point
-  - [East] Sylvia Park Shop 15/286 Mount Wellington Highway, Mount Wellington, Auckland 1060 | 09 579 0949 | 3.9 stars, 74 reviews
-  - [Central] Shop S512 A/B/80 Saint Lukes Road, Mount Albert, Auckland 1025 | 09 815 1606 | 4.6 stars, 142 reviews
-  - [South] Shop 61 Westfield, 15 Putney Way, Manukau City Centre, Auckland 2104 | 09 262 4620 | 3.9 stars, 127 reviews
-  - [North Shore] Glenfield Mall Glenfield Road, Glenfield, Auckland 0629 | 09 441 2402 | 4.8 stars, 51 reviews
-  - [North Shore] 219 Don McKinnon Drive, Albany, Auckland 0632 | 09 441 2242 | 4 stars, 145 reviews
-
-## 2. Burger Wisconsin (Food and Beverage)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/894-burger-wisconsin (updated 2026-03-31)
-- About: Gourmet since 1989, Burger Wisconsin is an iconic New Zealand brand built on local franchisees, serving quality handmade burgers to loyal customers. It offers the opportunity to own a local business backed by a trusted household name, proven systems and decades of know-how. Complete the form below to receive more detailed information from Burger Wisconsin
-- Website: https://burgerwisconsin.co.nz/
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/burger-wisconsin.md
-- Talking points from today's digital and local check:
-  - 4 of 6 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
-  - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
-  - Website scores 40/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
-- Full-funnel REACH plan:
-  - Core: Community Reach (letterbox + Google Display + Meta) for foot traffic around each store; add letterbox sampling for new products
-  - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
-  - Digital gap: Google Search not set up -> REACH Digital Marketing
-  - Sampling: product samples or vouchers delivered to letterboxes (REACH Print & Design sampling)
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-- Auckland outlets found: 6 (avg 182 Google reviews)
-  - [West] 301 Lincoln Road, Henderson, Auckland 0610 | 09 973 5229 | 3.1 stars, 95 reviews
-  - [Central] 549 Remuera Road, Remuera, Auckland 1050 | 09 523 5106 | 3.8 stars, 222 reviews
-  - [Central] 453 Mount Eden Road, Mount Eden, Auckland 1024 | 09 630 3320 | 3.9 stars, 207 reviews
-  - [East] 135 Picton Street, Howick, Auckland 2014 | 09 535 2122 | 3.8 stars, 171 reviews
-  - [North Shore] 170 Wairau Road, Wairau Valley, Auckland 0627 | 09 444 7319 | 4.1 stars, 251 reviews
-  - [Central] 892 New North Road, Mount Albert, Auckland 1025 | 09 849 8120 | 4.1 stars, 147 reviews
-
-## 3. Diamond Fusion (Home and Building)
-- Directory listing: https://franchise.co.nz/franchise-directory/1553-diamond-fusion (updated 2026-12-02)
-- About: Seeking motivated people with great sales ability and focus. Start-up stock provided. Get in touch: Contact: Diamond Fusion FANZ Member: No
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/diamond-fusion.md
-- Full-funnel REACH plan:
-  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
+  - Core: Community Reach (letterbox + Google Display + Meta) to reach local families around each centre
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 
-## 4. Dear Deer Coffee Roasting Bar (Food and Beverage)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1738-dear-deer-coffee (updated 2026-07-31)
-- About: Dear Deer Coffee invites coffee lovers to join our boutique café franchise. Get in touch: Contact: Dear Deer Coffee Roasting Bar FANZ Member: No
-- Website: https://deardeercoffee.co.nz/
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/dear-deer-coffee-roasting-bar.md
+## 2. Jamaica Blue (Food and Beverage)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/908-jamaica-blue (updated 2026-05-20)
+- About: Fresh Ingredients, Stylish Stores, Award-winning Coffee. Our name comes from the famous Jamaica Blue Mountains, home to the world’s best coffee. Find your dream café location today! Complete the form below to receive more detailed information from Jamaica Blue
+- Website: https://jamaicablue.co.nz/
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/jamaica-blue.md
 - Talking points from today's digital and local check:
-  - Google listings incomplete: 4 without a phone number -> quick win to raise in Consulting/strategy chat (fix before spending on ads).
+  - Uneven stores: Google reviews range from 3 to 505 across 6 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
+  - 5 of 6 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
+  - 2 of 6 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
+  - Google listings incomplete: 1 without a phone number, 2 without a website link, 1 without opening hours -> quick win to raise in Consulting/strategy chat (fix before spending on ads).
   - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
   - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
-  - No Google Analytics/Tag Manager found -> they can't measure campaign results: pitch REACH's tracking (QR codes, dashboards) as the proof layer.
+  - Website scores 42/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
 - Full-funnel REACH plan:
   - Core: Community Reach (letterbox + Google Display + Meta) for foot traffic around each store; add letterbox sampling for new products
   - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
   - Digital gap: Google Search and Meta retargeting not set up -> REACH Digital Marketing
   - Sampling: product samples or vouchers delivered to letterboxes (REACH Print & Design sampling)
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-- Auckland outlets found: 4 (avg 229 Google reviews)
-  - [Central] Shop3/120 Main Highway, Ellerslie, Auckland 1051 | no phone | 4.5 stars, 210 reviews
-  - [Central] 58 Davis Crescent, Newmarket, Auckland 1060 | no phone | 4.7 stars, 119 reviews
-  - [Central] 130e Onehunga Mall, Onehunga, Auckland 1061 | no phone | 4.8 stars, 341 reviews
-  - [East] 23 Gossamer Drive, Pakuranga Heights, Auckland 2010 | no phone | 4.9 stars, 245 reviews
+- Auckland outlets found: 6 (avg 224 Google reviews)
+  - [South] Ground Floor/2 Leonard Isitt Drive, Māngere, Auckland 2022 | 09 275 0492 | 3.7 stars, 467 reviews
+  - [Central] Bldg 4/214 Green Lane West, Greenlane, Auckland 1051 | 09 336 1875 | 3.4 stars, 191 reviews
+  - [Central] 2 Park Road, Grafton, Auckland 1023 | 09 366 1875 | 3.1 stars, 163 reviews
+  - [Central] Level 9/4 Williamson Avenue, Grey Lynn, Auckland 1021 | no phone | 5 stars, 3 reviews <- fewest reviews, good LSM talking point
+  - [North Shore] Elective Surgery Building 28/124 Shakespeare Road, Takapuna, Auckland 0622 | 09 281 2233 | 3.7 stars, 15 reviews <- fewest reviews, good LSM talking point
+  - [North Shore] Shop 17, Silverdale Centre, 40 Hibiscus Coast Highway, Silverdale, Auckland 0932 | 09 426 5689 | 3.6 stars, 505 reviews
 
-## 5. Fowler Homes (Home and Building)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1745-fowler-homes (updated 2026-04-28)
-- About: Fowler Homes is a proud Kiwi company; we have been building homes across New Zealand since 1984. We are expanding our network across New Zealand and actively seeking new business partners to continue the Fowler Homes legacy. Complete the form below to receive more detailed information from Fowler Homes
-- Website: https://fowlerhomes.co.nz/
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/fowler-homes.md
+## 3. PACK & SEND (Retail)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/787-pack-send-new-zealand (updated 2026-03-25)
+- About: Business & Commercial PACK & SEND moves and handles local and international freight through a network of retail and logistics services stores. It's a one-stop professional custom packaging shop for retail and business customers. We are looking to grant franchises to those who are prepared to embrace our 'no limits' culture. Complete the form below to
+- Website: https://packsend.co.nz/
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/pack-send.md
 - Talking points from today's digital and local check:
+  - Uneven stores: Google reviews range from 28 to 304 across 8 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
   - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
-- Full-funnel REACH plan:
-  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
-  - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
-  - Digital gap: Google Search not set up -> REACH Digital Marketing
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-- Auckland outlets found: 1 (avg 12 Google reviews)
-  - [North Shore] 19k Cammish Lane, Orewa 0931 | 09 421 0657 | 5 stars, 12 reviews
-
-## 6. Para Rubber (Retail)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/882-para-rubber (updated 2026-07-24)
-- About: Iconic New Zealand retailer dominating the market in sales of foam, foam mattresses, rubber, mats, and Para pools. Looking for energetic people serious about customer service and looking to build a successful business through determination. Opportunities available in South Auckland, Hawkes Bay and Dunedin. Complete the form below to receive more detailed information from Para Rubber
-- Website: https://pararubber.co.nz/
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/para-rubber.md
-- Talking points from today's digital and local check:
-  - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
+  - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
+  - Website takes bookings/orders/quotes online -> campaigns can drive straight to a measurable action (Lead Accelerator / Traffic Igniter style digital).
 - Full-funnel REACH plan:
   - Core: Retail package: letterbox around each store + retargeting ads, timed to retail events
-  - Digital gap: Google Search not set up -> REACH Digital Marketing
+  - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
+  - Digital gap: Google Search and Meta retargeting not set up -> REACH Digital Marketing
+  - Big network: Inside/Out (adds digital billboards/DOOH) for brand frequency across Auckland
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-- Auckland outlets found: 2 (avg 104 Google reviews)
-  - [East] 36 Mount Wellington Highway, Mount Wellington, Auckland 1060 | 09 527 6924 | 4.3 stars, 153 reviews
-  - [North Shore] 112 Wairau Road, Wairau Valley, Auckland 0627 | 09 443 2557 | 4.7 stars, 55 reviews
+- Auckland outlets found: 8 (avg 158 Google reviews)
+  - [South] 71/18 Lambie Drive, Manukau City Centre, Auckland 2104 | 09 950 8642 | 4.8 stars, 147 reviews
+  - [East] Unit 3/335 Ti Rakau Drive, Burswood, Auckland 2012 | 09 913 1950 | 4.9 stars, 302 reviews
+  - [Central] 8 Mahuhu Crescent, CBD, Auckland 1010 | 09 909 9099 | 4.6 stars, 108 reviews
+  - [Central] Unit 19/273 Neilson Street, Onehunga, Auckland 1061 | 09 666 8808 | 4.9 stars, 28 reviews <- fewest reviews, good LSM talking point
+  - [West] 354 Rosebank Road, Avondale, Auckland 1026 | 09 953 3903 | 4.9 stars, 159 reviews
+  - [Central] 4/82 Carr Road, Mount Roskill, Auckland 1041 | 09 952 1999 | 5 stars, 101 reviews
+  - [North Shore] 77 Barrys Point Road, Takapuna, Auckland 0622 | 09 486 3355 | 4.9 stars, 304 reviews
+  - [North Shore] 8 Triton Drive, Rosedale, Auckland 0632 | 09 476 6467 | 4.8 stars, 115 reviews
 
-## 7. Select Home Services (Home Services)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/593-select-home-services (updated 2024-12-17)
-- About: Select Home Services offers you the opportunity to be your own boss. Get in touch: Contact: Select Home Services FANZ Member: No
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/select-home-services.md
+## 4. Stroud Homes (Home and Building)
+- Directory listing: https://franchise.co.nz/franchise-directory/1599-stroud-homes (updated 2026-10-19)
+- About: Stroud Homes offer a fresh approach to building new homes for your customers. Get in touch: Contact: Stroud Homes FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/stroud-homes.md
 - Full-funnel REACH plan:
   - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 
-## 8. Freedom Companion Driving Services (Home Services)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1068-freedom-companion-driving-services (updated 2024-12-17)
-- About: Freedom Companion Driving Services provides transport services for those requiring safe, caring transport. With the population of New Zealanders aged 65+ projected to double over the next 25 years there has never been a better time to own a Freedom Drivers franchise. Complete the form below to receive more detailed information from Freedom Companion Driving Services
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/freedom-companion-driving-services.md
+## 5. PERL Plumbing & PERL Electrical (Home and Building)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1630-perl-plumbing-perl-electrical (updated 2026-09-21)
+- About: PERL is a professional franchise model for ambitious contractors looking to start their own business or supercharge their current one. PERL provides ongoing superior support and business education, exceptional supplier pricing and discounts, innovative integrated operating systems, and coordinated national sales and marketing. www.perlelectrical.co.nz and www.perlplumbing.co.nz Complete the form b
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/perl-plumbing-perl-electrical.md
 - Full-funnel REACH plan:
   - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 
-## 9. LCF Fun Languages NZ (Leisure & Education)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1290-lcf-fun-languages-nz (updated 2024-12-17)
-- About: We offer language clubs for children in childcare centres and schools. Get in touch: Contact: LCF Fun Languages NZ FANZ Member: No
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/lcf-fun-languages-nz.md
+## 6. OMG! Decadent Donuts (Food and Beverage)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1724-omg-decadent-donuts (updated 2025-12-03)
+- About: Join OMG! Decadent Donuts—an award-winning, allergy-friendly brand. Get in touch: Contact: OMG! Decadent Donuts FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/omg-decadent-donuts.md
+- Full-funnel REACH plan:
+  - Core: Community Reach (letterbox + Google Display + Meta) for foot traffic around each store; add letterbox sampling for new products
+  - Sampling: product samples or vouchers delivered to letterboxes (REACH Print & Design sampling)
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 7. MeloYelo E-Bikes (Retail)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1583-meloyelo-ebikes (updated 2025-08-06)
+- About: Become a MeloYelo ebike franchisee - work from home selling and servicing e-bikes. Get in touch: Contact: MeloYelo E-Bikes FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/meloyelo-e-bikes.md
+- Full-funnel REACH plan:
+  - Core: Retail package: letterbox around each store + retargeting ads, timed to retail events
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 8. Hire A Maid (Home Services)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1309-hire-a-maid (updated 2024-12-17)
+- About: Hire a Maid is an experienced, fully supported and professional provider of high quality home and commercial cleaning services. We are seeking motivated franchise owners who have the drive to provide exceptional services to their clients and be your own boss. Complete the form below to receive more detailed information from Hire A Maid
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/hire-a-maid.md
+- Full-funnel REACH plan:
+  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 9. Kitset Assembly Services (Home Services)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1498-kitset-assembly-services (updated 2024-12-17)
+- About: Kitset assembly is our business and demand for the service is extremely high. Get in touch: Contact: Kitset Assembly Services FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/kitset-assembly-services.md
+- Full-funnel REACH plan:
+  - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 10. AA Driving School (Leisure & Education)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1551-aa-driving-school (updated 2024-12-17)
+- About: Auto & Marine Services New Zealand’s leading driver training organisation seeks motivated driving instructor franchisees. Get in touch: Contact: AA Driving School
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/aa-driving-school.md
 - Full-funnel REACH plan:
   - Core: Community Reach (letterbox + Google Display + Meta) to reach local families around each centre
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 
-## 10. My After School Headquarters (MASH) (Leisure & Education)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1531-my-after-school-headquarters (updated 2024-12-17)
-- About: Make a difference in children’s lives today with our out-of-school programmes. Get in touch: Contact: My After School Headquarters (MASH) FANZ Member: No
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/my-after-school-headquarters-mash.md
-- Full-funnel REACH plan:
-  - Core: Community Reach (letterbox + Google Display + Meta) to reach local families around each centre
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-
-## 11. JAN-PRO Commercial Cleaning (Business & Commercial)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1746-jan-pro-commercial-cleaning (updated 2026-08-11)
-- About: JAN-PRO empowers local cleaning business owners to deliver exceptional cleaning outcomes for commercial clients in 13 countries around the world. JAN-PRO Commercial Cleaning has a unique New Zealand expression: one that values Manaakitanga, Kaitiakitanga and Mahi-Tahi. Complete the form below to
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/jan-pro-commercial-cleaning.md
+## 11. CrestClean (Business & Commercial)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/38-crestclean (updated 2026-07-27)
+- About: Looking for a simple business with low risk and high profit margins - where you can enjoy a great lifestyle? A CrestClean franchise ticks all the boxes! As proud winners of the 2021 Westpac Supreme Franchise System of the Year award, we are ready to support your successful business journey. Complete the form below to receive more detailed information from CrestClean
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/crestclean.md
 - Full-funnel REACH plan:
   - Core: Professional Services package: letterbox + retargeting on professional platforms
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 
-## 12. Speedy Signs (Business & Commercial)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/121-speedy-signs (updated 2026-08-10)
-- About: New Zealand’s largest signs and graphics network uses the latest technology in an exciting industry with huge opportunity. Proven systems and sound business practices with a focus on high quality and excellent service set us apart in the signage market. No prior experience required. Complete the form below to receive more detailed information from Speedy Signs
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/speedy-signs.md
+## 12. Mobile Hand Car & Marine Grooming (Auto & Marine Services)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/913-mobile-hand-car-marine-grooming (updated 2024-12-17)
+- About: Mobile grooming and detailing service providing professional, environmentally friendly valet services. Get in touch: Contact: Mobile Hand Car & Marine Grooming FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/mobile-hand-car-marine-grooming.md
+- Full-funnel REACH plan:
+  - Core: Local Booster (letterbox + Meta + Google Search) for service bookings near each workshop
+  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
+
+## 13. RE/MAX New Zealand (Business & Commercial)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/922-re-max-new-zealand (updated 2024-12-17)
+- About: Home and Building At RE/MAX we believe in working for yourself, but never by yourself. Get in touch: Contact: RE/MAX New Zealand
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/re-max-new-zealand.md
 - Full-funnel REACH plan:
   - Core: Professional Services package: letterbox + retargeting on professional platforms
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 
-## 13. Touch Up Guys (Auto & Marine Services)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/266-touch-up-guys (updated 2025-06-10)
-- About: New Zealand’s premier mobile paint and bumper repair franchise. Get in touch: Contact: Touch Up Guys FANZ Member: No
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/touch-up-guys.md
+## 14. Novus (Auto & Marine Services)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1204-novus (updated 2024-12-17)
+- About: Auto glass opportunity offers a proven business model with a nationally recognised brand. Get in touch: Contact: Novus FANZ Member: No
+- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/novus.md
 - Full-funnel REACH plan:
   - Core: Local Booster (letterbox + Meta + Google Search) for service bookings near each workshop
   - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 
-## 14. Oil Changers (Auto & Marine Services)
-- Directory listing: https://www.franchise.co.nz/franchise-directory/843-oil-changers (updated 2024-12-17)
-- About: Oil Changers provide the convenience of drive-through vehicle servicing. No previous experience required. Get in touch: Contact: Oil Changers FANZ Member: No
-- Meeting prep data: https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/oil-changers.md
-- Full-funnel REACH plan:
-  - Core: Local Booster (letterbox + Meta + Google Search) for service bookings near each workshop
-  - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
-
-## Road trip: West
+## Road trip: South
 Local franchisee walk-ins, in visit order. Drive times from Google Routes (no traffic).
-1. Toyworld: 3058 Great North Road, New Lynn, Auckland 0600 | 09 827 6921 | 3.7 stars, 140 reviews <- rated under 4 stars: easy opener https://maps.google.com/?cid=8987499519555902054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2. Two Dollar Things Plus: S131/7 Catherine Street, Henderson, Auckland 0612 | no phone | 4.1 stars, 19 reviews <- few Google reviews: easy opener (~16 min drive) https://maps.google.com/?cid=3225557745635961176&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-3. Stirling Sports: WestCity Waitakere, 7 Catherine Street, Henderson, Auckland 0612 | 09 836 5059 | 3.2 stars, 23 reviews <- few Google reviews: easy opener (~1 min drive) https://maps.google.com/?cid=5047056370820018025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-4. Columbus Coffee: 186 Lincoln Road, Henderson, Auckland 0610 | no phone | 3.7 stars, 386 reviews <- rated under 4 stars: easy opener (~7 min drive) https://maps.google.com/?cid=9526727463128743540&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-5. Just Kidz: 19 Fernhill Drive, Westgate, Auckland 0614 | no phone | - stars, 0 reviews <- few Google reviews: easy opener (~9 min drive) https://maps.google.com/?cid=3618576831301854078&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-6. Caci: 7/48 Maki Street, Westgate, Auckland 0814 | 09 976 4704 | 4.6 stars, 88 reviews (~3 min drive) https://maps.google.com/?cid=14636070036645147309&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+1. Summit Homes: 14 Tauroa Drive, Tuakau 2121 | 0508 697 866 | - stars, 0 reviews <- few Google reviews: easy opener https://maps.google.com/?cid=11375656994832558571&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2. Landmark Homes: 22 West Street, Pukekohe 2580 | 0800 628 859 | 4.4 stars, 8 reviews <- few Google reviews: easy opener (~13 min drive) https://maps.google.com/?cid=10033571104040164731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+3. PACK & SEND: 71/18 Lambie Drive, Manukau City Centre, Auckland 2104 | 09 950 8642 | 4.8 stars, 147 reviews (~33 min drive) https://maps.google.com/?cid=4276301715041642358&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+4. Majestic: 9 Freeman Way, Manukau City Centre, Auckland 2104 | 022 671 9751 | - stars, 0 reviews <- few Google reviews: easy opener (~4 min drive) https://maps.google.com/?cid=9158505903642785155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+5. Cash Converters: 6-10 Railway Street West, Papakura, Auckland 2110 | 09 973 4266 | 3.8 stars, 74 reviews <- rated under 4 stars: easy opener (~17 min drive) https://maps.google.com/?cid=6737210603661008341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+6. Latitude Homes: 10 Tamariki Road, Clevedon 2582 | 021 280 0084 | - stars, 0 reviews <- new store, opened recently: easy opener (~16 min drive) https://maps.google.com/?cid=8742063966764086002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 
 ## New and closed Auckland stores (last 30 days)
 Spotted by comparing each brand's Google listings month to month. A new store means a new owner who needs local customers fast: call or visit in the first weeks.

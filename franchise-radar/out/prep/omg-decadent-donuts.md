@@ -1,9 +1,9 @@
 # Meeting prep data: OMG! Decadent Donuts
-Updated 06 November 2026. Public data only; verify before sharing with the client.
+Updated 09 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/1724-omg-decadent-donuts (updated 2025-12-03)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1724-omg-decadent-donuts (updated 2025-12-03)
 - Website: not found
 - About: Join OMG! Decadent Donuts—an award-winning, allergy-friendly brand. Get in touch: Contact: OMG! Decadent Donuts FANZ Member: No
 - Auckland stores found on Google: 0
