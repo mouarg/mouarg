@@ -1,9 +1,9 @@
 # Meeting prep data: Moving On
-Updated 17 November 2026. Public data only; verify before sharing with the client.
+Updated 10 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home Services
-- Directory listing: https://franchise.co.nz/franchise-directory/1685-moving-on (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1685-moving-on (updated 2024-12-17)
 - Website: not found
 - About: Moving On is a complete relocation service specialising in assisting those downsizing or moving to a more supported living environment. The preferred supplier of several retirement providers. We pack, relocate and unpack. We care and put the heart and soul into moving challenges. Complete the form below to receive more detailed information from Moving On
 - Auckland stores found on Google: 0

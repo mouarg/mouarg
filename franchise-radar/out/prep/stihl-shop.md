@@ -1,9 +1,9 @@
 # Meeting prep data: STIHL SHOP
-Updated 19 November 2026. Public data only; verify before sharing with the client.
+Updated 10 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail
-- Directory listing: https://franchise.co.nz/franchise-directory/1102-stihl-shop (updated 2025-02-20)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1102-stihl-shop (updated 2025-02-20)
 - Website: not found
 - About: A network of independent, locally owned specialist outdoor power equipment retailers. Get in touch: Contact: STIHL SHOP FANZ Member: No
 - Auckland stores found on Google: 0

@@ -1,9 +1,9 @@
 # Meeting prep data: EduExperts
-Updated 17 November 2026. Public data only; verify before sharing with the client.
+Updated 10 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Leisure & Education
-- Directory listing: https://franchise.co.nz/franchise-directory/1556-eduexperts (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1556-eduexperts (updated 2024-12-17)
 - Website: not found
 - About: After school tutoring programmes for primary, intermediate and high school children. Get in touch: Contact: EduExperts FANZ Member: No
 - Auckland stores found on Google: 0
