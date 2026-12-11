@@ -1,5 +1,5 @@
 # Meeting prep data: Anchor Franchise
-Updated 20 November 2026. Public data only; verify before sharing with the client.
+Updated 11 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage

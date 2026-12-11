@@ -3627,7 +3627,7 @@
   "outlets": []
  },
  "Exceed": {
-  "ts": 1792692131.2466035,
+  "ts": 1796952863.3421214,
   "outlets": [
    {
     "name": "Exceed Online",
@@ -3636,6 +3636,7 @@
     "website": "",
     "rating": 3,
     "reviews": 4,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=10049106877927108106&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.7847311,
     "lng": 174.7544302,
@@ -4878,7 +4879,7 @@
   ]
  },
  "Room2Rent": {
-  "ts": 1793300380.7551017,
+  "ts": 1796952863.5967033,
   "outlets": [
    {
     "name": "Room2Rent - Portable Cabins for Rent West Auckland",
@@ -4887,6 +4888,7 @@
     "website": "https://room2rent.net.nz/auckland-west/",
     "rating": 4.9,
     "reviews": 19,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=10380130228655144531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.8054606,
     "lng": 174.59676299999998,
@@ -4895,7 +4897,7 @@
   ]
  },
  "Storage2Rent": {
-  "ts": 1793300381.2293599,
+  "ts": 1796952863.926167,
   "outlets": []
  },
  "PinkFit": {

@@ -1,9 +1,9 @@
 # Meeting prep data: Dream Doors
-Updated 20 November 2026. Public data only; verify before sharing with the client.
+Updated 11 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/816-dream-doors (updated 2026-11-19)
+- Directory listing: https://franchise.co.nz/franchise-directory/816-dream-doors (updated 2026-12-09)
 - Website: https://dreamdoors.co.nz/
 - About: Sales of made-to-measure kitchen refacing parts and new kitchens for retail and trade customers. Seeking hard-working, sales-driven, computer literate go-getters who are willing to follow a dynamic international business model proven on three continents. Complete the form below to receive more detailed information from Dream Doors
 - Auckland stores found on Google: 1
