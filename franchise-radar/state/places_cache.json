@@ -4421,15 +4421,16 @@
   ]
  },
  "Cobb & Co.": {
-  "ts": 1793126676.005443,
+  "ts": 1797205686.6037822,
   "outlets": [
    {
     "name": "COBB AND CO COACHES",
     "address": "1/36 Galway Street, Onehunga, Auckland 1061",
-    "phone": "027 816 8392",
-    "website": "https://www.cobbandco.com/",
+    "phone": "0406 942 335",
+    "website": "https://cobbandco.com/",
     "rating": 4,
     "reviews": 1,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=15037603105812690349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.9260611,
     "lng": 174.7874821,
@@ -4438,7 +4439,7 @@
   ]
  },
  "BurgerFuel": {
-  "ts": 1793213705.0626678,
+  "ts": 1797205686.8878648,
   "outlets": [
    {
     "name": "BurgerFuel Mt Roskill",
@@ -4446,34 +4447,11 @@
     "phone": "09 620 0005",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.2,
-    "reviews": 1187,
+    "reviews": 1204,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=13482259245781143445&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.9071641,
     "lng": 174.7332652,
-    "area": "Central"
-   },
-   {
-    "name": "BurgerFuel Mt Eden",
-    "address": "128 Valley Road, Mount Eden, Auckland 1024",
-    "phone": "09 630 0290",
-    "website": "https://www.burgerfuel.co.nz/nz",
-    "rating": 4.4,
-    "reviews": 1117,
-    "maps": "https://maps.google.com/?cid=7129972698290582016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.876183999999995,
-    "lng": 174.751362,
-    "area": "Central"
-   },
-   {
-    "name": "BurgerFuel Ponsonby",
-    "address": "114 Ponsonby Road, Grey Lynn, Auckland 1011",
-    "phone": "09 378 6466",
-    "website": "https://www.burgerfuel.co.nz/nz",
-    "rating": 4.2,
-    "reviews": 902,
-    "maps": "https://maps.google.com/?cid=12843149899363701185&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.85723000000001,
-    "lng": 174.747853,
     "area": "Central"
    },
    {
@@ -4482,34 +4460,37 @@
     "phone": "09 525 7752",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.5,
-    "reviews": 1363,
+    "reviews": 1370,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=15268333421782031214&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.896985,
     "lng": 174.80836499999998,
     "area": "Central"
    },
    {
-    "name": "BurgerFuel Pakuranga",
-    "address": "Unit 6/102 Pakuranga Road, Pakuranga, Auckland 2010",
-    "phone": "09 577 1171",
+    "name": "BurgerFuel Ponsonby",
+    "address": "114 Ponsonby Road, Grey Lynn, Auckland 1011",
+    "phone": "09 378 6466",
     "website": "https://www.burgerfuel.co.nz/nz",
-    "rating": 4.6,
-    "reviews": 1047,
-    "maps": "https://maps.google.com/?cid=15948951390086932581&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.9108237,
-    "lng": 174.8715457,
-    "area": "East"
+    "rating": 4.2,
+    "reviews": 905,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=12843149899363701185&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.85723000000001,
+    "lng": 174.747853,
+    "area": "Central"
    },
    {
-    "name": "BurgerFuel Mt Wellington",
-    "address": "295 Penrose Road, Mount Wellington, Auckland 1060",
-    "phone": "09 527 7999",
+    "name": "BurgerFuel Mt Eden",
+    "address": "128 Valley Road, Mount Eden, Auckland 1024",
+    "phone": "09 630 0290",
     "website": "https://www.burgerfuel.co.nz/nz",
-    "rating": 4.5,
-    "reviews": 1488,
-    "maps": "https://maps.google.com/?cid=15386341102551798052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.908778,
-    "lng": 174.838181,
+    "rating": 4.4,
+    "reviews": 1122,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=7129972698290582016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.876183999999995,
+    "lng": 174.751362,
     "area": "Central"
    },
    {
@@ -4518,10 +4499,37 @@
     "phone": "09 272 2499",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.3,
-    "reviews": 1272,
+    "reviews": 1273,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=16925795153163760001&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.929449999999996,
     "lng": 174.909874,
+    "area": "East"
+   },
+   {
+    "name": "BurgerFuel Manukau",
+    "address": "652 Great South Road, Manukau City Centre, Auckland 2025",
+    "phone": "09 262 1560",
+    "website": "https://eat.burgerfuel.com/",
+    "rating": 4,
+    "reviews": 762,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=8136720832634591372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.987012,
+    "lng": 174.88358399999998,
+    "area": "South"
+   },
+   {
+    "name": "BurgerFuel Pakuranga",
+    "address": "Unit 6/102 Pakuranga Road, Pakuranga, Auckland 2010",
+    "phone": "09 577 1171",
+    "website": "https://www.burgerfuel.co.nz/nz",
+    "rating": 4.6,
+    "reviews": 1060,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=15948951390086932581&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.9108237,
+    "lng": 174.8715457,
     "area": "East"
    },
    {
@@ -4530,22 +4538,24 @@
     "phone": "09 521 0400",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.2,
-    "reviews": 1189,
+    "reviews": 1201,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=9508866963676624014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.848302,
     "lng": 174.83126299999998,
     "area": "Central"
    },
    {
-    "name": "BurgerFuel Customs Street",
-    "address": "13 Customs Street East, Auckland CBD, Auckland 1010",
-    "phone": "09 300 3191",
+    "name": "BurgerFuel Mt Wellington",
+    "address": "295 Penrose Road, Mount Wellington, Auckland 1060",
+    "phone": "09 527 7999",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.5,
-    "reviews": 1388,
-    "maps": "https://maps.google.com/?cid=4328579288271101182&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.844958999999996,
-    "lng": 174.767059,
+    "reviews": 1517,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=15386341102551798052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.908778,
+    "lng": 174.838181,
     "area": "Central"
    },
    {
@@ -4554,7 +4564,8 @@
     "phone": "09 309 0660",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.3,
-    "reviews": 1583,
+    "reviews": 1597,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=2607724746225018655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.851437,
     "lng": 174.763962,
@@ -4566,7 +4577,8 @@
     "phone": "09 815 0588",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.9,
-    "reviews": 1736,
+    "reviews": 1745,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=3071084759779774482&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.8692755,
     "lng": 174.7137857,
@@ -4578,70 +4590,24 @@
     "phone": "09 832 0013",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.4,
-    "reviews": 1341,
+    "reviews": 1366,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=11681959422778925540&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.82187,
     "lng": 174.60839199999998,
     "area": "West"
    },
    {
-    "name": "BurgerFuel Henderson",
-    "address": "4/155 Lincoln Road, Henderson, Auckland 0610",
-    "phone": "09 838 7746",
-    "website": "https://eat.burgerfuel.com/",
-    "rating": 4.4,
-    "reviews": 1246,
-    "maps": "https://maps.google.com/?cid=15559794058639141136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.863329,
-    "lng": 174.629801,
-    "area": "West"
-   },
-   {
-    "name": "BurgerFuel New Lynn",
-    "address": "Shop 2/3070A Great North Road, New Lynn, Auckland 0600",
-    "phone": "09 827 6009",
+    "name": "BurgerFuel Customs Street",
+    "address": "13 Customs Street East, Auckland CBD, Auckland 1010",
+    "phone": "09 300 3191",
     "website": "https://www.burgerfuel.co.nz/nz",
-    "rating": 4.3,
-    "reviews": 1248,
-    "maps": "https://maps.google.com/?cid=15148215053699375805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.9082061,
-    "lng": 174.68269569999998,
-    "area": "Central"
-   },
-   {
-    "name": "BurgerFuel Manukau",
-    "address": "652 Great South Road, Manukau City Centre, Auckland 2025",
-    "phone": "09 262 1560",
-    "website": "https://eat.burgerfuel.com/",
-    "rating": 4,
-    "reviews": 754,
-    "maps": "https://maps.google.com/?cid=8136720832634591372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.987012,
-    "lng": 174.88358399999998,
-    "area": "South"
-   },
-   {
-    "name": "BurgerFuel Glenfield",
-    "address": "407 Glenfield Road, Glenfield, Auckland 0629",
-    "phone": "09 444 0118",
-    "website": "https://www.burgerfuel.co.nz/nz",
-    "rating": 4.6,
-    "reviews": 2090,
-    "maps": "https://maps.google.com/?cid=14840066106558064739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.781199,
-    "lng": 174.721546,
-    "area": "North Shore"
-   },
-   {
-    "name": "BurgerFuel Parnell",
-    "address": "187 Parnell Road, Parnell, Auckland 1052",
-    "phone": "09 377 3345",
-    "website": "https://www.burgerfuel.co.nz/nz",
-    "rating": 4.8,
-    "reviews": 2465,
-    "maps": "https://maps.google.com/?cid=8293288022659728864&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.85474,
-    "lng": 174.779845,
+    "rating": 4.5,
+    "reviews": 1407,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=4328579288271101182&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.844958999999996,
+    "lng": 174.767059,
     "area": "Central"
    },
    {
@@ -4650,10 +4616,24 @@
     "phone": "09 489 4889",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.4,
-    "reviews": 1056,
+    "reviews": 1074,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=3662589024444452440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.78633,
     "lng": 174.772137,
+    "area": "North Shore"
+   },
+   {
+    "name": "BurgerFuel Glenfield",
+    "address": "407 Glenfield Road, Glenfield, Auckland 0629",
+    "phone": "09 444 0118",
+    "website": "https://www.burgerfuel.co.nz/nz",
+    "rating": 4.6,
+    "reviews": 2115,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=14840066106558064739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.781199,
+    "lng": 174.721546,
     "area": "North Shore"
    },
    {
@@ -4662,7 +4642,8 @@
     "phone": "09 478 4366",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.4,
-    "reviews": 1121,
+    "reviews": 1126,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=16411399233156285278&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.738844,
     "lng": 174.741308,
@@ -4674,16 +4655,56 @@
     "phone": "09 415 2315",
     "website": "https://www.burgerfuel.co.nz/nz",
     "rating": 4.5,
-    "reviews": 1572,
+    "reviews": 1582,
+    "has_hours": true,
     "maps": "https://maps.google.com/?cid=12074622244291367249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.732448999999995,
     "lng": 174.709061,
     "area": "North Shore"
+   },
+   {
+    "name": "BurgerFuel Parnell",
+    "address": "187 Parnell Road, Parnell, Auckland 1052",
+    "phone": "09 377 3345",
+    "website": "https://www.burgerfuel.co.nz/nz",
+    "rating": 4.8,
+    "reviews": 2474,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=8293288022659728864&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.85474,
+    "lng": 174.779845,
+    "area": "Central"
+   },
+   {
+    "name": "BurgerFuel Henderson",
+    "address": "4/155 Lincoln Road, Henderson, Auckland 0610",
+    "phone": "09 838 7746",
+    "website": "https://eat.burgerfuel.com/",
+    "rating": 4.4,
+    "reviews": 1255,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=15559794058639141136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.863329,
+    "lng": 174.629801,
+    "area": "West"
+   },
+   {
+    "name": "BurgerFuel New Lynn",
+    "address": "Shop 2/3070A Great North Road, New Lynn, Auckland 0600",
+    "phone": "09 827 6009",
+    "website": "https://www.burgerfuel.co.nz/nz",
+    "rating": 4.3,
+    "reviews": 1268,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=15148215053699375805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.9082061,
+    "lng": 174.68269569999998,
+    "area": "West"
    }
   ]
  },
  "Cookright Kitchen Services": {
-  "ts": 1793213705.3307238,
+  "ts": 1797205687.14863,
   "outlets": []
  },
  "Signature Homes": {
@@ -4913,7 +4934,7 @@
   "outlets": []
  },
  "Xpresso Delight": {
-  "ts": 1793310432.3915997,
+  "ts": 1797205687.5214367,
   "outlets": []
  },
  "Fix It Building Services": {
@@ -4939,11 +4960,11 @@
   ]
  },
  "Valentines Buffet Restaurants": {
-  "ts": 1793310433.36554,
+  "ts": 1797205687.896544,
   "outlets": []
  },
  "Café Botannix": {
-  "ts": 1793310433.6528218,
+  "ts": 1797205688.1304193,
   "outlets": []
  },
  "Pita Pit": {
@@ -6007,7 +6028,7 @@
   ]
  },
  "Fritz’s Wieners Kitchen": {
-  "ts": 1793567943.448632,
+  "ts": 1797205688.4446564,
   "outlets": []
  },
  "LJ's": {
@@ -6094,7 +6115,7 @@
   ]
  },
  "Donut King": {
-  "ts": 1793567944.1189644,
+  "ts": 1797205688.7917087,
   "outlets": []
  },
  "Habitual Fix": {
@@ -6116,7 +6137,7 @@
   ]
  },
  "Central Landscape & Garden Supplies": {
-  "ts": 1793568023.4576445,
+  "ts": 1797205689.1991715,
   "outlets": []
  },
  "Window Treatments": {
@@ -6138,7 +6159,7 @@
   ]
  },
  "ShedBoss": {
-  "ts": 1793568023.998421,
+  "ts": 1797205689.4271019,
   "outlets": []
  },
  "Mad Butcher": {
@@ -6253,7 +6274,7 @@
   ]
  },
  "What's Up House Inspections": {
-  "ts": 1793643747.7976677,
+  "ts": 1797205689.6824462,
   "outlets": []
  },
  "Zones Landscaping Specialists": {

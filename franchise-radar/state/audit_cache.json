@@ -11,13 +11,13 @@
    }
   },
   "https://renovations.nz/": {
-   "ts": 1793310435.8099444,
+   "ts": 1797205881.0357294,
    "value": {
-    "google_tag": true,
-    "google_ads": true,
+    "google_tag": false,
+    "google_ads": false,
     "meta_pixel": false,
     "tiktok_pixel": false,
-    "online_booking": true
+    "online_booking": false
    }
   },
   "https://hellpizza.com/": {
@@ -669,6 +669,36 @@
     "tiktok_pixel": false,
     "online_booking": false
    }
+  },
+  "https://burgerfuel.co.nz/": {
+   "ts": 1797205689.950668,
+   "value": {
+    "google_tag": true,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": true
+   }
+  },
+  "https://signature.co.nz/": {
+   "ts": 1797205780.4270306,
+   "value": {
+    "google_tag": true,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": false
+   }
+  },
+  "https://jesters-pies.co.nz/": {
+   "ts": 1797205866.6586921,
+   "value": {
+    "google_tag": true,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": false
+   }
   }
  },
  "pagespeed": {
@@ -951,6 +981,18 @@
   "https://refreshrenovations.co.nz/": {
    "ts": 1796577040.0885313,
    "value": 28
+  },
+  "https://signature.co.nz/": {
+   "ts": 1797205865.0323093,
+   "value": 59
+  },
+  "https://jesters-pies.co.nz/": {
+   "ts": 1797205880.2069597,
+   "value": 71
+  },
+  "https://renovations.nz/": {
+   "ts": 1797205893.4617274,
+   "value": 85
   }
  }
 }
