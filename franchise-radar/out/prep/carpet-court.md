@@ -1,9 +1,9 @@
 # Meeting prep data: Carpet Court
-Updated 23 November 2026. Public data only; verify before sharing with the client.
+Updated 16 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/1476-carpet-court (updated 2026-05-13)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1476-carpet-court (updated 2026-05-13)
 - Website: https://carpetcourt.nz/
 - About: Retail New Zealand’s largest flooring retailer. The size of the Carpet Court Group means that Carpet Court Franchise Partners benefit from the advantages of scale when it comes to all aspects of business, including buying power, marketing, product range and other business support services. Complete the form below to
 - Auckland stores found on Google: 13

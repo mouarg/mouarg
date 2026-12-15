@@ -1,13 +1,13 @@
 # Meeting prep data: Zambrero
-Updated 23 November 2026. Public data only; verify before sharing with the client.
+Updated 16 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/1108-zambrero (updated 2026-04-13)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1108-zambrero (updated 2026-04-13)
 - Website: https://goo.gl/
 - About: Serving fresh, healthy and flavoursome Mexican food in New Zealand since 2014. Get in touch: Contact: Zambrero FANZ Member: No
 - Auckland stores found on Google: 2
-- Trigger (Thu, 19 Nov 2026 14:18:26 GMT): Zambrero hires former IPC chief Bryan Griffiths as European GM - L’Express Franchise https://news.google.com/rss/articles/CBMiiAFBVV95cUxObnhlcXFsbXNUOEtucS1kTnk4bGFURGV5dzItM2lvajVrV1pTZlU5SlZuc1ptWmN6b0hNM25DV2Nvdk9zMFFTbjZrVGRKNFJZbWZ5WlRfdWdiYW1NNkhiWVQ0Y01LX2xseGNfNHc1dUdFU09xWWR2WFJqVUVkRlZnZ3hwVUNsbmlX?oc=5
+- Trigger (Mon, 14 Dec 2026 10:41:43 GMT): Zambrero opens a new restaurant in Golders Green, London - L’Express Franchise https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUVMX3hOeGE2a0xFSGZ3SFBnWHVxSXliU2sxQV9vcVBQU3FtNEZmZllrdmtwajRIWEJLRFJpWVYwaGtUWlJpdXBNcDBLRXQweXhya2JtSzVEVDM5SGprTDJrT2Q1RGVsdmFzbk5xZkVZTHBsa2t1ZnRDR3pxbjNJdXNGNTQ2cVRLOEJnNlQ5SnFDQUk?oc=5
 
 ## Local presence (Google listings, Auckland)
 - Average rating 4.0 stars; reviews per store from 305 to 346 (median 346)

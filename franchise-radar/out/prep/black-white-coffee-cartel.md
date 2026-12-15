@@ -1,9 +1,9 @@
 # Meeting prep data: Black & White Coffee Cartel
-Updated 24 November 2026. Public data only; verify before sharing with the client.
+Updated 16 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/1529-black-white-coffee-cartel (updated 2026-06-18)
+- Directory listing: https://franchise.co.nz/franchise-directory/1529-black-white-coffee-cartel (updated 2026-12-09)
 - Website: https://facebook.com/
 - About: Join the third wave of coffee today. Exciting opportunities to join NZ's rapidly growing first micro-roasting coffee company franchise. Offering turnkey cafes with a competitive operational model. Full training and support provided. We have brought the independent coffee shop to the masses. Complete the form below to receive more detailed information from Black & White Coffee Cartel
 - Auckland stores found on Google: 2
