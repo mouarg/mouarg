@@ -31,11 +31,11 @@
    }
   },
   "https://ljs.co.nz/": {
-   "ts": 1793567964.1397057,
+   "ts": 1797447432.0646276,
    "value": {
     "google_tag": true,
     "google_ads": false,
-    "meta_pixel": true,
+    "meta_pixel": false,
     "tiktok_pixel": false,
     "online_booking": true
    }
@@ -703,12 +703,12 @@
  },
  "pagespeed": {
   "https://mcdonalds.com/": {
-   "ts": 1793567963.7986834,
-   "value": 86
+   "ts": 1797447431.3314602,
+   "value": 89
   },
   "https://ljs.co.nz/": {
-   "ts": 1793567976.8487287,
-   "value": 73
+   "ts": 1797447440.8773925,
+   "value": 100
   },
   "https://pizzahut.co.nz/": {
    "ts": 1793568043.878543,

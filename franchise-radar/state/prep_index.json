@@ -305,11 +305,11 @@
  },
  "Ezy Kitchens": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/ezy-kitchens.md",
-  "date": "2026-11-03"
+  "date": "2026-12-17"
  },
  "Kowhai Roof Restoration": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/kowhai-roof-restoration.md",
-  "date": "2026-11-03"
+  "date": "2026-12-17"
  },
  "Latitude Homes": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/latitude-homes.md",
@@ -381,7 +381,7 @@
  },
  "McDonald's": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/mcdonald-s.md",
-  "date": "2026-11-03"
+  "date": "2026-12-17"
  },
  "Pizza Hut": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/pizza-hut.md",
@@ -393,7 +393,7 @@
  },
  "LJ's": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/lj-s.md",
-  "date": "2026-11-03"
+  "date": "2026-12-17"
  },
  "Donut King": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/donut-king.md",
@@ -933,6 +933,14 @@
  },
  "Corporate Cabs": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/corporate-cabs.md",
+  "date": "2026-12-17"
+ },
+ "InXpress": {
+  "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/inxpress.md",
+  "date": "2026-12-17"
+ },
+ "Mike Pero Real Estate": {
+  "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/mike-pero-real-estate.md",
   "date": "2026-12-17"
  }
 }
