@@ -1,9 +1,9 @@
 # Meeting prep data: Red LBP
-Updated 03 November 2026. Public data only; verify before sharing with the client.
+Updated 17 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/1610-red-lbp (updated 2025-10-21)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1610-red-lbp (updated 2025-10-21)
 - Website: https://redlbp.co.nz/
 - About: Red LBP is a property inspection franchise offering quick-turnaround, comprehensive reports using an online booking system and report-building software. Minimal computer experience needed, building experience compulsory. Family-friendly, highly supported, a great way to use a builder’s knowledge without early mornings and bung backs. Complete the form below to receive more detailed information fro
 - Auckland stores found on Google: 1

@@ -153,5 +153,21 @@
   "lat": -36.7973145,
   "lng": 174.7110616,
   "area": "North Shore"
+ },
+ {
+  "date": "2026-12-16",
+  "brand": "Kowhai Roof Restoration",
+  "change": "opened",
+  "name": "Kowhai Roof Restoration NorthShorw",
+  "address": "North Shore, Hauraki, Auckland 0622",
+  "phone": "",
+  "website": "",
+  "rating": 2,
+  "reviews": 1,
+  "has_hours": false,
+  "maps": "https://maps.google.com/?cid=7230492640313680924&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": -36.7964749,
+  "lng": 174.7660032,
+  "area": "North Shore"
  }
 ]

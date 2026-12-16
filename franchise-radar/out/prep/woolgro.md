@@ -1,9 +1,9 @@
 # Meeting prep data: Woolgro
-Updated 03 November 2026. Public data only; verify before sharing with the client.
+Updated 17 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/1196-woolgro (updated 2026-03-25)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1196-woolgro (updated 2026-03-25)
 - Website: not found
 - About: Woolgro pre-seeded lawn mats create premium, eco-friendly lawns year-round, aiding growth naturally Get in touch: Contact: Woolgro FANZ Member: No
 - Auckland stores found on Google: 0

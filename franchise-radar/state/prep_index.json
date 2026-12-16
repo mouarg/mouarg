@@ -249,7 +249,7 @@
  },
  "Woolgro": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/woolgro.md",
-  "date": "2026-11-03"
+  "date": "2026-12-17"
  },
  "Exceed": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/exceed.md",
@@ -265,7 +265,7 @@
  },
  "Red LBP": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/red-lbp.md",
-  "date": "2026-11-03"
+  "date": "2026-12-17"
  },
  "Columbus Coffee": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/columbus-coffee.md",
@@ -373,11 +373,11 @@
  },
  "Pita Pit": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/pita-pit.md",
-  "date": "2026-11-03"
+  "date": "2026-12-17"
  },
  "HELL": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/hell.md",
-  "date": "2026-11-03"
+  "date": "2026-12-17"
  },
  "McDonald's": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/mcdonald-s.md",
@@ -926,5 +926,13 @@
  "BiForm Solid Composite Decking": {
   "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/biform-solid-composite-decking.md",
   "date": "2026-12-16"
+ },
+ "Cleancorp": {
+  "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/cleancorp.md",
+  "date": "2026-12-17"
+ },
+ "Corporate Cabs": {
+  "file": "https://raw.githubusercontent.com/mouarg/mouarg/HEAD/franchise-radar/out/prep/corporate-cabs.md",
+  "date": "2026-12-17"
  }
 }

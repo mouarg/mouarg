@@ -21,7 +21,7 @@
    }
   },
   "https://hellpizza.com/": {
-   "ts": 1793545748.7833743,
+   "ts": 1797392676.1640282,
    "value": {
     "google_tag": false,
     "google_ads": false,
@@ -993,6 +993,14 @@
   "https://renovations.nz/": {
    "ts": 1797205893.4617274,
    "value": 85
+  },
+  "https://hellpizza.com/": {
+   "ts": 1797392682.7017326,
+   "value": 84
+  },
+  "https://pitapit.co.nz/": {
+   "ts": 1797392697.1835918,
+   "value": 58
   }
  }
 }
