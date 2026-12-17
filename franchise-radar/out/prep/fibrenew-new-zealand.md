@@ -1,9 +1,9 @@
 # Meeting prep data: Fibrenew New Zealand
-Updated 03 November 2026. Public data only; verify before sharing with the client.
+Updated 18 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Business & Commercial
-- Directory listing: https://franchise.co.nz/franchise-directory/1298-fibrenew-new-zealand (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1298-fibrenew-new-zealand (updated 2024-12-17)
 - Website: not found
 - About: Home based, mobile franchise providing services - experts in leather, vinyl and plastic restoration. Get in touch: Contact: Fibrenew New Zealand FANZ Member: No
 - Auckland stores found on Google: 0

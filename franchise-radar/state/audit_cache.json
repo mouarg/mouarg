@@ -41,7 +41,7 @@
    }
   },
   "https://pizzahut.co.nz/": {
-   "ts": 1793568025.7717445,
+   "ts": 1797519909.1913247,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -711,12 +711,12 @@
    "value": 100
   },
   "https://pizzahut.co.nz/": {
-   "ts": 1793568043.878543,
-   "value": 58
+   "ts": 1797519925.86984,
+   "value": 56
   },
   "https://madbutcher.co.nz/": {
-   "ts": 1793568060.094439,
-   "value": 41
+   "ts": 1797519938.6603072,
+   "value": 53
   },
   "https://window-treatments.co.nz/": {
    "ts": 1793568114.4663856,

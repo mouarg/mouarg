@@ -185,5 +185,21 @@
   "lat": -36.8919408,
   "lng": 174.83631929999999,
   "area": "Central"
+ },
+ {
+  "date": "2026-12-17",
+  "brand": "Two Dollar Things Plus",
+  "change": "gone",
+  "name": "Two Dollar Things Plus - Franchise Office",
+  "address": "Ste 2 of 3rd Floor/100 Parnell Road, Parnell, Auckland 1052",
+  "phone": "",
+  "website": "https://twodollarthings.co.nz/franchise/",
+  "rating": null,
+  "reviews": 0,
+  "has_hours": true,
+  "maps": "https://maps.google.com/?cid=11884729928357186896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": -36.8525042,
+  "lng": 174.77944069999998,
+  "area": "Central"
  }
 ]
