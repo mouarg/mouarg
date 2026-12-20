@@ -1,9 +1,9 @@
 # Meeting prep data: Zones Landscaping Specialists
-Updated 04 November 2026. Public data only; verify before sharing with the client.
+Updated 21 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/1195-zones-landscaping-specialists (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1195-zones-landscaping-specialists (updated 2024-12-17)
 - Website: https://zones.co.nz/
 - About: Build a skilled team around you and benefit from our quality landscaping brand. Get in touch: Contact: Zones Landscaping Specialists FANZ Member: No
 - Auckland stores found on Google: 5
@@ -18,14 +18,14 @@ Updated 04 November 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): yes
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 44/100 (under 50 is slow)
+- Google PageSpeed mobile score: 48/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - Uneven stores: Google reviews range from 7 to 69 across 5 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
 - 1 of 5 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
 - 2 of 5 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
 - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
-- Website scores 44/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
+- Website scores 48/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
 
 ## Suggested REACH plan
 - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries

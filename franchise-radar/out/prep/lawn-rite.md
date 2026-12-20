@@ -1,9 +1,9 @@
 # Meeting prep data: Lawn Rite
-Updated 04 November 2026. Public data only; verify before sharing with the client.
+Updated 21 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Business & Commercial
-- Directory listing: https://franchise.co.nz/franchise-directory/1577-lawn-rite (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1577-lawn-rite (updated 2024-12-17)
 - Website: not found
 - About: Home Services Join the professionals taking care of residential and commercial lawns and gardens. Get in touch: Contact: Lawn Rite
 - Auckland stores found on Google: 0

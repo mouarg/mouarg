@@ -51,7 +51,7 @@
    }
   },
   "https://window-treatments.co.nz/": {
-   "ts": 1793568061.438469,
+   "ts": 1797777186.659283,
    "value": {
     "google_tag": true,
     "google_ads": true,
@@ -81,7 +81,7 @@
    }
   },
   "https://zones.co.nz/": {
-   "ts": 1793722531.9296775,
+   "ts": 1797777167.7805104,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -699,6 +699,16 @@
     "tiktok_pixel": false,
     "online_booking": false
    }
+  },
+  "https://cobbandco.com/": {
+   "ts": 1797777202.0945144,
+   "value": {
+    "google_tag": true,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": true
+   }
   }
  },
  "pagespeed": {
@@ -719,20 +729,20 @@
    "value": 53
   },
   "https://window-treatments.co.nz/": {
-   "ts": 1793568114.4663856,
-   "value": 41
+   "ts": 1797777201.4279063,
+   "value": 52
   },
   "https://generation.co.nz/": {
    "ts": 1793643775.1700413,
    "value": 41
   },
   "https://carlsjr.co.nz/": {
-   "ts": 1793722531.1861517,
-   "value": 21
+   "ts": 1797777167.200002,
+   "value": 100
   },
   "https://zones.co.nz/": {
-   "ts": 1793722554.9348283,
-   "value": 44
+   "ts": 1797777185.553937,
+   "value": 48
   },
   "https://streetwisecoffee.co.nz/": {
    "ts": 1793722571.7376804,
@@ -1001,6 +1011,10 @@
   "https://pitapit.co.nz/": {
    "ts": 1797392697.1835918,
    "value": 58
+  },
+  "https://cobbandco.com/": {
+   "ts": 1797777211.2609398,
+   "value": 97
   }
  }
 }
