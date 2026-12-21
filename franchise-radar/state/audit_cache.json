@@ -61,7 +61,7 @@
    }
   },
   "https://generation.co.nz/": {
-   "ts": 1793643749.5665486,
+   "ts": 1797875718.4643033,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -121,7 +121,7 @@
    }
   },
   "https://coffix.co.nz/": {
-   "ts": 1793809275.2509768,
+   "ts": 1797875705.1612306,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -151,7 +151,7 @@
    }
   },
   "https://laporchetta.com.au/": {
-   "ts": 1793896223.93137,
+   "ts": 1797875756.6434438,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -709,6 +709,16 @@
     "tiktok_pixel": false,
     "online_booking": true
    }
+  },
+  "https://nzhousesurveys.co.nz/": {
+   "ts": 1797875731.8397334,
+   "value": {
+    "google_tag": true,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": false
+   }
   }
  },
  "pagespeed": {
@@ -733,8 +743,8 @@
    "value": 52
   },
   "https://generation.co.nz/": {
-   "ts": 1793643775.1700413,
-   "value": 41
+   "ts": 1797875730.5198464,
+   "value": 91
   },
   "https://carlsjr.co.nz/": {
    "ts": 1797777167.200002,
@@ -753,8 +763,8 @@
    "value": 44
   },
   "https://coffix.co.nz/": {
-   "ts": 1793809285.3880086,
-   "value": 66
+   "ts": 1797875716.5422072,
+   "value": 69
   },
   "https://venluree.co.nz/": {
    "ts": 1793809317.2642689,
@@ -769,8 +779,8 @@
    "value": 35
   },
   "https://laporchetta.com.au/": {
-   "ts": 1793896244.3740554,
-   "value": 59
+   "ts": 1797875770.549574,
+   "value": 66
   },
   "https://soulorigin.co.nz/": {
    "ts": 1794150827.4107296,
@@ -1015,6 +1025,10 @@
   "https://cobbandco.com/": {
    "ts": 1797777211.2609398,
    "value": 97
+  },
+  "https://nzhousesurveys.co.nz/": {
+   "ts": 1797875750.7495296,
+   "value": 73
   }
  }
 }

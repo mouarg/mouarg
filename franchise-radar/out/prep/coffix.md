@@ -1,15 +1,15 @@
 # Meeting prep data: Coffix
-Updated 05 November 2026. Public data only; verify before sharing with the client.
+Updated 22 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/1304-coffix (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1304-coffix (updated 2024-12-17)
 - Website: https://coffix.co.nz/
 - About: Offers exceptional Fairtrade coffee at a fair price. Ethical and environmentally responsible company. Get in touch: Contact: Coffix FANZ Member: No
 - Auckland stores found on Google: 4
 
 ## Local presence (Google listings, Auckland)
-- Average rating 4.7 stars; reviews per store from 47 to 113 (median 78)
+- Average rating 4.7 stars; reviews per store from 48 to 111 (median 79)
 - Stores under 4 stars: 0 | under 20 reviews: 0
 - Listings missing phone: 1, website: 0, opening hours: 0
 
@@ -18,7 +18,7 @@ Updated 05 November 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): yes
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 66/100 (under 50 is slow)
+- Google PageSpeed mobile score: 69/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - Google listings incomplete: 1 without a phone number -> quick win to raise in Consulting/strategy chat (fix before spending on ads).
@@ -35,7 +35,7 @@ Updated 05 November 2026. Public data only; verify before sharing with the clien
 ## Auckland stores
 | Area | Address | Phone | Rating | Reviews | Map |
 |---|---|---|---|---|---|
-| Central | 184 Karangahape Road, Auckland CBD, Auckland 1010 | 0210 831 9248 | 4.7 | 78 | https://maps.google.com/?cid=9665097184520965939&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| Central | 5/35 Albert Street, Auckland CBD, Auckland 1010 | - | 4.6 | 47 | https://maps.google.com/?cid=12503887991913270448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| North Shore | 507/513 Lake Road, Takapuna, Auckland 0622 | 027 366 0887 | 4.7 | 113 | https://maps.google.com/?cid=11475795712121881376&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 184 Karangahape Road, Auckland CBD, Auckland 1010 | 0210 831 9248 | 4.7 | 79 | https://maps.google.com/?cid=9665097184520965939&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 5/35 Albert Street, Auckland CBD, Auckland 1010 | - | 4.6 | 48 | https://maps.google.com/?cid=12503887991913270448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| North Shore | 507/513 Lake Road, Takapuna, Auckland 0622 | 027 366 0887 | 4.7 | 111 | https://maps.google.com/?cid=11475795712121881376&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | North Shore | 124 Hurstmere Road, Takapuna, Auckland 0622 | 0210 870 6800 | 4.7 | 52 | https://maps.google.com/?cid=10488153629159464825&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
