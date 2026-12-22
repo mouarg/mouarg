@@ -1,5 +1,5 @@
 # Meeting prep data: Majestic
-Updated 01 December 2026. Public data only; verify before sharing with the client.
+Updated 23 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
@@ -14,7 +14,7 @@ Updated 01 December 2026. Public data only; verify before sharing with the clien
 - Listings missing phone: 3, website: 2, opening hours: 3
 
 ## Website and digital
-- Google PageSpeed mobile score: 62/100 (under 50 is slow)
+- Google PageSpeed mobile score: 64/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - Uneven stores: Google reviews range from 0 to 539 across 18 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.

@@ -161,7 +161,7 @@
    }
   },
   "https://soulorigin.co.nz/": {
-   "ts": 1794150796.3918853,
+   "ts": 1797954778.4605067,
    "value": {
     "google_tag": true,
     "google_ads": true,
@@ -171,7 +171,7 @@
    }
   },
   "https://freshchoice.co.nz/": {
-   "ts": 1794150828.2308357,
+   "ts": 1797954808.2159941,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -719,6 +719,26 @@
     "tiktok_pixel": false,
     "online_booking": false
    }
+  },
+  "https://aramex.co.nz/": {
+   "ts": 1797954823.1711185,
+   "value": {
+    "google_tag": true,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": false
+   }
+  },
+  "https://paramountgardening.co.nz/": {
+   "ts": 1797954842.52257,
+   "value": {
+    "google_tag": true,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": true
+   }
   }
  },
  "pagespeed": {
@@ -783,12 +803,12 @@
    "value": 66
   },
   "https://soulorigin.co.nz/": {
-   "ts": 1794150827.4107296,
-   "value": 48
+   "ts": 1797954796.9377973,
+   "value": 77
   },
   "https://freshchoice.co.nz/": {
-   "ts": 1794150848.2626667,
-   "value": 69
+   "ts": 1797954822.6521382,
+   "value": 88
   },
   "https://kokodaknz.com/": {
    "ts": 1794150874.2074404,
@@ -803,8 +823,8 @@
    "value": 39
   },
   "https://majesticteabar.co.nz/": {
-   "ts": 1794250183.7106946,
-   "value": 62
+   "ts": 1797954807.8869486,
+   "value": 64
   },
   "https://katsubi.co.nz/": {
    "ts": 1794250205.279236,
@@ -815,8 +835,8 @@
    "value": 28
   },
   "https://speedqueen.co.nz/": {
-   "ts": 1794250261.8885694,
-   "value": 67
+   "ts": 1797954887.2628238,
+   "value": 78
   },
   "https://smithssportsshoes.co.nz/": {
    "ts": 1794250280.6512275,
@@ -1029,6 +1049,14 @@
   "https://nzhousesurveys.co.nz/": {
    "ts": 1797875750.7495296,
    "value": 73
+  },
+  "https://aramex.co.nz/": {
+   "ts": 1797954840.8528142,
+   "value": 31
+  },
+  "https://paramountgardening.co.nz/": {
+   "ts": 1797954870.3135061,
+   "value": 42
   }
  }
 }

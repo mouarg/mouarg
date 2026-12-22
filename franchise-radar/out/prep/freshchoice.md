@@ -1,5 +1,5 @@
 # Meeting prep data: FreshChoice
-Updated 30 November 2026. Public data only; verify before sharing with the client.
+Updated 23 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail
@@ -9,7 +9,7 @@ Updated 30 November 2026. Public data only; verify before sharing with the clien
 - Auckland stores found on Google: 11
 
 ## Local presence (Google listings, Auckland)
-- Average rating 3.9 stars; reviews per store from 34 to 1060 (median 624)
+- Average rating 3.9 stars; reviews per store from 42 to 1064 (median 626)
 - Stores under 4 stars: 4 | under 20 reviews: 0
 - Listings missing phone: 0, website: 0, opening hours: 0
 
@@ -18,10 +18,10 @@ Updated 30 November 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): no
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 69/100 (under 50 is slow)
+- Google PageSpeed mobile score: 88/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
-- Uneven stores: Google reviews range from 34 to 1060 across 11 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
+- Uneven stores: Google reviews range from 42 to 1064 across 11 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
 - 4 of 11 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
 - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
 - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
@@ -37,14 +37,14 @@ Updated 30 November 2026. Public data only; verify before sharing with the clien
 ## Auckland stores
 | Area | Address | Phone | Rating | Reviews | Map |
 |---|---|---|---|---|---|
-| Central | 40 Coronation Road, Māngere Bridge, Auckland 2022 | 09 636 8424 | 4.2 | 898 | https://maps.google.com/?cid=1589665697553741638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| Central | 223A Green Lane West, Epsom, Auckland 1051 | 09 526 1922 | 3.8 | 282 | https://maps.google.com/?cid=14377315557855781275&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| East | 29/33 Hall Avenue, Ōtāhuhu, Auckland 1062 | 09 276 6161 | 3.8 | 719 | https://maps.google.com/?cid=10982955105134630271&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| East | 1 Ara-Tai Road, Half Moon Bay, Auckland 2012 | 09 538 0086 | 4.1 | 624 | https://maps.google.com/?cid=11807890478956917921&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| North Shore | 367 Lake Road, Hauraki, Auckland 0627 | 09 486 3186 | 2.8 | 34 | https://maps.google.com/?cid=893560504291188287&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| South | Unit 8/130 Dawson Road, Flat Bush, Auckland 2023 | 09 274 4060 | 3.7 | 644 | https://maps.google.com/?cid=18190025135561361320&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| South | 54 Settlement Road, Papakura, Auckland 2110 | 09 298 1500 | 4.1 | 405 | https://maps.google.com/?cid=8885579761097499042&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| West | 142 West Coast Road, Glen Eden, Auckland 0602 | 09 813 9030 | 4.2 | 1060 | https://maps.google.com/?cid=9075803960886464972&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| West | 433 Swanson Road, Ranui, Auckland 0612 | 09 833 8420 | 4.1 | 769 | https://maps.google.com/?cid=16559076062232780829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| West | 429 Titirangi Road, Titirangi, Auckland 0604 | 09 817 6859 | 4 | 315 | https://maps.google.com/?cid=4151170349497440186&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| West | 2021 Great North Road, Avondale, Auckland 1026 | 09 820 9189 | 4 | 227 | https://maps.google.com/?cid=15877976525160528239&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 40 Coronation Road, Māngere Bridge, Auckland 2022 | 09 636 8424 | 4.2 | 905 | https://maps.google.com/?cid=1589665697553741638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 223A Green Lane West, Epsom, Auckland 1051 | 09 526 1922 | 3.8 | 285 | https://maps.google.com/?cid=14377315557855781275&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| East | 29/33 Hall Avenue, Ōtāhuhu, Auckland 1062 | 09 276 6161 | 3.8 | 723 | https://maps.google.com/?cid=10982955105134630271&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| East | 1 Ara-Tai Road, Half Moon Bay, Auckland 2012 | 09 538 0086 | 4.1 | 626 | https://maps.google.com/?cid=11807890478956917921&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| North Shore | 367 Lake Road, Hauraki, Auckland 0627 | 09 486 3186 | 2.6 | 42 | https://maps.google.com/?cid=893560504291188287&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| South | Unit 8/130 Dawson Road, Flat Bush, Auckland 2023 | 09 274 4060 | 3.7 | 657 | https://maps.google.com/?cid=18190025135561361320&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| South | 54 Settlement Road, Papakura, Auckland 2110 | 09 298 1500 | 4.1 | 408 | https://maps.google.com/?cid=8885579761097499042&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| West | 142 West Coast Road, Glen Eden, Auckland 0602 | 09 813 9030 | 4.2 | 1064 | https://maps.google.com/?cid=9075803960886464972&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| West | 433 Swanson Road, Ranui, Auckland 0612 | 09 833 8420 | 4.1 | 776 | https://maps.google.com/?cid=16559076062232780829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| West | 429 Titirangi Road, Titirangi, Auckland 0604 | 09 817 6859 | 4 | 318 | https://maps.google.com/?cid=4151170349497440186&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| West | 2021 Great North Road, Avondale, Auckland 1026 | 09 820 9189 | 4 | 232 | https://maps.google.com/?cid=15877976525160528239&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |

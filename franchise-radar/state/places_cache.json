@@ -2960,7 +2960,7 @@
   ]
  },
  "Mizin": {
-  "ts": 1795108972.5648947,
+  "ts": 1797954776.904039,
   "outlets": []
  },
  "Stonewood Homes NZ": {
@@ -6857,7 +6857,7 @@
   "outlets": []
  },
  "The Outdoor Room Company": {
-  "ts": 1794150790.8247178,
+  "ts": 1797954777.9878042,
   "outlets": []
  },
  "Harrisons Carpet & Flooring": {
@@ -6865,7 +6865,7 @@
   "outlets": []
  },
  "V.I.P. Home Services": {
-  "ts": 1794150791.7618093,
+  "ts": 1797954776.0367105,
   "outlets": []
  },
  "Kokodak": {
@@ -7451,15 +7451,15 @@
   "outlets": []
  },
  "Speed Queen Laundry Systems": {
-  "ts": 1794250169.6772835,
+  "ts": 1797954777.2277384,
   "outlets": [
    {
     "name": "Speed Queen Laundry Systems",
     "address": "7 Rockridge Avenue, Penrose, Auckland 1061",
     "phone": "09 528 5600",
     "website": "http://www.speedqueen.co.nz/",
-    "rating": 3.3,
-    "reviews": 8,
+    "rating": 3.4,
+    "reviews": 9,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=9773189794684471639&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.914931599999996,
@@ -7979,5 +7979,129 @@
  "BiForm Solid Composite Decking": {
   "ts": 1797311253.1631904,
   "outlets": []
+ },
+ "Paramount Gardening": {
+  "ts": 1797954776.343144,
+  "outlets": [
+   {
+    "name": "Paramount Gardening",
+    "address": "481 Rosebank Road, Avondale, Auckland 1026",
+    "phone": "0800 158 158",
+    "website": "https://paramountgardening.co.nz/",
+    "rating": 4.9,
+    "reviews": 68,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=10984723642020276617&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.8778925,
+    "lng": 174.6763713,
+    "area": "West"
+   }
+  ]
+ },
+ "Paramount Cleaning": {
+  "ts": 1797954776.642746,
+  "outlets": [
+   {
+    "name": "Paramount Cleaning Services",
+    "address": "481 Rosebank Road, Avondale, Auckland 1026",
+    "phone": "0800 253 263",
+    "website": "https://paramountcleaning.co.nz/",
+    "rating": 3.9,
+    "reviews": 31,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=7264541758502205937&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.8778925,
+    "lng": 174.6763713,
+    "area": "West"
+   }
+  ]
+ },
+ "Aramex - Courier Franchisee": {
+  "ts": 1797954777.4378479,
+  "outlets": [
+   {
+    "name": "Aramex Auckland",
+    "address": "118 Hugo Johnston Drive, Penrose, Auckland 1061",
+    "phone": "09 634 3704",
+    "website": "http://www.aramex.co.nz/",
+    "rating": 2,
+    "reviews": 2517,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=2240625635212226181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.924188199999996,
+    "lng": 174.8237934,
+    "area": "Central"
+   },
+   {
+    "name": "Aramex North Shore",
+    "address": "9A Ride Way, Rosedale, Auckland 0632",
+    "phone": "09 634 3704",
+    "website": "http://www.aramex.co.nz/",
+    "rating": 2.5,
+    "reviews": 1087,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=3406224009011534910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.752659,
+    "lng": 174.701923,
+    "area": "North Shore"
+   },
+   {
+    "name": "Aramex North Shore Depot",
+    "address": "9 Ride Way, Rosedale, Auckland 0632",
+    "phone": "09 634 3704",
+    "website": "",
+    "rating": 2.5,
+    "reviews": 142,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=9108999816937336302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.7528095,
+    "lng": 174.701854,
+    "area": "North Shore"
+   }
+  ]
+ },
+ "Aramex - Regional Franchisee": {
+  "ts": 1797954777.649075,
+  "outlets": [
+   {
+    "name": "Aramex Auckland",
+    "address": "118 Hugo Johnston Drive, Penrose, Auckland 1061",
+    "phone": "09 634 3704",
+    "website": "http://www.aramex.co.nz/",
+    "rating": 2,
+    "reviews": 2517,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=2240625635212226181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.924188199999996,
+    "lng": 174.8237934,
+    "area": "Central"
+   },
+   {
+    "name": "Aramex North Shore",
+    "address": "9A Ride Way, Rosedale, Auckland 0632",
+    "phone": "09 634 3704",
+    "website": "http://www.aramex.co.nz/",
+    "rating": 2.5,
+    "reviews": 1087,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=3406224009011534910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.752659,
+    "lng": 174.701923,
+    "area": "North Shore"
+   },
+   {
+    "name": "Aramex North Shore Depot",
+    "address": "9 Ride Way, Rosedale, Auckland 0632",
+    "phone": "09 634 3704",
+    "website": "",
+    "rating": 2.5,
+    "reviews": 142,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=9108999816937336302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.7528095,
+    "lng": 174.701854,
+    "area": "North Shore"
+   }
+  ]
  }
 }

@@ -1,9 +1,9 @@
 # Meeting prep data: Foxx & Filly Home Staging
-Updated 30 November 2026. Public data only; verify before sharing with the client.
+Updated 23 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://franchise.co.nz/franchise-directory/1743-foxx-filly-home-staging (updated 2026-10-27)
+- Directory listing: https://franchise.co.nz/franchise-directory/1743-foxx-filly-home-staging (updated 2026-12-09)
 - Website: not found
 - About: Home Services New franchise opportunity with a trustworthy and professionally structured home staging business, servicing the real estate sector. Established businesses in the lower north island and greenfield territories available across New Zealand. Full training provided. Excellent buying power from preferred supplier relationships. Register your interest now. Complete the form below to
 - Auckland stores found on Google: 0

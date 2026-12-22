@@ -1,5 +1,5 @@
 # Meeting prep data: Pit Stop
-Updated 30 November 2026. Public data only; verify before sharing with the client.
+Updated 23 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Auto & Marine Services
