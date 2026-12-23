@@ -1,9 +1,9 @@
 # Meeting prep data: Harrisons Curtains & Blinds
-Updated 09 November 2026. Public data only; verify before sharing with the client.
+Updated 24 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail
-- Directory listing: https://franchise.co.nz/franchise-directory/1213-harrisons-curtains-blinds (updated 2026-09-23)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1213-harrisons-curtains-blinds (updated 2026-09-23)
 - Website: not found
 - About: Home and Building Love fashion, interior design, and have a flair for sales? Own your own business doing what you love, supported by the most trusted franchise network. We are looking for passionate people to join our 33 strong nationwide Curtains & Blinds franchise network. Complete the form below to
 - Auckland stores found on Google: 0

@@ -201,5 +201,21 @@
   "lat": -36.8525042,
   "lng": 174.77944069999998,
   "area": "Central"
+ },
+ {
+  "date": "2026-12-23",
+  "brand": "Carpet Court",
+  "change": "gone",
+  "name": "Carpet Court Takanini",
+  "address": "Southgate Retail Centre 230 Great South Road, Takanini, Auckland 2112",
+  "phone": "09 295 0430",
+  "website": "https://carpetcourt.nz/our-locations/carpet-court-takanini",
+  "rating": 4.3,
+  "reviews": 23,
+  "has_hours": true,
+  "maps": "https://maps.google.com/?cid=244965763492043582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": -37.048518099999995,
+  "lng": 174.9282565,
+  "area": "South"
  }
 ]

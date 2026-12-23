@@ -1,9 +1,9 @@
 # Meeting prep data: Green Acres
-Updated 03 December 2026. Public data only; verify before sharing with the client.
+Updated 24 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home Services
-- Directory listing: https://franchise.co.nz/franchise-directory/563-green-acres (updated 2026-11-18)
+- Directory listing: https://franchise.co.nz/franchise-directory/563-green-acres (updated 2026-12-09)
 - Website: not found
 - About: Business & Commercial Founded in 1991, Green Acres is a proudly Kiwi-owned franchise. Our network of over 400 franchisees delivers expert lawn and garden care, home cleaning, and commercial cleaning to more than 30,000 satisfied customers, all delivered by passionate business owners in their local communities. Complete the form below to
 - Auckland stores found on Google: 0

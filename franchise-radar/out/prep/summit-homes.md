@@ -1,9 +1,9 @@
 # Meeting prep data: Summit Homes
-Updated 25 November 2026. Public data only; verify before sharing with the client.
+Updated 24 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
-- Directory listing: https://www.franchise.co.nz/franchise-directory/1751-summit-homes (updated 2026-06-18)
+- Directory listing: https://franchise.co.nz/franchise-directory/1751-summit-homes (updated 2026-12-14)
 - Website: https://summithomes.co.nz/
 - About: With over 2000 homes built, Summit Homes offers the chance to join one of New Zealand’s most efficient and durable building companies. Start your own home-building business backed by a trusted brand, proven systems, solid supply chains and ongoing support. Complete the form below to receive more detailed information from Summit Homes
 - Auckland stores found on Google: 2

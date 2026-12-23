@@ -181,7 +181,7 @@
    }
   },
   "https://kokodaknz.com/": {
-   "ts": 1794150849.1923194,
+   "ts": 1798040868.9073796,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -191,7 +191,7 @@
    }
   },
   "https://toyworld.co.nz/": {
-   "ts": 1794150875.3809922,
+   "ts": 1798040909.5747294,
    "value": {
     "google_tag": true,
     "google_ads": true,
@@ -201,7 +201,7 @@
    }
   },
   "https://prowaterblasting.co.nz/": {
-   "ts": 1794150912.907221,
+   "ts": 1798041001.941875,
    "value": {
     "google_tag": true,
     "google_ads": true,
@@ -739,6 +739,16 @@
     "tiktok_pixel": false,
     "online_booking": true
    }
+  },
+  "https://thecoffeeguy.co.nz/": {
+   "ts": 1798040891.7666416,
+   "value": {
+    "google_tag": false,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": false
+   }
   }
  },
  "pagespeed": {
@@ -811,16 +821,16 @@
    "value": 88
   },
   "https://kokodaknz.com/": {
-   "ts": 1794150874.2074404,
-   "value": 63
+   "ts": 1798040890.768752,
+   "value": 66
   },
   "https://toyworld.co.nz/": {
    "ts": 1794150911.797587,
    "value": 52
   },
   "https://prowaterblasting.co.nz/": {
-   "ts": 1794150937.3308728,
-   "value": 39
+   "ts": 1798041020.081137,
+   "value": 54
   },
   "https://majesticteabar.co.nz/": {
    "ts": 1797954807.8869486,
@@ -1057,6 +1067,10 @@
   "https://paramountgardening.co.nz/": {
    "ts": 1797954870.3135061,
    "value": 42
+  },
+  "https://thecoffeeguy.co.nz/": {
+   "ts": 1798040909.1522105,
+   "value": 87
   }
  }
 }
