@@ -1,9 +1,9 @@
 # Meeting prep data: Xpresso Delight
-Updated 03 November 2026. Public data only; verify before sharing with the client.
+Updated 25 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/651-xpresso-delight (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/651-xpresso-delight (updated 2024-12-17)
 - Website: not found
 - About: Xpresso Delight workplace espresso machines provide a semi-passive income with life-style benefits. Get in touch: Contact: Xpresso Delight FANZ Member: No
 - Auckland stores found on Google: 0

@@ -1,13 +1,10 @@
-# Franchise Radar - 2026-12-23
+# Franchise Radar - 2026-12-24
 
-6 new signals.
+3 new signals.
 
-## Hot (3)
-- NBA confirms sale of Las Vegas expansion franchise, to join in 2029-30 - Sportcal (Google News - NZ franchise expansion, Wed, 23 Dec 2026 12:20:52 GMT) https://news.google.com/rss/articles/CBMiogFBVV95cUxONTVwNi1zRlJuWmt6X0sycG5Cb0g1VFZWMTRsZGdtVE4wQmF1MEtxQTZqU28zbngtVTRPR0RPOHd3RVBiVEljd1k2SjhnV3l1bGM2bDNUU2dmQUhhbkZSdVFIQ2FsanRManl2a3hlSjBoYkhsa2p4MVF6TmRhU1cyUmpJNGEtVHUxVmRsMnd2SzBZaThtX3h0cy1kS3BEWHA1R2c?oc=5
-- NBA Awards Las Vegas Expansion Franchise in $13 Billion Deal - Casino.org (Google News - NZ franchise expansion, Wed, 23 Dec 2026 01:53:20 GMT) https://news.google.com/rss/articles/CBMikgFBVV95cUxPRzM0QnBwSV9zLUQwcjFZQjFQYWYwUWlESnNlb3NiX29PNlJCOTBBdEQzMVJGckFHTDJscllINDJ6MlN6SXZDZVRPeFlCWmVYTjZyTHRfYmItczFyUWg2VjZQNkJqVmFJLXJpa2lualZzLXI2Q0x4OGRONTlqXzNVeDV3Y3l1LXZjeThkZ29MaFR5dw?oc=5
-- NBA approves Las Vegas expansion franchise in $13 billion deal - basketballsphere.com (Google News - NZ franchise expansion, Tue, 22 Dec 2026 22:18:22 GMT) https://news.google.com/rss/articles/CBMib0FVX3lxTE9MQ21YYXdlcG8zUXZGWlZnLWNxTDdXRmc1VzNwTnAwYld5TnVUaXhWYTBmTjZnVUkyVk5teE9OeEtkMlVEbU12SmQ3dXVDMk4wRzdqcDhNQlhQb2dwaHd5amMta1lycGVKZ1dROVNJMA?oc=5
+## Hot (1)
+- Las Vegas expansion franchise to tip off in 2029 after securing NBA approval - The Standard (HK) (Google News - NZ franchise expansion, Wed, 23 Dec 2026 04:48:26 GMT) https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOHY0eUdLQVFOOU1Ja1hXTXBlT3ZOeUFDWHlzQ2dKZUlaeUQ0OWVBVDU5VDVUOW5aMzBEeU42MUVzWklFdzhpMU9xNl84eHBFaUMtRkNheHRsclpGVGQyRjYtaG5wZTllLV9kWm90X0ZyMjhsQlF1a20wZEJSMC12ZFpoSXc0Ml9sQjZsTlcxTXBFSHM1YnZxSlJZSkRHVGxnRXBlbWttVW9XMzhfVlJDb2ZQRDZwZ21lTGZQdUp1clJEQy10bmJXY0tiRkkxTHBrY0Yw?oc=5
 
-## Warm (3)
-- Bottoms Up (Franchise Direct NZ - new franchises) https://www.franchisedirect.co.nz/health-beauty-franchise-opportunities/bottoms-up
-- Avengers: Doomsday Sets Franchise Low With 6.8 IMDb Audience Rating - gadget.qoo10.co.id (Google News - NZ franchise openings, Mon, 21 Dec 2026 07:01:40 GMT) https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3pqdmtxS04tTi11WURiQTFHVkkwc0ZlbG5YZWN0U0d5bEZKRDRwb2FJZ1lEMXRvWU5BYmhOVlFWaXBpUEl6VUo2TktSTHVZUmQxMk1BLWJycm1vSnhSZzYtRTlfaDc2Z25hLWltZDJmVkpKajVySFRLRWltd2Y4THFYTWpXQQ?oc=5
-- Avengers: Doomsday Earns B CinemaScore, Lowest in Franchise - TechnoSports Media Group (Google News - NZ franchise openings, Wed, 23 Dec 2026 11:48:58 GMT) https://news.google.com/rss/articles/CBMickFVX3lxTE9Kc3BJUEFNME1JeWFremVVOHRxYVNDZXltZndNYm1hZ3hXNGUwSWdXY0JsdU5hNXFyaTlnZWw4dmRybjV4Zmphc1FtblFYVFItckJzWC1VNkFkWWR1R0J6V2VUNVltZ2k5V3Z4NmpodGtSZw?oc=5
+## Warm (2)
+- Rs 138 crore! Travis Head offered record-breaking deal by PSL franchise Multan Sultans - The Times of India (Google News - NZ franchise openings, Sun, 20 Dec 2026 02:03:00 GMT) https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNERHOVZSUVM4Y3lkbnpkMWp3RlhFVU5QSlRJWHhlWTNOVmx1MWRjN09HcnJuc1VfSmJNMkd1eEVIdEpFRTlHc0c3dWYwRUFOWDhIeUtkSlBHb3JfbUw3RE8yblkwb3hpUDFqY3NCdjNfSnJ3OGVCYVh6RW9xV0tCLU55aHVweVBudDFjaEp6a3lJaTZPT2NjZE40RnpnUFJjNEQ3UTNQaWh6aHdNazF1M0d3dmlHak5vY1pIcWpCZzFSQlJ2Rm1Rbl9ybVkyYnBfQS1LSi1sb2xGNE1DblAzWEllME84RkVjeDFQcUZveW5OY0tBQ19LcXZ3TdIBgAJBVV95cUxQVEZyZ04zQkwySnJxR3lxS3ZPYnJHMHlUZXRYV0xOOW1XbTBUQmQtRUpVaThoYndsYmVFcnhSbU9zc09pOW83T1FnczliT2NkTGtLM1lnV0FBSGVzRmZfX001TmpfdXRJX1gyeWJTVk5Jb3RldWZsQnZnZmZFZF9mQTRtd09fckdlY29jc0UxRkdtb040RW9XWjVZNWJGb25WWVhkR2h1VlZPUEp4UER5bUJoQzd1clZscjBoTVI3SE5STTJCQ1pSVG1aOTA0YkpFS1FvdEVRbldNdGdKdkZsUEZ4dnp6Y0xDQ3hKUE5ZVHMtNzRQcXJENkwyY05pRjhZ?oc=5
+- IPL value soars to $20.6b after franchise sales: report - New Age BD (Google News - NZ franchise openings, Mon, 21 Dec 2026 10:35:00 GMT) https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVV5eWY1aE52MGg5dk15VWdhQ2c5X3E1aHNRY1FRbkhyVjVDaFhiZHpCQlJMb1RheklvNWV2NU91SjA4NEc4SEEyNUJPNGY1ekF6cGZRcXVZeVhOVXdLWjZBWGFlVVFNX1IyeGhCcVNRVFJVWV91dWpDN2hlRnV1dDlLVlZlZGdoNHhJS0VZQ2xUQQ?oc=5
