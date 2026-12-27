@@ -506,7 +506,7 @@
   ]
  },
  "Crewcut": {
-  "ts": 1794757191.8343844,
+  "ts": 1798384854.7650614,
   "outlets": [
    {
     "name": "Crewcut Lawn Mowing Auckland",
@@ -699,7 +699,7 @@
   "outlets": []
  },
  "MYGuy": {
-  "ts": 1791928353.2887518,
+  "ts": 1798384853.4604418,
   "outlets": []
  },
  "Rainaway Spouting on the Spot": {
@@ -2230,7 +2230,7 @@
   ]
  },
  "Sierra Boutique Café": {
-  "ts": 1794757193.5035355,
+  "ts": 1798384854.4410658,
   "outlets": []
  },
  "Kitset Assembly Services": {
@@ -3901,7 +3901,7 @@
   "outlets": []
  },
  "Navigation Homes": {
-  "ts": 1795548610.2844505,
+  "ts": 1798384852.8212194,
   "outlets": [
    {
     "name": "Navigation Homes Paerata Showhome",
@@ -3925,21 +3925,8 @@
     "reviews": 1,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=8742879130178588240&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -37.000642899999995,
-    "lng": 175.0328856,
-    "area": "South"
-   },
-   {
-    "name": "Navigation Homes Counties",
-    "address": "786 Paerata Road, Karaka 2676",
-    "phone": "0800 303 207",
-    "website": "https://www.navigationhomes.co.nz/franchises/counties/?utm_source=karakaroad&utm_medium=googleplaces",
-    "rating": 4.8,
-    "reviews": 22,
-    "has_hours": true,
-    "maps": "https://maps.google.com/?cid=2136155462568464706&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -37.1468452,
-    "lng": 174.88296789999998,
+    "lat": -37.0011691,
+    "lng": 175.0336171,
     "area": "South"
    },
    {
@@ -3953,6 +3940,19 @@
     "maps": "https://maps.google.com/?cid=13361963242938300825&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -37.1371646,
     "lng": 174.88893149999998,
+    "area": "South"
+   },
+   {
+    "name": "Navigation Homes Counties",
+    "address": "786 Paerata Road, Karaka 2676",
+    "phone": "0800 303 207",
+    "website": "https://www.navigationhomes.co.nz/franchises/counties/?utm_source=karakaroad&utm_medium=googleplaces",
+    "rating": 4.8,
+    "reviews": 22,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=2136155462568464706&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -37.1468452,
+    "lng": 174.88296789999998,
     "area": "South"
    },
    {
@@ -3971,7 +3971,7 @@
   ]
  },
  "Bidfood": {
-  "ts": 1795548610.578992,
+  "ts": 1798384853.1252205,
   "outlets": [
    {
     "name": "Bidfood - Foodservice Auckland South",
@@ -3979,7 +3979,7 @@
     "phone": "09 573 7100",
     "website": "http://www.bidfood.co.nz/",
     "rating": 3.9,
-    "reviews": 29,
+    "reviews": 30,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=6397765703693745232&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.9827369,
@@ -3992,7 +3992,7 @@
     "phone": "09 967 3090",
     "website": "http://www.bidfood.co.nz/",
     "rating": 4.4,
-    "reviews": 8,
+    "reviews": 9,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=10855493547700940304&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.8063613,
@@ -7708,7 +7708,7 @@
   ]
  },
  "New Zealand Natural Ice Cream": {
-  "ts": 1794502116.5231087,
+  "ts": 1798384854.1318805,
   "outlets": []
  },
  "Stirling Sports": {
@@ -8088,6 +8088,24 @@
     "lat": -36.7528095,
     "lng": 174.701854,
     "area": "North Shore"
+   }
+  ]
+ },
+ "Cleantastic Commercial Cleaning": {
+  "ts": 1798384853.7699776,
+  "outlets": [
+   {
+    "name": "Cleantastic Commercial Cleaning - Auckland and Northland",
+    "address": "15a Jack Conway Avenue, Manukau City Centre, Auckland 2104",
+    "phone": "0800 800 055",
+    "website": "http://www.cleantastic.co.nz/",
+    "rating": 2.3,
+    "reviews": 3,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=17938018168900725011&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.9872029,
+    "lng": 174.87710429999998,
+    "area": "South"
    }
   ]
  }

@@ -1,5 +1,5 @@
 # Meeting prep data: Pegasus Rental Cars
-Updated 30 November 2026. Public data only; verify before sharing with the client.
+Updated 28 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Leisure & Education

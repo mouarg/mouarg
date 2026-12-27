@@ -1,5 +1,5 @@
 # Meeting prep data: Mexicali Fresh
-Updated 04 December 2026. Public data only; verify before sharing with the client.
+Updated 28 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
@@ -9,7 +9,7 @@ Updated 04 December 2026. Public data only; verify before sharing with the clien
 - Auckland stores found on Google: 5
 
 ## Local presence (Google listings, Auckland)
-- Average rating 3.9 stars; reviews per store from 214 to 589 (median 356)
+- Average rating 3.8 stars; reviews per store from 218 to 592 (median 360)
 - Stores under 4 stars: 3 | under 20 reviews: 0
 - Listings missing phone: 0, website: 0, opening hours: 0
 
@@ -18,7 +18,7 @@ Updated 04 December 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): yes
 - Online booking/ordering/quotes: yes
-- Google PageSpeed mobile score: 50/100 (under 50 is slow)
+- Google PageSpeed mobile score: 62/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - 3 of 5 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
@@ -37,8 +37,8 @@ Updated 04 December 2026. Public data only; verify before sharing with the clien
 ## Auckland stores
 | Area | Address | Phone | Rating | Reviews | Map |
 |---|---|---|---|---|---|
-| Central | 150 Karangahape Road, CBD, Auckland 1010 | 09 374 5938 | 4.2 | 356 | https://maps.google.com/?cid=3156919968234443731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| Central | 166 Ponsonby Road, Grey Lynn, Auckland 1011 | 09 360 0076 | 3.8 | 330 | https://maps.google.com/?cid=16580867099335764116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| North Shore | 32 Constellation Drive, Rosedale, Auckland 0632 | 09 971 1042 | 3.8 | 589 | https://maps.google.com/?cid=13288478758663363357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| South | 123 Ormiston Road, Flat Bush, Auckland 2019 | 09 265 1911 | 4 | 491 | https://maps.google.com/?cid=13318339005725990159&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| West | 301 Lincoln Road, Henderson, Auckland 0610 | 09 973 5229 | 3.5 | 214 | https://maps.google.com/?cid=12822154607654283425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 150 Karangahape Road, CBD, Auckland 1010 | 09 374 5938 | 4.2 | 360 | https://maps.google.com/?cid=3156919968234443731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 166 Ponsonby Road, Grey Lynn, Auckland 1011 | 09 360 0076 | 3.8 | 336 | https://maps.google.com/?cid=16580867099335764116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| North Shore | 32 Constellation Drive, Rosedale, Auckland 0632 | 09 971 1042 | 3.8 | 592 | https://maps.google.com/?cid=13288478758663363357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| South | 123 Ormiston Road, Flat Bush, Auckland 2019 | 09 265 1911 | 4 | 498 | https://maps.google.com/?cid=13318339005725990159&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| West | 301 Lincoln Road, Henderson, Auckland 0610 | 09 973 5229 | 3.4 | 218 | https://maps.google.com/?cid=12822154607654283425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |

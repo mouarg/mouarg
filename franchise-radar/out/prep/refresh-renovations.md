@@ -1,5 +1,5 @@
 # Meeting prep data: Refresh Renovations
-Updated 07 December 2026. Public data only; verify before sharing with the client.
+Updated 28 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building

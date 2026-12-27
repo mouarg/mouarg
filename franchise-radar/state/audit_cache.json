@@ -251,7 +251,7 @@
    }
   },
   "https://crewcut.co.nz/": {
-   "ts": 1794250281.16512,
+   "ts": 1798384886.6283298,
    "value": {
     "google_tag": true,
     "google_ads": true,
@@ -311,7 +311,7 @@
    }
   },
   "https://flooringdesign.co.nz/": {
-   "ts": 1794328034.772803,
+   "ts": 1798384925.5354135,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -391,7 +391,7 @@
    }
   },
   "https://mexicalifresh.co.nz/": {
-   "ts": 1794502117.1,
+   "ts": 1798384869.1326063,
    "value": {
     "google_tag": false,
     "google_ads": false,
@@ -749,6 +749,16 @@
     "tiktok_pixel": false,
     "online_booking": false
    }
+  },
+  "https://cleantastic.co.nz/": {
+   "ts": 1798384912.3574364,
+   "value": {
+    "google_tag": true,
+    "google_ads": false,
+    "meta_pixel": false,
+    "tiktok_pixel": false,
+    "online_booking": false
+   }
   }
  },
  "pagespeed": {
@@ -853,8 +863,8 @@
    "value": 76
   },
   "https://crewcut.co.nz/": {
-   "ts": 1794250304.211729,
-   "value": 33
+   "ts": 1798384911.3585927,
+   "value": 32
   },
   "https://jamaicablue.co.nz/": {
    "ts": 1794327940.7044659,
@@ -865,8 +875,8 @@
    "value": 55
   },
   "https://gongcha.co.nz/": {
-   "ts": 1794327982.822369,
-   "value": 30
+   "ts": 1798384868.5640032,
+   "value": 100
   },
   "https://twodollarthings.co.nz/": {
    "ts": 1794328006.5447288,
@@ -877,8 +887,8 @@
    "value": 54
   },
   "https://flooringdesign.co.nz/": {
-   "ts": 1794328062.9637923,
-   "value": 45
+   "ts": 1798384947.1060991,
+   "value": 57
   },
   "https://propertyindepth.co.nz/": {
    "ts": 1794328101.0712748,
@@ -909,8 +919,8 @@
    "value": 75
   },
   "https://mexicalifresh.co.nz/": {
-   "ts": 1794502143.7013612,
-   "value": 50
+   "ts": 1798384886.2188222,
+   "value": 62
   },
   "https://deardeercoffee.co.nz/": {
    "ts": 1794502166.5173109,
@@ -1071,6 +1081,10 @@
   "https://thecoffeeguy.co.nz/": {
    "ts": 1798040909.1522105,
    "value": 87
+  },
+  "https://cleantastic.co.nz/": {
+   "ts": 1798384922.922342,
+   "value": 74
   }
  }
 }

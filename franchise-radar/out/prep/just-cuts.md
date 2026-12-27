@@ -1,5 +1,5 @@
 # Meeting prep data: Just Cuts
-Updated 03 December 2026. Public data only; verify before sharing with the client.
+Updated 28 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Fitness, Health & Beauty
