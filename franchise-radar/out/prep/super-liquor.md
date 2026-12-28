@@ -1,5 +1,5 @@
 # Meeting prep data: Super Liquor
-Updated 04 December 2026. Public data only; verify before sharing with the client.
+Updated 29 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail
@@ -18,14 +18,13 @@ Updated 04 December 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): no
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 18/100 (under 50 is slow)
+- Google PageSpeed mobile score: 50/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - Uneven stores: Google reviews range from 19 to 481 across 20 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
 - 1 of 20 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
 - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
 - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
-- Website scores 18/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
 
 ## Suggested REACH plan
 - Core: Retail package: letterbox around each store + retargeting ads, timed to retail events

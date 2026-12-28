@@ -1,5 +1,5 @@
 # Meeting prep data: Bricks 4 Kidz
-Updated 04 December 2026. Public data only; verify before sharing with the client.
+Updated 29 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Leisure & Education

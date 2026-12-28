@@ -321,7 +321,7 @@
    }
   },
   "https://propertyindepth.co.nz/": {
-   "ts": 1794328064.014082,
+   "ts": 1798484461.1427746,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -331,7 +331,7 @@
    }
   },
   "https://paperplus.co.nz/": {
-   "ts": 1794413450.7104542,
+   "ts": 1798484499.410566,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -341,7 +341,7 @@
    }
   },
   "https://superliquor.co.nz/": {
-   "ts": 1794413485.4340615,
+   "ts": 1798484477.431976,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -371,7 +371,7 @@
    }
   },
   "https://gloriajeanscoffees.nz/": {
-   "ts": 1794413585.0006387,
+   "ts": 1798484449.3464692,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -891,16 +891,16 @@
    "value": 57
   },
   "https://propertyindepth.co.nz/": {
-   "ts": 1794328101.0712748,
-   "value": 7
+   "ts": 1798484476.0685496,
+   "value": 36
   },
   "https://paperplus.co.nz/": {
-   "ts": 1794413483.5731797,
-   "value": 9
+   "ts": 1798484519.713928,
+   "value": 30
   },
   "https://superliquor.co.nz/": {
-   "ts": 1794413535.2108047,
-   "value": 18
+   "ts": 1798484497.0602088,
+   "value": 50
   },
   "https://stonewood.co.nz/": {
    "ts": 1794413549.0437417,
@@ -911,8 +911,8 @@
    "value": 44
   },
   "https://gloriajeanscoffees.nz/": {
-   "ts": 1794413598.9997709,
-   "value": 65
+   "ts": 1798484460.1319559,
+   "value": 82
   },
   "https://landmarkhomes.co.nz/": {
    "ts": 1794413623.2047734,

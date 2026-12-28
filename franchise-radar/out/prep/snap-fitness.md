@@ -1,5 +1,5 @@
 # Meeting prep data: Snap Fitness
-Updated 04 December 2026. Public data only; verify before sharing with the client.
+Updated 29 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Fitness, Health & Beauty

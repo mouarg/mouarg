@@ -1,5 +1,5 @@
 # Meeting prep data: Gloria Jean's Coffees
-Updated 03 December 2026. Public data only; verify before sharing with the client.
+Updated 29 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
@@ -9,7 +9,7 @@ Updated 03 December 2026. Public data only; verify before sharing with the clien
 - Auckland stores found on Google: 4
 
 ## Local presence (Google listings, Auckland)
-- Average rating 3.6 stars; reviews per store from 4 to 415 (median 220)
+- Average rating 3.6 stars; reviews per store from 4 to 417 (median 221)
 - Stores under 4 stars: 2 | under 20 reviews: 1
 - Listings missing phone: 0, website: 0, opening hours: 1
 
@@ -18,10 +18,10 @@ Updated 03 December 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): yes
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 65/100 (under 50 is slow)
+- Google PageSpeed mobile score: 82/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
-- Uneven stores: Google reviews range from 4 to 415 across 4 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
+- Uneven stores: Google reviews range from 4 to 417 across 4 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
 - 2 of 4 Auckland sites rate under 4.0 stars -> new-customer campaigns plus a review/feedback QR on every flyer.
 - 1 of 4 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
 - Google listings incomplete: 1 without opening hours -> quick win to raise in Consulting/strategy chat (fix before spending on ads).
@@ -38,7 +38,7 @@ Updated 03 December 2026. Public data only; verify before sharing with the clien
 ## Auckland stores
 | Area | Address | Phone | Rating | Reviews | Map |
 |---|---|---|---|---|---|
-| Central | 8 Tangihua Street, Auckland City, Auckland 1010 | 09 302 1498 | 4 | 220 | https://maps.google.com/?cid=13455720449302065464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 8 Tangihua Street, Auckland City, Auckland 1010 | 09 302 1498 | 4 | 221 | https://maps.google.com/?cid=13455720449302065464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | South | Manukau Station Road, Manukau City Centre, Auckland 2104 | 09 261 2546 | 3.6 | 150 | https://maps.google.com/?cid=5496785159276491937&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| West | 5 Vitasovich Avenue, Henderson, Auckland 0612 | 09 838 2333 | 4 | 415 | https://maps.google.com/?cid=9479045018777988721&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| West | 5 Vitasovich Avenue, Henderson, Auckland 0612 | 09 838 2333 | 4 | 417 | https://maps.google.com/?cid=9479045018777988721&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
 | West | Great North Road, New Lynn, Waitakere 0600 | 09 827 5026 | 2.8 | 4 | https://maps.google.com/?cid=2477723359236508783&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |

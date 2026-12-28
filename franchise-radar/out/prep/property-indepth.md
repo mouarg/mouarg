@@ -1,5 +1,5 @@
 # Meeting prep data: Property InDepth
-Updated 03 December 2026. Public data only; verify before sharing with the client.
+Updated 29 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
@@ -18,13 +18,13 @@ Updated 03 December 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): no
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 7/100 (under 50 is slow)
+- Google PageSpeed mobile score: 36/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - 3 of 3 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
 - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
 - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
-- Website scores 7/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
+- Website scores 36/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
 
 ## Suggested REACH plan
 - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries
