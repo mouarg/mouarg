@@ -261,7 +261,7 @@
    }
   },
   "https://jamaicablue.co.nz/": {
-   "ts": 1794327920.8138967,
+   "ts": 1798561936.6184287,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -411,7 +411,7 @@
    }
   },
   "https://fowlerhomes.co.nz/": {
-   "ts": 1794502169.863366,
+   "ts": 1798562019.4315095,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -431,13 +431,13 @@
    }
   },
   "https://thinkwater.co.nz/": {
-   "ts": 1794502231.1096783,
+   "ts": 1798561984.4291954,
    "value": {
     "google_tag": true,
     "google_ads": true,
     "meta_pixel": true,
     "tiktok_pixel": false,
-    "online_booking": false
+    "online_booking": true
    }
   },
   "https://carpetcourt.nz/": {
@@ -631,7 +631,7 @@
    }
   },
   "https://versatile.co.nz/": {
-   "ts": 1795548612.7007804,
+   "ts": 1798561960.835872,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -867,8 +867,8 @@
    "value": 32
   },
   "https://jamaicablue.co.nz/": {
-   "ts": 1794327940.7044659,
-   "value": 42
+   "ts": 1798561958.3816404,
+   "value": 37
   },
   "https://snapfitness.com/": {
    "ts": 1794327958.0460691,
@@ -927,16 +927,16 @@
    "value": 64
   },
   "https://fowlerhomes.co.nz/": {
-   "ts": 1794502190.5870018,
-   "value": 69
+   "ts": 1798562032.8450425,
+   "value": 73
   },
   "https://storagebox.co.nz/": {
    "ts": 1794502226.99645,
    "value": 42
   },
   "https://thinkwater.co.nz/": {
-   "ts": 1794502271.9451106,
-   "value": 35
+   "ts": 1798562012.1168544,
+   "value": 47
   },
   "https://carpetcourt.nz/": {
    "ts": 1794757223.6780078,
@@ -1019,8 +1019,8 @@
    "value": 34
   },
   "https://versatile.co.nz/": {
-   "ts": 1795548640.0818532,
-   "value": 40
+   "ts": 1798561981.1491883,
+   "value": 53
   },
   "https://summithomes.co.nz/": {
    "ts": 1795548658.543725,

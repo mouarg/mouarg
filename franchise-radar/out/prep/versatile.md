@@ -1,5 +1,5 @@
 # Meeting prep data: Versatile
-Updated 25 November 2026. Public data only; verify before sharing with the client.
+Updated 30 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
@@ -18,12 +18,11 @@ Updated 25 November 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): no
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 40/100 (under 50 is slow)
+- Google PageSpeed mobile score: 53/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
 - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
-- Website scores 40/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
 
 ## Suggested REACH plan
 - Core: Lead Accelerator (letterbox + Google Search + Meta Lead Ads) or the Tradies package, by territory, for quote enquiries

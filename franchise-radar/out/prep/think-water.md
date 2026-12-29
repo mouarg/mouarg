@@ -1,5 +1,5 @@
 # Meeting prep data: Think Water
-Updated 07 December 2026. Public data only; verify before sharing with the client.
+Updated 30 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail
@@ -17,11 +17,12 @@ Updated 07 December 2026. Public data only; verify before sharing with the clien
 - Google Analytics/Tag Manager: yes
 - Google Ads tracking: yes
 - Meta Pixel (Facebook/Instagram retargeting): yes
-- Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 35/100 (under 50 is slow)
+- Online booking/ordering/quotes: yes
+- Google PageSpeed mobile score: 47/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
-- Website scores 35/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
+- Website takes bookings/orders/quotes online -> campaigns can drive straight to a measurable action (Lead Accelerator / Traffic Igniter style digital).
+- Website scores 47/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
 
 ## Suggested REACH plan
 - Core: Retail package: letterbox around each store + retargeting ads, timed to retail events

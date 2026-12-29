@@ -1,5 +1,5 @@
 # Meeting prep data: Fowler Homes
-Updated 08 December 2026. Public data only; verify before sharing with the client.
+Updated 30 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
@@ -18,7 +18,7 @@ Updated 08 December 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): yes
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 69/100 (under 50 is slow)
+- Google PageSpeed mobile score: 73/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.

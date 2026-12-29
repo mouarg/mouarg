@@ -1,5 +1,5 @@
 # Meeting prep data: HB Laser Skin Clinics
-Updated 07 December 2026. Public data only; verify before sharing with the client.
+Updated 30 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Fitness, Health & Beauty
