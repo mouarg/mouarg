@@ -1,5 +1,5 @@
 # Meeting prep data: Stonewood Homes NZ
-Updated 07 December 2026. Public data only; verify before sharing with the client.
+Updated 31 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building

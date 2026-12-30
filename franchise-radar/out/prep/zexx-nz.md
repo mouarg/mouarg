@@ -1,9 +1,9 @@
 # Meeting prep data: Zexx NZ
-Updated 23 November 2026. Public data only; verify before sharing with the client.
+Updated 31 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/1202-zexx-nz- (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1202-zexx-nz- (updated 2024-12-17)
 - Website: not found
 - About: Providing a nationwide range of quality frozen fruit beverages and alcohol cocktails. Get in touch: Contact: Zexx NZ FANZ Member: No
 - Auckland stores found on Google: 0

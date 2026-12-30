@@ -1,9 +1,9 @@
 # Meeting prep data: Mr Whippy
-Updated 19 November 2026. Public data only; verify before sharing with the client.
+Updated 31 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Food and Beverage
-- Directory listing: https://franchise.co.nz/franchise-directory/1010-mr-whippy (updated 2024-12-17)
+- Directory listing: https://www.franchise.co.nz/franchise-directory/1010-mr-whippy (updated 2024-12-17)
 - Website: not found
 - About: Mr Whippy is looking for new owner/operators nationwide. Get in touch: Contact: Mr Whippy FANZ Member: No
 - Auckland stores found on Google: 0

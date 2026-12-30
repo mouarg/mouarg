@@ -1,5 +1,5 @@
 # Meeting prep data: Landmark Homes
-Updated 03 December 2026. Public data only; verify before sharing with the client.
+Updated 31 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
@@ -18,7 +18,7 @@ Updated 03 December 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): yes
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 75/100 (under 50 is slow)
+- Google PageSpeed mobile score: 92/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - Uneven stores: Google reviews range from 0 to 9 across 5 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.

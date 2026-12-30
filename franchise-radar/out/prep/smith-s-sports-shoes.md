@@ -1,5 +1,5 @@
 # Meeting prep data: Smith's Sports Shoes
-Updated 01 December 2026. Public data only; verify before sharing with the client.
+Updated 31 December 2026. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Retail

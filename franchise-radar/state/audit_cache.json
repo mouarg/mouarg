@@ -351,7 +351,7 @@
    }
   },
   "https://stonewood.co.nz/": {
-   "ts": 1794413535.9109042,
+   "ts": 1798649119.7649593,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -381,7 +381,7 @@
    }
   },
   "https://landmarkhomes.co.nz/": {
-   "ts": 1794413599.4694862,
+   "ts": 1798649129.782909,
    "value": {
     "google_tag": true,
     "google_ads": false,
@@ -903,7 +903,7 @@
    "value": 50
   },
   "https://stonewood.co.nz/": {
-   "ts": 1794413549.0437417,
+   "ts": 1798649129.7195463,
    "value": 100
   },
   "https://lonestar.co.nz/": {
@@ -915,8 +915,8 @@
    "value": 82
   },
   "https://landmarkhomes.co.nz/": {
-   "ts": 1794413623.2047734,
-   "value": 75
+   "ts": 1798649143.9038022,
+   "value": 92
   },
   "https://mexicalifresh.co.nz/": {
    "ts": 1798384886.2188222,

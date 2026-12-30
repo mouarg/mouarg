@@ -2855,7 +2855,7 @@
   "outlets": []
  },
  "Coffee Culture": {
-  "ts": 1795108972.3900523,
+  "ts": 1798649118.580915,
   "outlets": []
  },
  "Landmark Homes": {
@@ -3052,11 +3052,11 @@
   ]
  },
  "A Buyer's Choice Home Inspections": {
-  "ts": 1795108972.870715,
+  "ts": 1798649118.9384067,
   "outlets": []
  },
  "Papa Johns": {
-  "ts": 1795464853.0239656,
+  "ts": 1798649119.1780431,
   "outlets": []
  },
  "Mexico": {
@@ -4352,7 +4352,7 @@
   ]
  },
  "Latitude Homes": {
-  "ts": 1795971405.8816068,
+  "ts": 1798649117.5836725,
   "outlets": [
    {
     "name": "Latitude Homes - North & West Auckland",
@@ -4360,7 +4360,7 @@
     "phone": "0210 294 4371",
     "website": "https://www.latitudehomes.co.nz/?utm_source=GMBlisting&utm_medium=organic",
     "rating": 4.7,
-    "reviews": 33,
+    "reviews": 34,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=6055243824501061889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.803457,
@@ -4381,25 +4381,12 @@
     "area": "South"
    },
    {
-    "name": "Latitude Homes - Clevedon Showhome (COMING SOON)",
-    "address": "10 Tamariki Road, Clevedon 2582",
-    "phone": "021 280 0084",
-    "website": "https://latitudehomes.co.nz/",
-    "rating": null,
-    "reviews": 0,
-    "has_hours": false,
-    "maps": "https://maps.google.com/?cid=8742063966764086002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -37.003637999999995,
-    "lng": 175.03637849999998,
-    "area": "South"
-   },
-   {
     "name": "Latitude Homes - Franklin Office & Showhome",
     "address": "29 Te Rātā Boulevard, Paerata 2676",
     "phone": "021 280 0084",
     "website": "http://www.latitudehomes.co.nz/",
     "rating": 5,
-    "reviews": 3,
+    "reviews": 4,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=16260830908486645535&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -37.137361299999995,
@@ -4696,15 +4683,15 @@
   "outlets": []
  },
  "Signature Homes": {
-  "ts": 1795971406.2314994,
+  "ts": 1798649117.836245,
   "outlets": [
    {
     "name": "Signature Homes Botany & Manukau",
     "address": "53 Huntington Drive, Huntington Park, Auckland 2013",
     "phone": "0800 102 109",
     "website": "https://www.signature.co.nz/franchise/botany-manukau/",
-    "rating": 4.7,
-    "reviews": 41,
+    "rating": 4.5,
+    "reviews": 42,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=578931037887359465&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.9294528,
@@ -4738,19 +4725,6 @@
     "area": "South"
    },
    {
-    "name": "Signature Homes West & North-West Auckland",
-    "address": "86a Main Road, Kumeū 0810",
-    "phone": "0800 020 600",
-    "website": "https://www.signature.co.nz/franchise/west-north-west-auckland/",
-    "rating": 4.7,
-    "reviews": 32,
-    "has_hours": true,
-    "maps": "https://maps.google.com/?cid=16903928847993378722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.7761486,
-    "lng": 174.5562861,
-    "area": "West"
-   },
-   {
     "name": "Signature Homes Park Green Showhome",
     "address": "42 Evergreen Parade, Rosehill, Auckland 2113",
     "phone": "0800 828 822",
@@ -4764,6 +4738,19 @@
     "area": "South"
    },
    {
+    "name": "Signature Homes West & North-West Auckland",
+    "address": "86a Main Road, Kumeū 0810",
+    "phone": "0800 020 600",
+    "website": "https://www.signature.co.nz/franchise/west-north-west-auckland/",
+    "rating": 4.7,
+    "reviews": 32,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=16903928847993378722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.7761486,
+    "lng": 174.5562861,
+    "area": "West"
+   },
+   {
     "name": "Signature Homes Podgora Showhome",
     "address": "83 Podgora Avenue, Kumeū 0810",
     "phone": "0800 020 600",
@@ -4775,6 +4762,19 @@
     "lat": -36.7747276,
     "lng": 174.5414227,
     "area": "West"
+   },
+   {
+    "name": "Signature Homes Paerata Rise Showhome",
+    "address": "32 Te Rātā Boulevard, Karaka 2124",
+    "phone": "0800 828 822",
+    "website": "https://www.signature.co.nz/franchise/signature-homes-papakura-franklin",
+    "rating": 4,
+    "reviews": 1,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=4554269352391671376&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -37.1370988,
+    "lng": 174.8894041,
+    "area": "South"
    },
    {
     "name": "Clevedon's Signature Showhome - Signature Homes",
@@ -4795,38 +4795,25 @@
     "phone": "09 415 9115",
     "website": "https://www.signature.co.nz/franchise/rodney-north-shore/",
     "rating": 5,
-    "reviews": 25,
+    "reviews": 26,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=2125342084444305227&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.6233523,
     "lng": 174.66780760000003,
     "area": "North Shore"
-   },
-   {
-    "name": "Signature Homes Paerata Rise Showhome",
-    "address": "32 Te Rātā Boulevard, Karaka 2124",
-    "phone": "0800 828 822",
-    "website": "https://www.signature.co.nz/franchise/signature-homes-papakura-franklin",
-    "rating": 4,
-    "reviews": 1,
-    "has_hours": true,
-    "maps": "https://maps.google.com/?cid=4554269352391671376&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -37.1370988,
-    "lng": 174.8894041,
-    "area": "South"
    }
   ]
  },
  "Jesters Pies": {
-  "ts": 1795971406.5422204,
+  "ts": 1798649118.2015822,
   "outlets": [
    {
     "name": "Jesters Pies, Flat Bush",
     "address": "Botany Junction Shop 10/123 Ormiston Road, Flat Bush, Auckland 2019",
     "phone": "09 272 8070",
-    "website": "http://www.jesters-pies.co.nz/",
-    "rating": 4.1,
-    "reviews": 83,
+    "website": "",
+    "rating": 4,
+    "reviews": 84,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=6320113496827909815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.964280099999996,
@@ -4834,30 +4821,30 @@
     "area": "South"
    },
    {
-    "name": "Jesters Pies, Westgate",
-    "address": "Westgate Shopping Centre Shop K2/Maki Street, Massey, Auckland 0814",
-    "phone": "09 832 6060",
-    "website": "http://www.jesters-pies.co.nz/",
-    "rating": 4.1,
-    "reviews": 119,
-    "has_hours": true,
-    "maps": "https://maps.google.com/?cid=6965956164163678225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "lat": -36.8212762,
-    "lng": 174.6138733,
-    "area": "West"
-   },
-   {
     "name": "Jesters Pies, Mt Wellington",
     "address": "65 Lunn Avenue, Mount Wellington, Auckland 1072",
     "phone": "09 570 7260",
-    "website": "http://www.jesters-pies.co.nz/",
-    "rating": 3.6,
-    "reviews": 171,
+    "website": "",
+    "rating": 3.7,
+    "reviews": 172,
     "has_hours": true,
     "maps": "https://maps.google.com/?cid=8838415748715282097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "lat": -36.8912435,
     "lng": 174.8355637,
     "area": "Central"
+   },
+   {
+    "name": "Jesters Pies, Westgate",
+    "address": "Westgate Shopping Centre Shop K2/Maki Street, Massey, Auckland 0814",
+    "phone": "09 832 6060",
+    "website": "",
+    "rating": 4.1,
+    "reviews": 120,
+    "has_hours": true,
+    "maps": "https://maps.google.com/?cid=6965956164163678225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -36.8212762,
+    "lng": 174.6138733,
+    "area": "West"
    },
    {
     "name": "Jesters Pies, Manukau",
@@ -4876,7 +4863,7 @@
     "name": "Jesters Pies, Takapuna",
     "address": "58 Hurstmere Road, Takapuna, Auckland 0622",
     "phone": "09 489 6141",
-    "website": "http://www.jesters-pies.co.nz/",
+    "website": "",
     "rating": 3.2,
     "reviews": 73,
     "has_hours": true,

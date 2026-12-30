@@ -1,10 +1,10 @@
-# Franchise Radar - 2026-12-29
+# Franchise Radar - 2026-12-30
 
 3 new signals.
 
 ## Hot (2)
-- Crunch Franchise Expands in Lubbock, Texas with New Crunch 3.0 Gym - Morningstar (Google News - NZ franchise expansion, Tue, 29 Dec 2026 14:40:00 GMT) https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLUQzR2FFMmVPWE5odVNEYlYtbWlHNi1UUkx0eFcwb3pqZFhkLVBEaEZ2UnpoQUJaNmVwNTNIZ1JBUDVTOVI2YVg0RnZPUFVVOXBWUDZKbUZ5dTdZdXA0S20wQXJxYndQYTlDSElwaldQUEY0dzUxaUc1a2lIMS1TeHRLaXozVHdkZW9SZXplaVkxTjllcmN5RndrQkN4cFNsNTZDOGIwN0VmRmEwQlA2eDNPSHo2emVPdFl5cUZqLUY5NFU?oc=5
-- ‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally - Yahoo (Google News - NZ franchise openings, Sat, 26 Dec 2026 18:00:18 GMT) https://news.google.com/rss/articles/CBMitAFBVV95cUxPMnBHdUpkSW8yYlJnak0wamZCeW9yMG9zSjMyUGN6Mmd6d0xLeDNLLWVGZzNKRkJkMk9OQ0oySVllc3lzRkI4bmNMbF9rY1lOUnQyNVVmQnlYLUp4UGN3T251MTI4QjROeTZaQ1VBY1pwM1BCLUJOamZLNHAxclFzSVBSZG1pdkh1UC1mMVZ4c1dBQWJRa29tTGlYby1ZdlhtMVlkUXYzWnFPVmx4REtYeDk1UXA?oc=5
+- Franchise Brands’ Network Flywheel: Expansion Depends on Franchisee Returns (LSE:FRAN) - kalkine.co.uk (Google News - NZ franchise expansion, Wed, 30 Dec 2026 09:54:00 GMT) https://news.google.com/rss/articles/CBMiuAFBVV95cUxORGo2NERiQXF0N1p3N1kwMEdXX1ExcmE0M29sXzA2RE9xdlFnWVF0RV9NYW1jNGJETHhnNkdaSl9UM3hQVDBSR0VTVWgyNFVCaDZkcnVfUEVsNkl3QjZjb3FjcmNPLWhjTGlrNmdzTm9rdm16X19UTFRfb0o2X2FuMURnZExoVHl3MjNobTFHSkNuNk9adUlwVF82Vm40c3h3QWZzV1dKVkp5Q2dXNlRlckpUUFhpbGNQ?oc=5
+- Dry1Out Restoration and Construction Launches Franchise Expansion, Targeting 25 Franchises in 2027 Across US and Canada - EIN Presswire (Google News - NZ franchise expansion, Tue, 29 Dec 2026 18:39:00 GMT) https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTmxVZHdjRGE0c1VkQ0VMTmlNRVdZZHBiTWRvby1VOXhHOS1GaFJIRkJTb3lyNWJEY2Nfa29pNl9XX3g2ZWhpLW9rQVZncm1kdHdZYklScU16UVVnY2V6cGZ0amtGTk9KRS0tMDQ0ZmhPYmZNaWdSN2FLLUFEWW0wbGROWGU5MlBLcEs5bk9SaWkzaDJRZklrVUhUSHJ0YnplZm1vLVBuV050Rm9OYVJQSXhCOXpRVGZpZktUTU5UUVhMZ24yNlZ6SVpuNmVrZkh2MXRlZEttU0NaTlkxcFZYQWVfb1p0QmNyOFFuUGVvM2pKVC00RlZnaA?oc=5
 
 ## Warm (1)
-- Fast food franchises set to explode in 2027 - Real Commercial (Google News - NZ franchise expansion, Sun, 27 Dec 2026 17:21:59 GMT) https://news.google.com/rss/articles/CBMiigFBVV95cUxORWF2b2VBTHhzSTg1TzRIaXFfd3VQTHFsZ3JVYTBlelRjOU4zcWx4Q1pZMWRSbGhSNEF0a0V2SFJNRWhFUUREOF8yMjZRRnR3QUs1MUJoMTBrZFNEbTY5bjJzdWpicmpKU0NMVy04QXBWTFh4RlZFME56V3VtWW9WRWpBNTVreDl6bmc?oc=5
+- iCode School Franchise Information - www.entrepreneur.com (Google News - NZ franchise openings, Sun, 27 Dec 2026 08:00:00 GMT) https://news.google.com/rss/articles/CBMieEFVX3lxTE44UC1KRllXdTRDNHBLdkxGMWluci1kNlhaMEZWLW9jWlBINGdKa25hV1YzbEVJV3Vuc3hkQUpUVU5rem94Ry1RdHR2c0tpeDNRSkhqa2xxSE5UVl8zQ0N0Nnd4dnVGTFd1MFp0YW95LWhBWnF2ZFRtSA?oc=5
