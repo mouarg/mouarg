@@ -1,5 +1,5 @@
 # Meeting prep data: Mobile Hand Car & Marine Grooming
-Updated 09 December 2026. Public data only; verify before sharing with the client.
+Updated 01 January 2027. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Auto & Marine Services

@@ -233,5 +233,37 @@
   "lat": -37.003637999999995,
   "lng": 175.03637849999998,
   "area": "South"
+ },
+ {
+  "date": "2026-12-31",
+  "brand": "Pets In The City",
+  "change": "opened",
+  "name": "Pets In The City Albert-Eden Dog Daycare and Pet Hotel",
+  "address": "1/16 Taylors Road, Morningside, Auckland 1025",
+  "phone": "09 869 4160",
+  "website": "https://www.petsinthecity.co.nz/locations/albert-eden",
+  "rating": 5,
+  "reviews": 3,
+  "has_hours": true,
+  "maps": "https://maps.google.com/?cid=11127157489810379749&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": -36.8771657,
+  "lng": 174.73268109999998,
+  "area": "Central"
+ },
+ {
+  "date": "2026-12-31",
+  "brand": "Pets In The City",
+  "change": "gone",
+  "name": "Pets In The City Silverdale Dog Daycare & Hotel",
+  "address": "32 Anvil Road, Silverdale 0932",
+  "phone": "09 869 6956",
+  "website": "http://petsinthecity.co.nz/",
+  "rating": 4.9,
+  "reviews": 172,
+  "has_hours": true,
+  "maps": "https://maps.google.com/?cid=16227977324531645243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": -36.623526,
+  "lng": 174.6776693,
+  "area": "North Shore"
  }
 ]

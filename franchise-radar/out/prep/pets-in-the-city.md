@@ -1,5 +1,5 @@
 # Meeting prep data: Pets In The City
-Updated 23 December 2026. Public data only; verify before sharing with the client.
+Updated 01 January 2027. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Leisure & Education
@@ -9,23 +9,23 @@ Updated 23 December 2026. Public data only; verify before sharing with the clien
 - Auckland stores found on Google: 5
 
 ## Local presence (Google listings, Auckland)
-- Average rating 4.8 stars; reviews per store from 49 to 268 (median 172)
-- Stores under 4 stars: 0 | under 20 reviews: 0
+- Average rating 4.8 stars; reviews per store from 3 to 271 (median 140)
+- Stores under 4 stars: 0 | under 20 reviews: 1
 - Listings missing phone: 0, website: 0, opening hours: 0
 
 ## Website and digital
 - Google Analytics/Tag Manager: no
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): no
-- Online booking/ordering/quotes: yes
-- Google PageSpeed mobile score: 57/100 (under 50 is slow)
+- Online booking/ordering/quotes: no
+- Google PageSpeed mobile score: 83/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
-- Uneven stores: Google reviews range from 49 to 268 across 5 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
+- Uneven stores: Google reviews range from 3 to 271 across 5 Auckland sites. Some catchments are under-performing -> Data Insights to rank catchments, then letterbox where it's weakest.
+- 1 of 5 sites have under 20 Google reviews (low local visibility) -> Local Booster / Community Reach to build local awareness.
 - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
 - No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
 - No Google Analytics/Tag Manager found -> they can't measure campaign results: pitch REACH's tracking (QR codes, dashboards) as the proof layer.
-- Website takes bookings/orders/quotes online -> campaigns can drive straight to a measurable action (Lead Accelerator / Traffic Igniter style digital).
 
 ## Suggested REACH plan
 - Core: Community Reach (letterbox + Google Display + Meta) to reach local families around each centre
@@ -37,8 +37,8 @@ Updated 23 December 2026. Public data only; verify before sharing with the clien
 ## Auckland stores
 | Area | Address | Phone | Rating | Reviews | Map |
 |---|---|---|---|---|---|
-| Central | 99 Saint Georges Bay Road, Parnell, Auckland 1052 | 09 302 2002 | 4.5 | 136 | https://maps.google.com/?cid=1989812525322062000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| East | 6 Tiri Place, Mount Wellington, Auckland 1060 | 09 259 4666 | 4.6 | 240 | https://maps.google.com/?cid=5589046872608286592&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| North Shore | 76 Ellice Road, Wairau Valley, Auckland 0629 | 09 558 5100 | 4.8 | 268 | https://maps.google.com/?cid=12797878687408453436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| North Shore | 32 Anvil Road, Silverdale 0932 | 09 869 6956 | 4.9 | 172 | https://maps.google.com/?cid=16227977324531645243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
-| West | 2C/12 Kawakawa Place, Whenuapai, Auckland 0814 | 09 869 3835 | 5 | 49 | https://maps.google.com/?cid=5649176242426163723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 99 Saint Georges Bay Road, Parnell, Auckland 1052 | 09 302 2002 | 4.6 | 140 | https://maps.google.com/?cid=1989812525322062000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| Central | 1/16 Taylors Road, Morningside, Auckland 1025 | 09 869 4160 | 5 | 3 | https://maps.google.com/?cid=11127157489810379749&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| East | 6 Tiri Place, Mount Wellington, Auckland 1060 | 09 259 4666 | 4.6 | 244 | https://maps.google.com/?cid=5589046872608286592&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| North Shore | 76 Ellice Road, Wairau Valley, Auckland 0629 | 09 558 5100 | 4.8 | 271 | https://maps.google.com/?cid=12797878687408453436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| West | 2C/12 Kawakawa Place, Whenuapai, Auckland 0814 | 09 869 3835 | 5 | 54 | https://maps.google.com/?cid=5649176242426163723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |

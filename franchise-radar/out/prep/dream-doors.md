@@ -1,5 +1,5 @@
 # Meeting prep data: Dream Doors
-Updated 11 December 2026. Public data only; verify before sharing with the client.
+Updated 01 January 2027. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Home and Building
@@ -9,7 +9,7 @@ Updated 11 December 2026. Public data only; verify before sharing with the clien
 - Auckland stores found on Google: 1
 
 ## Local presence (Google listings, Auckland)
-- Average rating 4.8 stars; reviews per store from 28 to 28 (median 28)
+- Average rating 4.8 stars; reviews per store from 30 to 30 (median 30)
 - Stores under 4 stars: 0 | under 20 reviews: 0
 - Listings missing phone: 0, website: 0, opening hours: 0
 
@@ -18,7 +18,7 @@ Updated 11 December 2026. Public data only; verify before sharing with the clien
 - Google Ads tracking: no
 - Meta Pixel (Facebook/Instagram retargeting): yes
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 77/100 (under 50 is slow)
+- Google PageSpeed mobile score: 86/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
@@ -32,4 +32,4 @@ Updated 11 December 2026. Public data only; verify before sharing with the clien
 ## Auckland stores
 | Area | Address | Phone | Rating | Reviews | Map |
 |---|---|---|---|---|---|
-| East | Homebased business - appointment by invitation only, 145 Somerville Road, Somerville, Auckland 2014 | 09 533 6956 | 4.8 | 28 | https://maps.google.com/?cid=15624475523132328621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |
+| East | Homebased business - appointment by invitation only, 145 Somerville Road, Somerville, Auckland 2014 | 09 533 6956 | 4.8 | 30 | https://maps.google.com/?cid=15624475523132328621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA |

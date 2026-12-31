@@ -1,5 +1,5 @@
 # Meeting prep data: Room2Rent
-Updated 11 December 2026. Public data only; verify before sharing with the client.
+Updated 01 January 2027. Public data only; verify before sharing with the client.
 
 ## Snapshot
 - Category: Business & Commercial
@@ -16,19 +16,18 @@ Updated 11 December 2026. Public data only; verify before sharing with the clien
 ## Website and digital
 - Google Analytics/Tag Manager: yes
 - Google Ads tracking: no
-- Meta Pixel (Facebook/Instagram retargeting): no
+- Meta Pixel (Facebook/Instagram retargeting): yes
 - Online booking/ordering/quotes: no
-- Google PageSpeed mobile score: 43/100 (under 50 is slow)
+- Google PageSpeed mobile score: 46/100 (under 50 is slow)
 
 ## Findings to raise (kindly)
 - No Google Ads tracking found on their website -> likely not running Google Search ads: Digital Marketing (Google Search) to catch people already searching locally.
-- No Meta Pixel on their website -> they can't retarget site visitors on Facebook/Instagram: Digital Marketing (Meta) + pixel set-up, so letterbox responders get followed up.
-- Website scores 43/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
+- Website scores 46/100 for mobile speed (Google PageSpeed) -> slow landing page will waste ad spend; raise as a Consulting point before running digital.
 
 ## Suggested REACH plan
 - Core: Professional Services package: letterbox + retargeting on professional platforms
 - HQ: Data Insights + Mortal: catchment mapping per store, territory design and expansion/cannibalisation modelling for new sites (like REACH's STIHL site-selection work); letterbox areas set per store so each franchisee gets a fair share (the LiquorLand model)
-- Digital gap: Google Search and Meta retargeting not set up -> REACH Digital Marketing
+- Digital gap: Google Search not set up -> REACH Digital Marketing
 - Creative: Print & Design with a trackable QR/offer code on every piece, so results are measured per store
 - Pricing: REACH packages start from about $2,000/month + GST. Confirm the quote internally.
 
